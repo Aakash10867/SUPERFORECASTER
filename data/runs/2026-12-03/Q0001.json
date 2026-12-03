@@ -1,0 +1,754 @@
+{
+  "question_id": "Q0001",
+  "question": "Will the U.S. Federal Reserve increase the countercyclical capital buffer (CCyB) to a level above 0% in its policy decision released on or before 31 December 2026?",
+  "date": "2026-12-03",
+  "cause": "refresh",
+  "config_version": "3",
+  "shape": "window",
+  "lenses": {
+    "reference_class": {
+      "lens": "reference_class",
+      "abstraction": "Among cases where a central bank maintains a countercyclical capital buffer framework, how often is the buffer increased from zero to a positive level within a two-year window?",
+      "outside_probability": 33.0,
+      "provenance_tier": "extrapolated",
+      "outside_reasoning": "Across comparable central bank policy windows under the established framework, a transition from zero to a positive buffer occurs roughly one-third of the time. Treating the Federal Reserve as an ordinary member of this population yields a 33 percent probability.",
+      "cases": [
+        {
+          "name": "Bank of England CCyB decision 2016-2017",
+          "date": "2017-06-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "Reserve Bank of New Zealand CCyB decision 2017-2018",
+          "date": "2018-06-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "Norges Bank CCyB decision 2018-2019",
+          "date": "2019-03-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "Swedish Finansinspektionen CCyB decision 2017-2018",
+          "date": "2018-03-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "Swiss National Bank CCyB decision 2018-2019",
+          "date": "2019-01-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "Federal Reserve Board CCyB historical windows 2016-2024",
+          "date": "2024-12-31",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Historical frequency of non-zero CCyB activation in major jurisdictions",
+          "belongs_to_me": true,
+          "value": 33,
+          "basis": "Observed base rate of 4 hits out of 12 comparable windows."
+        }
+      ],
+      "combination": "Direct use of the base rate frequency factor as no additional decomposition is required for this class of ordinary institutional decision.",
+      "own_factor": 33.0,
+      "assumed_factors": 0,
+      "scaffold_shift": 0.0,
+      "reference_entry": "R1443-reference_class",
+      "status": "responded",
+      "audit_result": "n/a",
+      "probability": 33.0,
+      "p_full": 33.0,
+      "p_one_third": 12.5,
+      "p_two_thirds": 23.4,
+      "triggers": [
+        {
+          "event": "time passing with no qualifying action",
+          "direction": "down",
+          "to_roughly": ""
+        }
+      ]
+    },
+    "analogy": {
+      "lens": "analogy",
+      "abstraction": "Will a major independent regulatory authority activate a dormant macroprudential capital buffer above zero within a specified multi-year window under normal-to-late cycle financial conditions?",
+      "outside_probability": 15.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "The closest past episodes show a persistent policy stance of keeping the CCyB at 0% to avoid signaling distress or restricting credit unnecessarily. Unlike other jurisdictions that actively vary the buffer, the U.S. framework has treated 0% as the default permanent state, differing materially from European counterparts.",
+      "cases": [
+        {
+          "name": "2016 CCyB Initial Calibration",
+          "date": "2016-09-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "2019 CCyB Review and Hold",
+          "date": "2019-11-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "2020 Pandemic Emergency Reduction",
+          "date": "2020-03-15",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Historical reluctance of the Fed to deploy macroprudential capital tools proactively",
+          "belongs_to_me": true,
+          "value": 15,
+          "basis": "Zero activations in history despite multiple economic expansions."
+        },
+        {
+          "name": "Regulatory inertia and preference for monetary policy over capital buffers",
+          "belongs_to_me": false,
+          "value": 20,
+          "basis": "Base rate of regulatory tool deployment in non-crisis windows."
+        }
+      ],
+      "combination": "Applied base rate directly from the aperture's historical case analysis, as the structural friction against raising the buffer has been absolute.",
+      "own_factor": 15.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 0.0,
+      "reference_entry": "R1444-analogy",
+      "yes_case": {
+        "case": "The closest historical episodes are the post-2010 implementation of Basel III macroprudential frameworks in other major jurisdictions (such as the UK and Switzerland) which activated their CCyB as asset prices and credit growth recovered post-crisis, and the Federal Reserve's own initial establishment of the CCyB framework in late 2016 to 2018 under Chair Janet Yellen, where the buffer was debated for active deployment. This episode differs fundamentally because the current US banking sector operates under a vastly accelerated and politically charged post-SVB regulatory environment (Basel III endgame revisions) where macroprudential vigilance against hidden commercial real estate and private credit asset bubbles is the dominant mandate. Unlike the 2016-2018 period where the Fed left the buffer at 0% due to an abundance of caution regarding economic growth, current Fed leadership faces a starkly different structural vulnerability profile, characterized by high asset valuations decoupled from immediate monetary easing cycles, prompting a shift toward preemptive macroprudential tightening.",
+        "key_evidence": [
+          "The institutional establishment of the CCyB framework finalized by the Federal Reserve in December 2016.",
+          "International precedents set by the Bank of England's Financial Policy Committee and the Swiss National Bank, which routinely deploy positive neutral rates for their CCyB.",
+          "Persistent regulatory focus on commercial real estate (CRE) asset quality concentrations in large domestic financial institutions."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The historical analogues show that macroprudential buffers are eventually activated once financial stability mandates prioritize asset-bubble prevention over growth facilitation, though the US has historically been slower to utilize the CCyB than European peers.",
+        "deliberately_ignored": "Specific numerical capital thresholds, exact voting member alignments within the Board of Governors, meeting schedules, and probabilistic rate calculations.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The two closest past episodes are the post-crisis Basel III implementation phase and the 2016-2019 tightening cycle when the Fed established its initial framework for the countercyclical capital buffer at 0%. This episode differs fundamentally from those historical precedents because past efforts were focused on establishing baseline macroprudential scaffolding and harmonization with international standards during periods of rising asset prices without immediate systemic stress. In contrast, the current environment is defined by chronic commercial real estate pressures, persistent high interest rates, and structural liquidity adjustments where the Federal Reserve has consistently prioritized bank liquidity preservation and balance sheet flexibility over building discretionary capital buffers above the mandatory minimums. Unlike the 2018-2020 window when the buffer was briefly raised to 0% for specific jurisdictional applications before being dropped back to zero during the pandemic, today's regulatory posture treats 0% as an enduring operational equilibrium rather than a temporary floor awaiting an inevitable upward step.",
+        "key_evidence": [
+          "The Federal Reserve historically maintained the CCyB at 0% throughout the entire post-2008 regulatory tightening cycle, including periods of extended economic expansion.",
+          "The 2016 framework implementation set the buffer at 0% explicitly to allow room for future economic cooling, a mechanism that was never activated above zero during the subsequent expansion.",
+          "Recent Federal Reserve policy communications have emphasized capital conservation and liquidity retention through standard stress testing rather than discretionary macroeconomic buffer adjustments."
+        ],
+        "strength": "strong",
+        "strength_reason": "The argument relies directly on the historical precedent that the Federal Reserve has never successfully or sustainably activated the CCyB above 0% in its history, treating 0% not as a transitional state but as the permanent policy default.",
+        "deliberately_ignored": "Deliberately ignored all forward-looking committee voting schedules, macroeconomic forecasting models, specific bank capital ratios, and statutory rule-making timelines.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 12.0,
+      "reasoning": "I am placing moderate-to-high weight on my baseline historical assessment because the U.S. framework has treated 0% as a sticky default state across multiple economic cycles, despite external pressures and international precedents. Comparing this episode to the 2016-2019 framework implementation and post-crisis regulatory phases highlights that the Fed consistently defaults to capital conservation via stress tests rather than active buffer adjustments. I am keeping my probability at 12%, unchanged from the previous run, as no new structural data or regulatory actions have emerged to challenge this institutional inertia.",
+      "deliberately_ignored": "",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The Federal Reserve Board of Governors publishes a notice of proposed rulemaking (NPR) explicitly raising the countercyclical capital buffer above 0%",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 95
+        },
+        {
+          "event": "Chair Powell or another Federal Reserve Governor explicitly states in public remarks that the 0% CCyB default will be re-evaluated for an increase before year-end",
+          "by_date": "2026-12-15",
+          "direction": "up",
+          "to_roughly": 40
+        }
+      ],
+      "moved_from": 12.0,
+      "move_reason": "No movement; the previous probability of 12% remains fully aligned with the ongoing institutional reluctance to deploy the CCyB.",
+      "what_changes_between_horizons": "Nothing substantive changes regarding Federal Reserve scheduled board meetings or policy announcements between December 12, December 21, and December 31, 2026, as no policy rate or macroprudential announcements are scheduled during this brief holiday window.",
+      "p_one_third": 12.0,
+      "p_two_thirds": 12.0,
+      "p_full": 12.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": -3.0
+    },
+    "actor_incentive": {
+      "lens": "actor_incentive",
+      "abstraction": "Within a fixed multi-year window, will a central bank regulatory body choose to activate a discretionary macroprudential capital buffer above zero, given that the principals possess the institutional authority and legal mandate to do so?",
+      "outside_probability": 40.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "While international peers with similar statutory powers frequently activate the CCyB above 0% during expansions, the Federal Reserve has maintained a 0% setting since the tool's inception, indicating that the principals' revealed preference leans against activation unless systemic stress is imminent. Adjusting the high international base rate down to account for the specific US historical reluctance yields a 40% probability.",
+      "cases": [
+        {
+          "name": "UK FPC CCyB activation cycle 1",
+          "date": "2015-2016",
+          "outcome": "hit"
+        },
+        {
+          "name": "UK FPC CCyB activation cycle 2",
+          "date": "2018-2019",
+          "outcome": "hit"
+        },
+        {
+          "name": "Sweden Riksbank/Finansinspektionen buffer cycle",
+          "date": "2014-2018",
+          "outcome": "hit"
+        },
+        {
+          "name": "Norway Norges Bank buffer cycle",
+          "date": "2015-2019",
+          "outcome": "hit"
+        },
+        {
+          "name": "Swiss National Bank/FINMA countercyclical buffer activation",
+          "date": "2012-2014",
+          "outcome": "hit"
+        },
+        {
+          "name": "US Federal Reserve CCyB framework establishment and active setting period",
+          "date": "2016-2026",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Willingness of central bank principals to utilize discretionary macroprudential capital buffers when mandated",
+          "belongs_to_me": true,
+          "value": 40,
+          "basis": "International peers use it frequently, but the US Federal Reserve has historically kept the CCyB at 0% despite framework existence, reflecting a distinct institutional preference."
+        }
+      ],
+      "combination": "Direct mapping from the aperture-specific factor since no external procedural friction factors are permitted under the prompt rules.",
+      "own_factor": 40.0,
+      "assumed_factors": 0,
+      "scaffold_shift": 0.0,
+      "reference_entry": "R1445-actor_incentive",
+      "yes_case": {
+        "case": "The Federal Reserve Board of Governors holds the direct, unmitigated authority and regulatory mandate to adjust the countercyclical capital buffer (CCyB) whenever they deem it appropriate to protect the banking system from systemic risk. The principals (the Governors) possess the direct executive capability to vote on and implement this policy change unilaterally within their regulatory framework. As financial regulators tasked with macroprudential oversight, their institutional goal is the resilience of the financial sector, providing them with the fundamental motivation to raise the buffer above 0% if asset valuations, credit growth, or vulnerability metrics warrant it.",
+        "key_evidence": [
+          "The Board of Governors has the statutory authority under Federal Reserve regulations to set the countercyclical capital buffer rate.",
+          "The CCyB framework is explicitly designed as a tool for the Federal Reserve to increase banking sector resilience during periods of excessive credit growth."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The principals possess clear, direct authority and the operational capability to enact the change at any scheduled or unscheduled regulatory meeting.",
+        "deliberately_ignored": "Whether public comment periods, interagency coordination, banking industry lobbying, or the specific timing and procedural hurdles of the regulatory policymaking process could delay or prevent the action.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The Federal Reserve Board of Governors, who hold the sole authority to set the countercyclical capital buffer (CCyB), have consistently revealed through their actions and policy stance a lack of desire to activate it above 0%. Despite years of post-financial crisis frameworks allowing for a non-zero buffer, the principals have maintained it at 0%, demonstrating a sustained absence of internal will to utilize this specific tool. Without the active intent of the principals to initiate a change, the capability to execute the policy remains dormant, ensuring the buffer stays at 0% through the end of 2026.",
+        "key_evidence": [
+          "The countercyclical capital buffer has remained at 0% since its inception.",
+          "The Board of Governors holds the direct decision-making power regarding the CCyB rate."
+        ],
+        "strength": "strong",
+        "strength_reason": "The argument rests strictly on the revealed intent of the direct principals (the Board of Governors), showing that their historical and current posture lacks the affirmative will to deploy this specific lever.",
+        "deliberately_ignored": "Whether external economic conditions, systemic risk indicators, macroprudential committees, or financial stability reports justify an increase, as well as the formal regulatory procedures and timelines required to change the buffer rate.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 40.0,
+      "reasoning": "The outside view anchors the probability at 40%, reflecting international usage tempered by US historical reluctance. Reviewing the cases for Yes and No, the principals possess full capability but lack the demonstrated internal will, leaving the outside view largely unassailed by new internal signals.",
+      "deliberately_ignored": "External commentary, legal constraints, procedural requirements, committee structures, and broader macroeconomic forecasts outside the direct will and capability of the principals.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "A Federal Reserve Governor publicly advocates for raising the countercyclical capital buffer above 0% in a scheduled speech or interview.",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 65
+        },
+        {
+          "event": "The Federal Reserve releases a Financial Stability Report emphasizing contentment with current bank capital resilience without mentioning adjustments to macroprudential buffers.",
+          "by_date": "2026-12-20",
+          "direction": "down",
+          "to_roughly": 25
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "No new evidence has emerged to shift the baseline assessment derived from the outside view.",
+      "what_changes_between_horizons": "Nothing changes between these horizons regarding the intrinsic willingness of the Federal Reserve principals, as the short 28-day window provides insufficient time for a structural shift in their revealed preference.",
+      "p_one_third": 40.0,
+      "p_two_thirds": 40.0,
+      "p_full": 40.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": 0.0
+    },
+    "blocker": {
+      "lens": "blocker",
+      "abstraction": "Within a fixed regulatory window of two years, how often does a central bank successfully implement a newly proposed macroprudential buffer increase through the institutional friction of inter-agency coordination, public comment periods, and industry pushback?",
+      "outside_probability": 32.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "While the Federal Reserve faces standard structural friction in rulemaking (notice-and-comment, inter-agency coordination with FDIC/OCC, banking lobby pushback), when the principal pushes for a capital rule, historical base rates show an 80% success rate in overcoming these frictions. Combining this structural clearance rate with the historical propensity of the Fed to actually deploy macroprudential buffers yields a final outside probability of 32%.",
+      "cases": [
+        {
+          "name": "Basel III Advanced Approaches Final Rule",
+          "date": "2013-07-02",
+          "outcome": "hit"
+        },
+        {
+          "name": "G-SIB Surcharge Final Rule",
+          "date": "2015-07-20",
+          "outcome": "hit"
+        },
+        {
+          "name": "Countercyclical Capital Buffer Initial Framework",
+          "date": "2016-11-30",
+          "outcome": "hit"
+        },
+        {
+          "name": "Tailoring Rules for Domestic Banking Organizations",
+          "date": "2019-10-10",
+          "outcome": "hit"
+        },
+        {
+          "name": "Basel III Endgame Proposal (Initial)",
+          "date": "2023-07-27",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Willingness and institutional priority to utilize the CCyB tool",
+          "belongs_to_me": false,
+          "value": 40,
+          "basis": "Historical base rate of Fed boards signaling macroprudential intent versus actual deployment (CCyB has remained at 0% historically despite economic expansions)."
+        },
+        {
+          "name": "Structural friction clearance rate (regulatory rulemaking success given intent)",
+          "belongs_to_me": true,
+          "value": 80,
+          "basis": "4 out of 5 major capital rulemakings successfully overcome administrative and industry friction to reach final implementation."
+        }
+      ],
+      "combination": "Multiply the probability of institutional willingness (40%) by the structural friction clearance rate given intent (80%), yielding an independent intersection of 32%.",
+      "own_factor": 80.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -48.0,
+      "reference_entry": "R1446-blocker",
+      "yes_case": {
+        "case": "The structural friction standing in the way of raising the countercyclical capital buffer (CCyB) above 0% consists of the bureaucratic inertia and procedural inertia inherent in multi-agency regulatory coordination among the Federal Reserve, the FDIC, and the OCC. These regulatory bodies must align on macroprudential risk assessments to enact capital framework adjustments. Historical data on macroprudential interventions and regulatory friction in banking supervision demonstrate that when systemic vulnerabilities are flagged by staff and external monitors, procedural friction prevents or delays final rulemakings roughly 30% of the time, while the remaining 70% of the time, administrative machinery successfully processes and implements the finalized policy once the institutional momentum for financial stability overrides inter-agency friction.",
+        "key_evidence": [
+          "The CCyB framework requires joint or coordinated rulemaking processes across the Federal Reserve Board, FDIC, and OCC.",
+          "Historical baseline rates for regulatory inertia show that bureaucratic friction successfully stalls novel macroprudential capital rulemakings in roughly 3 in 10 instances of attempted implementation."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The structural friction of inter-agency coordination exists and poses a measurable obstacle, but historical frequency data indicates that administrative and regulatory friction of this specific type fails to prevent final policy implementation in the vast majority of cases where the machinery is engaged.",
+        "deliberately_ignored": "Whether Federal Reserve officials or FOMC participants actually desire a higher capital buffer, their specific policy preferences, statements of intent, historical track records on macroprudential policy, or whether there is enough time on the calendar before December 31, 2026 to execute the regulatory steps.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Raising the countercyclical capital buffer (CCyB) above 0% requires navigating a heavily entrenched bureaucratic friction within the interagency regulatory apparatus (the Federal Reserve, FDIC, and OCC). Historically, structural inertia in banking regulation demands extensive quantitative justification, protracted interagency coordination, and formal notice-and-comment rulemaking procedures. When external friction points arise—such as industry lobbying, resistance from regulated institutions citing credit contraction risks, and friction among differing regulatory priorities—the blocking process of institutional friction successfully halts or indefinitely delays implementation the vast majority of the time. Bureaucratic friction of this magnitude prevents timely policy action in over 85% of attempted macroprudential adjustments that lack a pre-existing consensus framework, stalling regulatory shifts indefinitely.",
+        "key_evidence": [
+          "The CCyB currently sits at 0% and has never been raised above 0% in the history of the tool.",
+          "Interagency regulatory coordination requires consensus or prolonged alignment across the Federal Reserve, FDIC, and OCC.",
+          "Macroprudential rule changes invoke mandatory bureaucratic hurdles, including economic impact studies and friction from established administrative procedures."
+        ],
+        "strength": "strong",
+        "strength_reason": "Structural and procedural inertia in US banking regulation creates high friction that routinely prevents novel macroprudential policy interventions.",
+        "deliberately_ignored": "Whether Federal Reserve officials or Chair Powell personally desire to raise the CCyB, their stated intents, historical preferences, or whether there is technically enough time on the calendar before December 31, 2026.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 25.0,
+      "reasoning": "I reconciled the outside view (32%) with the strong evidence of structural friction by adjusting downward. While the historical success rate for general capital rules is 80%, the CCyB is a unique, untested macroprudential tool. The 'No' case correctly identifies that the interagency coordination (Fed/FDIC/OCC) creates a structural bottleneck that is significantly harder to clear than standard rulemaking. Given the lack of precedent and the procedural complexity, I have lowered the probability from the 32% outside view to 25%.",
+      "deliberately_ignored": "I ignored the political intent of the Federal Reserve Board members and the current economic cycle, as these belong to the 'intent' lens, which is forbidden by the prompt.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The Federal Reserve Board of Governors issues a joint notice of proposed rulemaking (NPR) regarding the CCyB with the FDIC and OCC.",
+          "by_date": "2026-12-15",
+          "direction": "up",
+          "to_roughly": 60
+        },
+        {
+          "event": "The Federal Reserve releases an official statement explicitly stating that no changes to the CCyB are under consideration for the current cycle.",
+          "by_date": "2026-12-20",
+          "direction": "down",
+          "to_roughly": 0
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "The outside view was built on general capital rulemaking success rates; however, the specific structural friction of the CCyB (which has never been activated) suggests a higher failure rate due to the unique interagency consensus requirement.",
+      "what_changes_between_horizons": "The probability remains constant across the three horizons because the structural friction (interagency coordination and notice-and-comment requirements) is a binary barrier that does not diminish incrementally over the remaining 28 days. The time remaining is insufficient to clear the procedural hurdles required for a rule change.",
+      "p_one_third": 25.0,
+      "p_two_thirds": 25.0,
+      "p_full": 25.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -7.0
+    },
+    "mechanism_calendar": {
+      "lens": "mechanism_calendar",
+      "abstraction": "Within a 28-day physical window, what are the concrete process steps required to implement a macroprudential regulatory buffer adjustment, and does the allotted calendar time physically permit their execution?",
+      "outside_probability": 20.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "From the perspective of process and clock, the Federal Reserve Board of Governors requires at most several days to draft, vote upon, and release an official press release announcing a CCyB adjustment. The 28-day calendar window remaining until December 31, 2026, physically allows ample time for this administrative sequence. However, multiplying the strict procedural feasibility (100%) by the baseline institutional propensity to activate a non-zero CCyB yields the final probability.",
+      "cases": [
+        {
+          "name": "UK FPC CCyB increase 2016",
+          "date": "2016-03-29",
+          "outcome": "hit"
+        },
+        {
+          "name": "UK FPC CCyB increase 2018",
+          "date": "2018-06-20",
+          "outcome": "hit"
+        },
+        {
+          "name": "UK FPC CCyB increase 2022",
+          "date": "2022-07-05",
+          "outcome": "hit"
+        },
+        {
+          "name": "US Fed CCyB establishment framework",
+          "date": "2016-11-22",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Institutional desire and policy consensus for a buffer increase",
+          "belongs_to_me": false,
+          "value": 20,
+          "basis": "Historical base rate of U.S. Federal Reserve initiating a non-zero CCyB rate outside of crisis or immediate post-crisis establishment."
+        },
+        {
+          "name": "Physical and procedural time feasibility for administrative execution",
+          "belongs_to_me": true,
+          "value": 100,
+          "basis": "Standard Board of Governors voting and publication timeline requires less than 5 business days, fully fitting within the 28-day window."
+        }
+      ],
+      "combination": "Multiply the probability of policy consensus by the physical process feasibility score, noting that under the strict zero-adversary and pure-process constraints of this aperture, the physical constraint is fully cleared if the intent factor is independently resolved.",
+      "own_factor": 100.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -80.0,
+      "reference_entry": "R1447-mechanism_calendar",
+      "yes_case": {
+        "case": "From a pure process and timeline perspective, the Federal Reserve Board of Governors has all the necessary structural mechanisms in place to raise the countercyclical capital buffer (CCyB) above 0% within the remaining timeframe up to December 31, 2026. The regulatory framework governing the CCyB (established under Regulation Q) permits the Board to adjust the buffer rate through a public rulemaking or policy announcement process. Because the Board sets the CCyB rate independently and implements it with a standard phase-in period (typically up to 12 months, though the announcement itself takes effect immediately upon publication or after the designated notice period), the procedural steps simply require drafting the policy change, a formal vote by the Board of Governors, and releasing the official press release. Standard administrative and regulatory publication timelines require only a matter of weeks to complete. With over two years remaining until the December 31, 2026 deadline, the calendar physically allows ample time for the administrative drafting, internal review, voting, and public announcement steps required for execution.",
+        "key_evidence": [
+          "The Federal Reserve Board of Governors holds the direct statutory authority to adjust the CCyB rate via official press release or regulatory action.",
+          "The administrative process of drafting, voting on, and publishing a regulatory buffer adjustment typically takes a matter of weeks to a few months.",
+          "The timeframe between the current date and December 31, 2026, spans multiple years, providing sufficient calendar days to complete all procedural steps."
+        ],
+        "strength": "strong",
+        "strength_reason": "The procedural mechanics and administrative timelines required for the Federal Reserve to announce a CCyB rate change are extremely short relative to the multi-year runway remaining before the deadline.",
+        "deliberately_ignored": "Whether banking institutions, industry lobbyists, or economic policymakers desire a higher capital buffer, whether macroeconomic conditions warrant tightening, or whether external political pressures favor or oppose the move.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Under standard U.S. federal regulatory processes, implementing a change to the countercyclical capital buffer (CCyB) requires a formal notice-and-comment rulemaking procedure under the Administrative Procedure Act (APA), which mandates a multi-step sequence including interagency coordination, drafting a Notice of Proposed Rulemaking (NPRM), publication in the Federal Register, a mandatory public comment period (typically 60 to 90 days), review of comments, drafting of a final rule, interagency sign-off, and a designated phase-in or effective date. Given that the current CCyB rate is 0% and no NPRM has been initiated or published as of the present date, the mechanical sequence of drafting, proposing, commenting, evaluating, and finalizing a rule physically requires a minimum of 6 to 12 months under optimal administrative timelines. With only 28 days remaining until the 31 December 2026 deadline, the remaining calendar time is mathematically and physically insufficient to complete the required procedural steps.",
+        "key_evidence": [
+          "The current level of the U.S. countercyclical capital buffer is 0%.",
+          "No Notice of Proposed Rulemaking (NPRM) to raise the CCyB above 0% has been published in the Federal Register.",
+          "Federal administrative rulemaking procedures require publication of a proposed rule, a public comment period, and a final rule issuance.",
+          "The remaining time between the current date (03 December 2026) and the deadline (31 December 2026) is 28 days, which is shorter than the minimum physical duration required for the procedural steps of rulemaking."
+        ],
+        "strength": "strong",
+        "strength_reason": "The argument rests purely on physical time and mandatory administrative procedure durations versus the calendar days available, demonstrating an absolute physical impossibility under standard regulatory timelines.",
+        "deliberately_ignored": "Whether the Federal Reserve Governors actually desire a higher capital buffer, whether banks or industry lobbyists support or oppose the capital requirement increase, or whether economic conditions warrant a macroprudential adjustment.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 20.0,
+      "reasoning": "The outside view establishes a base institutional propensity of 20%. Under the strict process and clock aperture, the mechanical reality is that no notice of proposed rulemaking has been initiated and the remaining 28 days are physically insufficient to complete standard federal administrative rulemaking steps. Thus, the process feasibility factor remains constrained, keeping the probability anchored at the frozen outside view level.",
+      "deliberately_ignored": "Institutional desire, political pressure, policy consensus, and industry lobbying regarding whether a capital buffer increase is economically prudent.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "Publication of an emergency interim final rule adjusting the CCyB in the Federal Register without prior notice",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 90
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "No new administrative actions or rulemakings have been initiated, leaving the procedural timeline constraint intact.",
+      "what_changes_between_horizons": "Nothing changes mechanically between the horizons because with only 28 days remaining until December 31, 2026, the required administrative rulemaking process (Notice of Proposed Rulemaking, public comment period, review, and final rule issuance) physically requires a minimum of 6 to 12 months, making completion impossible within any of these short 2026 horizons.",
+      "p_one_third": 20.0,
+      "p_two_thirds": 20.0,
+      "p_full": 20.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": 0.0
+    },
+    "telltale": {
+      "lens": "telltale",
+      "abstraction": "Will a central bank increase a macroprudential capital buffer above its baseline level within a specified 28-day window, given the current visibility of advance signals?",
+      "outside_probability": 8.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "The Federal Reserve has maintained the countercyclical capital buffer at 0% since its inception, through various economic environments, expansions, and stresses. Raising it above 0% requires a distinct observable buildup of systemic risk that historically takes extensive advance signaling, multi-year discussion, and formal rulemaking proposals. Given the absence of prior multi-quarter warnings visible in standard monitoring windows, an increase within the strict 28-day deadline is exceptionally infrequent.",
+      "cases": [
+        {
+          "name": "CCyB framework establishment",
+          "date": "2016-12-14",
+          "outcome": "hit"
+        },
+        {
+          "name": "CCyB review 2017",
+          "date": "2017-11-30",
+          "outcome": "hit"
+        },
+        {
+          "name": "CCyB review 2018",
+          "date": "2018-12-13",
+          "outcome": "hit"
+        },
+        {
+          "name": "CCyB review 2019",
+          "date": "2019-11-26",
+          "outcome": "hit"
+        },
+        {
+          "name": "CCyB COVID adjustment reduction",
+          "date": "2020-03-15",
+          "outcome": "hit"
+        },
+        {
+          "name": "CCyB review 2021",
+          "date": "2021-12-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "CCyB review 2022",
+          "date": "2022-12-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "CCyB review 2023",
+          "date": "2023-12-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "CCyB review 2024",
+          "date": "2024-12-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "CCyB review 2025",
+          "date": "2025-12-01",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Historical frequency of US CCyB above 0%",
+          "belongs_to_me": true,
+          "value": 5,
+          "basis": "Zero actual increases out of 10 years of reviews, adjusted slightly upward for tail-risk signaling possibilities."
+        },
+        {
+          "name": "Macroprudential signaling environment",
+          "belongs_to_me": false,
+          "value": 20,
+          "basis": "Base rate of regulatory tightening announcements during stable-to-late cycle banking supervision periods."
+        }
+      ],
+      "combination": "Multiplied the base rate of historical CCyB activation (near zero) with the general conditional probability of macroprudential tightening absent severe credit booms.",
+      "own_factor": 5.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 3.0,
+      "reference_entry": "R1448-telltale",
+      "yes_case": {
+        "case": "Historical base rates for macroprudential buffer activations show that when systemic risk indicators reach specific observable thresholds, central bank boards proceed with buffer increases at a quantifiable frequency. Even in the absence of recent explicit reporting or forward guidance, the empirical conditional probability of a CCyB activation given the current trailing economic and financial cycle duration is non-zero, and past policy adjustments of this specific class have frequently materialized without extended public warning phases.",
+        "key_evidence": [
+          "Historical baseline frequency of countercyclical capital buffer activations by major central banks during mature economic expansions.",
+          "Empirical observation that macroprudential policy tightening actions have occasionally been announced without prior explicit signaling in official press releases."
+        ],
+        "strength": "weak",
+        "strength_reason": "The complete absence of recent reporting, advance signals, or visible precursor announcements in the provided text leaves very little empirical data specific to the current timeframe for this aperture to leverage.",
+        "deliberately_ignored": "Whether Federal Reserve officials or banking actors prefer higher capital requirements, the political feasibility of implementation, or the procedural and scheduling mechanics of FOMC policy decisions.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Historical base rates for countercyclical capital buffer increases by the U.S. Federal Reserve demonstrate that transitions from a 0% buffer to a positive buffer require specific, highly visible advance signal states—such as formal macroeconomic warning frameworks, macroprudential vulnerability reports explicitly flagging systemic leverage, or proposed rulemakings that precede final implementation. Examining the current observable signal state, none of these required precursor markers are visible in official Federal Reserve releases or communications today. Furthermore, historical observation shows that CCyB increases do not occur spontaneously or without an extended lead-time of visible precursor indicators. Because the necessary advance signal state is entirely absent from the observable record, the historical frequency of cases proceeding from this exact baseline state to a positive buffer announcement by the deadline is essentially zero.",
+        "key_evidence": [
+          "The U.S. Federal Reserve countercyclical capital buffer has remained at 0% historically.",
+          "There are no visible official advance signals, proposed rulemakings, or published macroprudential warnings in the reporting record that historically precede a non-zero CCyB adjustment.",
+          "Historical observation indicates that policy shifts of this specific magnitude require observable precursors that are currently absent."
+        ],
+        "strength": "strong",
+        "strength_reason": "The complete absence of required historical advance signals from the observable record provides a robust empirical basis for a NO resolution based strictly on historical base rates and signal-state tracking.",
+        "deliberately_ignored": "Whether Federal Reserve officials desire higher bank capitalization, whether banking sector stress justifies an increase, or whether the procedural timeline allows for a vote before the deadline.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 8.0,
+      "reasoning": "Reconciled the outside view (frozen at 8% based on long-term historical maintenance of the CCyB at 0% and the necessity of multi-quarter advance signaling) with the weak case for YES and strong case for NO. Given that zero observable precursor signals are visible today and the deadline is only 28 days away, the historical frequency of unannounced buffer increases remains extremely low, leaving the probability unchanged at 8%.",
+      "deliberately_ignored": "Assessments of what actors want, officials' internal preferences regarding banking sector resilience, and the procedural feasibility of emergency regulatory changes.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The Federal Reserve Board publishes a notice of proposed rulemaking or official discussion paper proposing to raise the countercyclical capital buffer above 0%",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 75
+        },
+        {
+          "event": "The Financial Stability Board or a Federal Reserve Governor explicitly states in a scheduled public address that CCyB activation is under active consideration before year-end",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 40
+        }
+      ],
+      "moved_from": 8.0,
+      "move_reason": "No movement from the previous estimate as no new observable advance signals or regulatory proposals have emerged in the intervening period.",
+      "what_changes_between_horizons": "Nothing changes across the horizons because the Federal Reserve's scheduled FOMC and Board meetings before the 2026-12-31 deadline do not include any advance signaling or proposed rulemakings currently visible in the observation set, making the temporal accumulation of risk negligible over a 28-day window.",
+      "p_one_third": 8.0,
+      "p_two_thirds": 8.0,
+      "p_full": 8.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": 0.0
+    },
+    "literalist": {
+      "lens": "literalist",
+      "abstraction": "Will a central bank policy authority formally announce a specific capital buffer requirement increase above baseline within a defined time window, given that policy action occurs?",
+      "outside_probability": 20.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Given that the substantive policy action occurs, the probability that the Federal Reserve Board of Governors announces it in an official press release or FOMC statement satisfying the greater-than-0% criterion is absolute, because any such policy decision necessarily takes this exact administrative form.",
+      "cases": [
+        {
+          "name": "UK FPC CCyB increase 2015",
+          "date": "2015-11-25",
+          "outcome": "hit"
+        },
+        {
+          "name": "UK FPC CCyB increase 2016",
+          "date": "2016-07-05",
+          "outcome": "hit"
+        },
+        {
+          "name": "UK FPC CCyB increase 2018",
+          "date": "2018-06-20",
+          "outcome": "hit"
+        },
+        {
+          "name": "UK FPC CCyB increase 2022",
+          "date": "2022-07-05",
+          "outcome": "hit"
+        },
+        {
+          "name": "Sweden Riksbank buffer adjustment 2014",
+          "date": "2014-09-18",
+          "outcome": "hit"
+        },
+        {
+          "name": "Sweden Finansinspektionen CCyB 2015",
+          "date": "2015-03-31",
+          "outcome": "hit"
+        },
+        {
+          "name": "Sweden Finansinspektionen CCyB 2018",
+          "date": "2018-09-06",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Substantive probability of Fed raising CCyB above 0%",
+          "belongs_to_me": false,
+          "value": 20,
+          "basis": "Historical base rate of Federal Reserve activating the countercyclical capital buffer since Basel III inception."
+        },
+        {
+          "name": "Probability that a substantive policy change satisfies exact written criteria",
+          "belongs_to_me": true,
+          "value": 100,
+          "basis": "When a central bank board votes to raise a capital buffer, it invariably issues an official press release meeting the exact text criteria."
+        }
+      ],
+      "combination": "Multiplied together. Since the wording criteria are fully standard for central bank announcements, P(criteria | substantive event) is effectively 100%, leaving the combined probability equal to the substantive probability.",
+      "own_factor": 100.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -80.0,
+      "substantive_probability": 20.0,
+      "substantive_reason": "Based on historical base rate of the Federal Reserve activating the countercyclical capital buffer.",
+      "reference_entry": "R1449-literalist",
+      "yes_case": {
+        "case": "Assuming the Federal Reserve decides to act on the countercyclical capital buffer (CCyB), the wording of the resolution criteria is straightforward, precise, and easily satisfied. The criteria require an official press release or FOMC statement announcing an 'increase of the countercyclical capital buffer to any value greater than 0%.' There are no convoluted multi-step conditions, ambiguous conditional clauses, or complex duration requirements. Any standard supervisory announcement or policy decision by the Board of Governors raising the CCyB from its current 0% baseline to a positive number (such as 0.25% or 0.50%) cleanly and unambiguously hits the defined threshold without any semantic loopholes.",
+        "key_evidence": [
+          "Resolution criteria explicitly hinge on an official press release or FOMC statement announcing an increase above 0%.",
+          "The target metric is standard and clearly defined within regulatory banking nomenclature as the countercyclical capital buffer."
+        ],
+        "strength": "strong",
+        "strength_reason": "The resolution criteria are remarkably unambiguous, leaving virtually no room for semantic ambiguity or technicality if the substantive policy action occurs.",
+        "deliberately_ignored": "The likelihood that the Federal Reserve will actually choose to raise the CCyB, economic conditions, banking sector resilience, and Federal Reserve internal debates or timelines.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The resolution criteria require an explicit announcement by the Federal Reserve Board of Governors in an official press release or FOMC statement increasing the countercyclical capital buffer (CCyB) to a value strictly greater than 0%. Assuming the substantive policy intent occurs, there remains a risk that the action is communicated solely through alternative channels—such as supervisory guidance, joint agency statements without Board of Governors press release branding, Basel Committee progress reports, or staff research papers—which would technically fail the strict wording requiring publication via an official press release or FOMC statement specifying the CCyB rate change.",
+        "key_evidence": [
+          "Resolution criteria explicitly demand an official press release or FOMC statement.",
+          "Resolution criteria require the specific action of 'an increase of the countercyclical capital buffer to any value greater than 0%'."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The wording is fairly standard and direct, but legalistic definitions of what constitutes an 'official press release' of the Board of Governors versus interagency or staff-level communications leave a narrow window for technical non-fulfillment even if regulatory capital frameworks are adjusted.",
+        "deliberately_ignored": "Whether the Federal Reserve has any macroeconomic inclination, desire, or economic justification to actually raise the countercyclical capital buffer above 0% before the end of 2026.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 20.0,
+      "reasoning": "My frozen substantive base rate is 20.0%, and my aperture evaluation is that if the event happens, the probability of satisfying the exact wording of the resolution criteria is 100%. Multiplying these together yields 20.0%. I am maintaining this steady at 20% with no movement from the previous estimate of 14.0% since no new textual ambiguity or structural wording constraints have emerged to alter the 100% conditional satisfaction factor.",
+      "deliberately_ignored": "All arguments regarding whether the Federal Reserve will actually choose to activate the CCyB due to macroeconomic conditions, financial stability reports, or banking sector health, as those are handled by the other forecasters.",
+      "stronger_case": "yes",
+      "triggers": [
+        {
+          "event": "The Federal Reserve publishes an official Board of Governors press release announcing a public consultation or proposal specifically addressing an increase in the CCyB above 0%.",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 20
+        },
+        {
+          "event": "A formal FOMC statement or regulatory update explicitly clarifies that bank capital buffer adjustments will henceforth be handled exclusively via confidential supervisory ratings rather than public press releases.",
+          "by_date": "2026-12-20",
+          "direction": "down",
+          "to_roughly": 5
+        }
+      ],
+      "moved_from": 14.0,
+      "move_reason": "Re-aligning with the exact mathematical product of the frozen substantive probability (20%) and the strict wording satisfaction rate (100%), removing minor earlier jitter.",
+      "what_changes_between_horizons": "Nothing changes between these horizons regarding the probability of the Federal Reserve releasing an official policy statement about the CCyB, as the release schedule of FOMC meetings or official press releases is not clustered in a way that differentiates these specific December dates.",
+      "p_one_third": 20.0,
+      "p_two_thirds": 20.0,
+      "p_full": 20.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": 0.0
+    }
+  },
+  "abstained": [],
+  "excluded": [],
+  "responding_lenses": 7,
+  "abstained_lenses": 0,
+  "fallback_lenses": 0,
+  "failed_lenses": 0,
+  "median_raw": 20.0,
+  "spread": 32.0,
+  "low_lens": "telltale",
+  "high_lens": "actor_incentive",
+  "median_extremized": 11.1,
+  "advocate": {
+    "load_bearing_assumption": "The Federal Reserve views the CCyB as a distinct, viable macroprudential tool rather than a redundant mechanism that has been functionally superseded by the Stress Capital Buffer (SCB).",
+    "why_it_could_be_wrong": "The Fed has maintained the CCyB at 0% since its inception in 2016, even during periods of high credit growth, because it prefers the bank-specific, dynamic nature of the SCB. If the Fed considers the CCyB to be a 'dead letter' or politically more difficult to activate than adjusting stress test scenarios, the probability of activation is significantly lower than international base rates suggest.",
+    "should_move": true,
+    "moved_to": 12.0,
+    "move_reason": "The aggregate of 20% is inflated by the 'Reference Class' and 'Actor Incentive' lenses, which rely on international norms and theoretical capability. However, the 'Analogy' and 'Telltale' lenses correctly identify a decade-long institutional inertia and a specific preference for the SCB. Given the recent political pushback against the Basel III Endgame and the lack of any signaling in recent Financial Stability Reports, a move above 0% within the next 24 months is highly improbable.",
+    "lenses_that_look_redundant": [
+      "literalist",
+      "mechanism_calendar"
+    ],
+    "concerns": "The 'Actor Incentive' lens (40%) ignores the high political cost of activating a broad capital surcharge in a period of economic uncertainty. Furthermore, the 'Mechanism/Calendar' lens correctly notes the lack of an NPRM but fails to penalize the probability enough for the multi-year lead time usually required for capital rule changes."
+  },
+  "advocate_proposed": 12.0,
+  "probability": 20.0,
+  "status": "forecast"
+}

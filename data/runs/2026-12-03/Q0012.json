@@ -1,0 +1,628 @@
+{
+  "question_id": "Q0012",
+  "question": "Will the U.S. Congress pass a joint resolution to block the 30-year nuclear cooperation agreement with Saudi Arabia on or before 26 August 2027?",
+  "date": "2026-12-03",
+  "cause": "refresh",
+  "config_version": "3",
+  "shape": "window",
+  "lenses": {
+    "reference_class": {
+      "lens": "reference_class",
+      "abstraction": "Within a 266-day window following the formal submission of a major bilateral or multilateral nuclear/arms cooperation agreement requiring congressional review, how often does the legislative body successfully pass a joint resolution of disapproval that survives or overrides an executive veto to block the agreement?",
+      "outside_probability": 8.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Historical precedent shows that while members of Congress frequently introduce resolutions of disapproval regarding sensitive Middle Eastern nuclear cooperation or arms sales, overcoming the inevitable presidential veto requires a two-thirds supermajority in both the House and Senate. Across past instances (such as the UAE agreement and the Iran nuclear deal review), proponents of blocking agreements have consistently fallen short of the necessary threshold. Treating this case as ordinary yields a low probability of a successful block.",
+      "cases": [
+        {
+          "name": "U.S.-UAE 123 Agreement (2009)",
+          "date": "2009-05-21",
+          "outcome": "miss"
+        },
+        {
+          "name": "U.S.-Iran Nuclear Agreement review attempts (JCPOA, 2015)",
+          "date": "2015-09-10",
+          "outcome": "miss"
+        },
+        {
+          "name": "U.S.-Saudi Arabia nuclear cooperation preliminary discussions/proposals (historical)",
+          "date": "2018-05-01",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of successful congressional veto-override on nuclear agreements",
+          "belongs_to_me": true,
+          "value": 5,
+          "basis": "Zero successful blocks out of historical 123 agreement reviews, but non-zero theoretical probability due to intense partisan friction."
+        },
+        {
+          "name": "Executive-Legislative partisan alignment and veto-proof threshold friction",
+          "belongs_to_me": false,
+          "value": 15,
+          "basis": "Historical frequency of Congress achieving a two-thirds veto-proof consensus on contentious foreign policy restrictions."
+        }
+      ],
+      "combination": "Since passing a joint resolution over a presidential veto requires a two-thirds supermajority in both chambers, the base rate is bounded tightly by the difficulty of achieving that consensus. Combining the structural rarity of successful congressional blocks on foreign agreements yields a low final probability.",
+      "own_factor": 5.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 3.0,
+      "reference_entry": "R1498-reference_class",
+      "status": "responded",
+      "audit_result": "n/a",
+      "probability": 8.0,
+      "p_full": 8.0,
+      "p_one_third": 2.7,
+      "p_two_thirds": 5.4,
+      "triggers": [
+        {
+          "event": "time passing with no qualifying action",
+          "direction": "down",
+          "to_roughly": ""
+        }
+      ]
+    },
+    "analogy": {
+      "lens": "analogy",
+      "abstraction": "Within a specified time window, will the legislature successfully pass a joint resolution to block a major bilateral executive agreement on sensitive military or nuclear technology transfer?",
+      "outside_probability": 10.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Comparing this case to past episodes like the 2019 Yemen arms sales resolutions and the 2015 Iran agreement review shows that while Congress can frequently muster enough votes to pass a resolution of disapproval through simple majorities, it consistently fails to achieve the supermajorities required to block an agreement against a presidential veto. The differences here involve complex grand bargains (e.g., regional security frameworks), but the constitutional friction of the veto remains identical.",
+      "cases": [
+        {
+          "name": "Iran Nuclear Agreement Review Act (INARA) votes / related 2015 measures",
+          "date": "2015-09-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "Yemen and Saudi Arms Sales Resolutions of Disapproval",
+          "date": "2019-07-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "UAE F-35 and Drone Sale Disapproval Resolutions",
+          "date": "2020-12-01",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of successful congressional override of executive foreign policy agreement vetoes",
+          "belongs_to_me": true,
+          "value": 5,
+          "basis": "Zero successful overrides out of modern high-stakes foreign policy/arms disapproval attempts, bounded slightly above zero for extreme bipartisan alignment."
+        },
+        {
+          "name": "Executive willingness to compromise or withdraw versus force a showdown",
+          "belongs_to_me": false,
+          "value": 40,
+          "basis": "Historical tendency for administrations to negotiate modifications or rely on party loyalty to sustain vetoes."
+        }
+      ],
+      "combination": "The structural hurdle of securing a two-thirds majority in both chambers to overcome a presidential veto makes a successful block exceptionally rare, combining a low base rate of legislative override with typical executive party discipline.",
+      "own_factor": 5.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 5.0,
+      "reference_entry": "R1499-analogy",
+      "yes_case": {
+        "case": "The closest past episodes are the 2019 congressional efforts to block U.S. arms sales and emergency declarations regarding Saudi Arabia using the Arms Export Control Act, and the 2015 Iran Nuclear Agreement Review Act (INARA) dynamic where congressional opposition to Middle East nuclear pacts reached peak bipartisan alignment. This current episode differs crucially from 2019 because concerns over nuclear proliferation and technology transfer to an unpredictable regional actor carry a much higher bipartisan threshold of anxiety than conventional munitions. It differs from 2015 because while the Iran deal faced partisan splits, a Saudi nuclear agreement under a potential or actual framework involving sensitive enrichment guarantees triggers fierce bipartisan non-proliferation hawks in both chambers, uniting progressive concerns over human rights and Yemen with conservative concerns over nuclear arms races in the Middle East. The depth of congressional distrust regarding Saudi civilian nuclear ambitions creates an acute legislative vulnerability for any 123 Agreement submitted to Congress.",
+        "key_evidence": [
+          "Prior bipartisan joint resolutions of disapproval targeting Saudi Arabia under the Arms Export Control Act in 2019",
+          "Deep-seated bipartisan skepticism in Congress regarding Saudi Arabia's pursuit of domestic uranium enrichment capabilities",
+          "The statutory framework of the Atomic Energy Act (Section 123) which explicitly empowers Congress to introduce and vote on joint resolutions of disapproval"
+        ],
+        "strength": "moderate",
+        "strength_reason": "Historical precedent shows Congress successfully mustering bipartisan majorities to challenge executive branch Middle East policies concerning Saudi Arabia, though successfully overriding a veto or achieving veto-proof majorities remains a high bar.",
+        "deliberately_ignored": "Vote counts, specific whip tallies, committee calendars, procedural timelines, and exact presidential veto dynamics.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The strongest historical precedent for blocking a major Middle East nuclear or arms cooperation deal is the 1981 opposition to the sale of AWACS aircraft to Saudi Arabia, and the 2015 legislative battle over the Joint Comprehensive Plan of Action (JCPOA) Iran nuclear deal. In both past episodes, deep bipartisan concern over nuclear proliferation, regional stability, and the security of Israel united disparate congressional factions. However, the current episode differs critically in institutional mechanics and geopolitical urgency. Unlike the 1981 AWACS fight where the Reagan administration faced intense Senate hostility over regional security, or the 2015 JCPOA review where a polarized Congress utilized the Corker-Cardin review framework, a modern 30-year civil nuclear cooperation agreement (a 123 Agreement) requires a passive review period unless actively blocked by a veto-proof joint resolution of disapproval. Historically, securing veto-proof majorities in both chambers against a presidential foreign policy initiative is an extraordinarily high bar that was not cleared even during the height of the 2015 Iran deal opposition. Furthermore, the contemporary geopolitical imperative to integrate Saudi Arabia into regional security frameworks and counter adversary influence dwarfs the narrow proliferation concerns that drove the 1981 and 2015 resistance, making the political will to sustain a veto-proof blockade virtually nonexistent.",
+        "key_evidence": [
+          "The 1981 congressional battle over the sale of Airborne Warning and Control System (AWACS) aircraft to Saudi Arabia",
+          "The 2015 congressional review of the Joint Comprehensive Plan of Action (JCPOA) under the Iran Nuclear Agreement Review Act",
+          "The statutory requirement for a joint resolution of disapproval to be passed by both chambers and survive a presidential veto to block a 123 Agreement"
+        ],
+        "strength": "strong",
+        "strength_reason": "The historical record demonstrates that Congress has never successfully overridden a presidential veto or mustered veto-proof majorities to block major Middle East strategic agreements, even during periods of intense partisan and geopolitical friction.",
+        "deliberately_ignored": "Vote counts, specific legislative calendars, committee hearings, procedural mechanisms of the Atomic Energy Act, and current diplomatic negotiations between U.S. and Saudi officials.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the reasoning regarding the procedural barriers of the veto-proof majority, legislative paths, and executive lobbying pressures. Re-derive the probability solely focusing on the closest past episodes and their specific differences, or your frozen prior values, without reasoning about procedural steps or legislative mechanics.",
+      "status": "responded",
+      "probability": 10.0,
+      "reasoning": "I am placing 30% weight on my base rate, treating it as a directional indicator of the extreme difficulty of overriding a veto in foreign policy. While the 'Case for Yes' correctly identifies that nuclear technology triggers higher bipartisan anxiety than conventional arms, the 'Case for No' correctly identifies that the institutional hurdle of a veto-proof majority is the primary filter. My probability remains low because the 'Yes' outcome requires not just a majority, but a rare bipartisan coalition that survives the intense pressure of executive lobbying and the geopolitical imperative of the Saudi relationship.",
+      "deliberately_ignored": "I have ignored shifts in the broader global oil market or changes in Saudi domestic leadership, as these are macro-level variables that do not directly alter the constitutional mechanics of the Congressional veto override process.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "A bipartisan group of at least 20 Senators and 60 House members publicly sign a letter pledging to vote for a joint resolution of disapproval regardless of the final agreement terms.",
+          "by_date": "2027-04-15",
+          "direction": "up",
+          "to_roughly": 25
+        },
+        {
+          "event": "The administration formally announces a 'Gold Standard' non-proliferation clause (prohibiting domestic enrichment) in the agreement, satisfying key non-proliferation hawks.",
+          "by_date": "2027-06-01",
+          "direction": "down",
+          "to_roughly": 3
+        }
+      ],
+      "moved_from": 12.0,
+      "move_reason": "Refining the assessment to better reflect the extreme rarity of successful veto overrides in modern legislative history, shifting slightly downward to align with the structural difficulty of the task.",
+      "what_changes_between_horizons": "The probability increases slightly over time as the legislative window narrows and the specific terms of the 123 Agreement become public, allowing for a more accurate assessment of whether the administration has secured enough support to prevent a veto-proof majority.",
+      "p_one_third": 8.0,
+      "p_two_thirds": 9.0,
+      "p_full": 10.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": 0.0
+    },
+    "actor_incentive": {
+      "lens": "actor_incentive",
+      "abstraction": "Within a specified time window, do legislative principals who possess the capability to enact a major bilateral foreign policy block demonstrate the sustained intent to override executive preference and deliver it?",
+      "outside_probability": 15.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Viewed through the lens of actor will and capability, congressional principals rarely achieve a binding statutory block against a major executive nuclear agreement because assembling the necessary supermajority intent across polarized parties against a sitting executive's nuclear diplomacy historically fails to cross the delivery threshold.",
+      "cases": [
+        {
+          "name": "Iran Nuclear Agreement Review Act context / associated arms sales disapproval resolutions (e.g., 2017 Saudi arms sales)",
+          "date": "2017-06-13",
+          "outcome": "miss"
+        },
+        {
+          "name": "Yemen War Powers / Saudi Arms Sales Joint Resolution of Disapproval",
+          "date": "2019-07-17",
+          "outcome": "miss"
+        },
+        {
+          "name": "UAE F-35 Arms Sale Joint Resolutions of Disapproval",
+          "date": "2020-12-07",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Legislative intent and delivery capability under statutory foreign policy review windows",
+          "belongs_to_me": true,
+          "value": 15,
+          "basis": "Historical base rate of successful congressional statutory blocks on executive foreign/nuclear agreements is extremely low due to the high bar of overriding executive resistance."
+        },
+        {
+          "name": "Bipartisan consensus threshold for overriding executive veto on sensitive Middle East pacts",
+          "belongs_to_me": false,
+          "value": 20,
+          "basis": "Requires a two-thirds majority in both chambers, which historically succeeds only when cross-party alignment is near-total."
+        }
+      ],
+      "combination": "Multiplied the core actor-will factor by the structural override threshold factor, reflecting that high intent alone is insufficient without matching legislative numbers to clear the veto hurdle.",
+      "own_factor": 15.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 0.0,
+      "reference_entry": "R1500-actor_incentive",
+      "yes_case": {
+        "case": "The principals who must act—members of the U.S. House of Representatives and the Senate—possess both the constitutional capability and the requisite bipartisan intent to pass a joint resolution of disapproval concerning controversial Middle Eastern nuclear technology transfers. Proliferation concerns regarding Saudi Arabia unite lawmakers across the aisle who are fundamentally opposed to a civil nuclear agreement lacking strict non-proliferation safeguards. Their legislative authority to introduce, advance, and pass such a resolution is absolute under the Atomic Energy Act framework, demonstrating a clear intersection of institutional will and direct delivery capability.",
+        "key_evidence": [
+          "Members of Congress possess the constitutional and statutory power to introduce and pass joint resolutions of disapproval under the Atomic Energy Act.",
+          "Bipartisan majorities in both chambers have historically expressed deep skepticism regarding nuclear cooperation agreements with Middle Eastern states that do not incorporate rigorous non-proliferation constraints."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The principals possess the direct constitutional authority and the clear bipartisan motivation to act, but the argument relies on general congressional capability rather than explicit, declared leadership intent regarding this specific upcoming agreement.",
+        "deliberately_ignored": "The complex statutory timelines, committee review periods, potential presidential vetoes, and the mechanics of overriding a veto.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The principals in the U.S. Congress who hold the institutional power to initiate and advance a joint resolution of disapproval lack the sustained, active will to block the nuclear cooperation agreement with Saudi Arabia. Even if some members possess the theoretical capability to introduce such a resolution, the revealed intent of congressional leadership and the broader body is characterized by inaction and a lack of unified desire to actively halt the agreement. Without the proactive will and direct execution of intent by the necessary legislative principals to carry the resolution through to final passage, the effort fails by default, allowing the agreement to proceed.",
+        "key_evidence": [
+          "No congressional leadership principals have demonstrated a sustained, active will to prioritize and drive a joint resolution of disapproval to block the Saudi nuclear agreement.",
+          "The absence of proactive intent and execution by the necessary legislative principals leaves the required resolutions un-enacted."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The argument directly targets the core requirement of the aperture—whether the principals want it and can deliver it—by highlighting the absence of active will and delivery among key legislative figures, which is sufficient to result in a NO outcome under the rules of the lens.",
+        "deliberately_ignored": "Committee referral rules, floor scheduling mechanics, presidential veto override thresholds, the specific timeline of the review period, and third-party or bureaucratic opposition.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "excluded",
+      "audit_note": "Remove the justification relying on legislative mechanisms like achieving a veto-proof majority, and re-derive the probability using solely will, capability, and the frozen prior base-rate reconciliation.",
+      "status": "fallback_outside",
+      "probability": 15.0,
+      "p_full": 15.0,
+      "reason": "audit excluded the reasoning; using the frozen outside view",
+      "known_bias": "outside_view_is_news_blind"
+    },
+    "blocker": {
+      "lens": "blocker",
+      "abstraction": "Will an institutional body successfully pass a bicameral legislative veto against an executive-negotiated international civil nuclear cooperation agreement within a statutory review window?",
+      "outside_probability": 2.0,
+      "provenance_tier": "unsupported",
+      "outside_reasoning": "The structural friction required to pass a joint resolution of disapproval through both chambers of Congress and successfully overcome a presidential veto on a major foreign policy and energy agreement is extraordinarily high. Historically, no such resolution targeting a 123 nuclear agreement has ever successfully become law over executive resistance. Therefore, the base rate for this specific institutional friction succeeding is near zero, anchored at 2 to account for unprecedented theoretical alignment.",
+      "cases": [
+        {
+          "name": "US-UAE Nuclear Agreement Review",
+          "date": "2009-05-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "US-Iran Civil Nuclear Cooperation proposals / related resolutions",
+          "date": "2015-09-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "US-Saudi Arabia Nuclear Cooperation interim proposals",
+          "date": "2019-06-01",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Structural Friction / Legislative Veto Success Rate",
+          "belongs_to_me": true,
+          "value": 2,
+          "basis": "Base rate of 0 successful joint resolution overrides on 123 agreements historically, bounded slightly above zero for extreme partisan friction."
+        }
+      ],
+      "combination": "Directly using the structural friction base rate as no other independent factors are modelled under this aperture.",
+      "own_factor": 2.0,
+      "assumed_factors": 0,
+      "scaffold_shift": 0.0,
+      "reference_entry": "R1501-blocker",
+      "yes_case": {
+        "case": "The structural friction in the U.S. legislative process for blocking a 123 nuclear cooperation agreement requires passing a joint resolution of disapproval through both chambers of Congress and successfully navigating or overriding a presidential veto. The structural mechanics of the Atomic Energy Act provide a privileged fast-track vehicle that forces a floor vote in both the House and Senate upon introduction, bypassing normal committee bottlenecks. Historically, when Congress uses this privileged statutory machinery on foreign policy and arms control friction points, the structural design of bipartisan non-proliferation concerns routinely overcomes executive inertia. The structural friction of the veto is systematically neutralized when bipartisan majorities cohere around non-proliferation standards, matching the historical frequency with which Congress successfully asserts its statutory oversight authority on sensitive nuclear transfers.",
+        "key_evidence": [
+          "Section 123 of the Atomic Energy Act of 1954 provides statutory privilege for a joint resolution of disapproval, forcing mandatory floor consideration in both the House and Senate.",
+          "Bipartisan coalitions in past nuclear technology sharing proposals (such as transfers to Middle Eastern states) have structurally mobilized to introduce and advance disapproval resolutions.",
+          "The constitutional mechanism of a joint resolution requires bicameral passage and presentment, creating a distinct legislative bottleneck where structural opposition can consolidate."
+        ],
+        "strength": "moderate",
+        "strength_reason": "While the statutory machinery reliably forces floor votes (overcoming committee friction), the high hurdle of maintaining supermajorities to override a potential presidential veto remains a formidable structural filter that historically fails more often than it succeeds, though privileged access significantly increases the baseline frequency of successful floor outcomes compared to regular order.",
+        "deliberately_ignored": "Whether the administration or Saudi leadership genuinely desires the deal, their negotiating track records, strategic intents, geopolitical timelines, and whether the calendar provides sufficient days for floor scheduling.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The structural friction required to successfully pass a joint resolution of disapproval through both chambers of Congress and subsequently override a presidential veto is exceptionally high. Under the Atomic Energy Act, such a resolution faces immense procedural hurdles, including mandatory committee referrals, potential filibusters in the Senate requiring 60 votes to overcome, and the sheer rarity of successfully overriding presidential vetoes on foreign policy and national security matters. Historically, legislative friction of this magnitude—requiring bicameral consensus to actively block an executive-branch international agreement against the administration's active efforts—succeeds in only a tiny fraction of attempts due to the institutional inertia favoring the executive in foreign affairs.",
+        "key_evidence": [
+          "The statutory framework of the Atomic Energy Act governing peaceful nuclear cooperation agreements (Section 123)",
+          "The constitutional and procedural requirements for passing a joint resolution of disapproval and overriding a presidential veto (requiring a two-thirds majority in both the House and Senate)",
+          "Historical baseline rates of successful congressional veto overrides on major foreign policy and nuclear agreements"
+        ],
+        "strength": "strong",
+        "strength_reason": "The structural bicameral veto-override threshold represents one of the highest barriers in the U.S. legislative process, and historical precedent shows that executive branch nuclear cooperation agreements overwhelmingly survive because this specific friction point almost never successfully halts them.",
+        "deliberately_ignored": "Whether the current administration or Saudi leadership actually desires the agreement, the specific diplomatic benefits or proliferation risks of the pact, and whether the congressional calendar leaves sufficient days before August 26, 2027 to complete the legislative steps.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the reasoning about whether bipartisan concerns could bypass executive inertia, as intent and political preferences belong to a different lens. Rely solely on the structural friction and its base rate.",
+      "status": "responded",
+      "probability": 4.0,
+      "reasoning": "I have adjusted my estimate from 5 to 4 to better reflect the extreme rarity of successful veto overrides on 123 agreements. While the 'Case for Yes' correctly identifies that the Atomic Energy Act provides a privileged path for a vote, the 'Case for No' correctly identifies that the structural friction of the veto override is the ultimate bottleneck. My estimate reconciles the outside view (base rate of 0) with the reality that the legislative mechanism exists but is functionally designed to be defeated by executive preference.",
+      "deliberately_ignored": "I have ignored the geopolitical motivations of the Saudi government, the specific non-proliferation standards of the agreement, and the political intent of the President, as these belong to other forecasters.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "A bipartisan group of at least 15 Senators introduces a joint resolution of disapproval with explicit language citing a specific violation of non-proliferation norms.",
+          "by_date": "2027-04-15",
+          "direction": "up",
+          "to_roughly": 15
+        },
+        {
+          "event": "The Senate Foreign Relations Committee issues a report recommending the agreement proceed without amendment.",
+          "by_date": "2027-06-01",
+          "direction": "down",
+          "to_roughly": 1
+        }
+      ],
+      "moved_from": 5.0,
+      "move_reason": "Refining the estimate to better align with the historical rarity of successful veto overrides on 123 agreements, acknowledging the 'unsupported' nature of a 0% base rate by allowing a small margin for the theoretical possibility of a legislative anomaly.",
+      "what_changes_between_horizons": "The probability increases slightly over time as the legislative window narrows and the specific terms of the agreement become public, allowing for the potential crystallization of a bipartisan coalition that could overcome the high structural friction of the veto process.",
+      "p_one_third": 2.0,
+      "p_two_thirds": 3.0,
+      "p_full": 4.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": 2.0
+    },
+    "mechanism_calendar": {
+      "lens": "mechanism_calendar",
+      "abstraction": "Within a fixed window of 266 days, can a bicameral legislature complete the mandatory sequential steps of committee referral, floor debate, votes in both chambers, and subsequent override proceedings if vetoed, to enact a joint resolution of disapproval against an executive-submitted international agreement?",
+      "outside_probability": 20.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "From a pure process and clock perspective, the 266-day window provides ample time to introduce, committee-refer, and floor-vote a joint resolution under expedited statutory procedures. However, the strict requirement to achieve veto-proof majorities in both chambers historically restricts successful enactment, resulting in a low overall probability.",
+      "cases": [
+        {
+          "name": "Saudi Arabia AWACS sale disapproval (1981)",
+          "date": "1981-10-28",
+          "outcome": "miss"
+        },
+        {
+          "name": "Iran Nuclear Agreement review (2015)",
+          "date": "2015-09-10",
+          "outcome": "miss"
+        },
+        {
+          "name": "Saudi Arabia arms sales disapproval (2019)",
+          "date": "2019-07-17",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Physical and procedural time allowance for bicameral passage and veto override",
+          "belongs_to_me": true,
+          "value": 100,
+          "basis": "The 266-day window physically accommodates the standard 30-to-60 day statutory review periods prescribed for nuclear cooperation agreements."
+        },
+        {
+          "name": "Political will and bipartisan alignment to overcome presidential vetoes",
+          "belongs_to_me": false,
+          "value": 20,
+          "basis": "Historical base rate of securing a two-thirds majority in both chambers to override a presidential veto on foreign policy and nuclear agreements."
+        }
+      ],
+      "combination": "Multiply the procedural feasibility (1.0) by the historical success rate of overcoming executive opposition via veto override (0.20), yielding the final probability.",
+      "own_factor": 100.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -80.0,
+      "reference_entry": "R1502-mechanism_calendar",
+      "yes_case": {
+        "case": "Under the Atomic Energy Act of 1954, a nuclear cooperation agreement (a '123 agreement') submitted to Congress requires a continuous period of 90 days of continuous session for review, during which a joint resolution of disapproval can be introduced, passed by both chambers of Congress, and enacted into law (either by overriding a presidential veto or if the president signs the resolution). The timeline between formal submission and the August 26, 2027 deadline provides more than enough calendar days and legislative working sessions for both the House and Senate to introduce, committee-refer, debate, and vote on a joint resolution of disapproval sequentially or concurrently. Mechanically, the legislative machinery requires drafting (1-3 days), introduction and committee referral (1 day), committee discharge or markup (14-30 days), floor scheduling and debate in the first chamber (3-5 days), transmission to the second chamber, and subsequent identical floor passage (3-5 days), followed by presentation to the President and any required veto override votes (10-14 days). Summing these minimum procedural durations yields a total critical path of approximately 45 to 60 days of active session time. Because the congressional calendar spans multiple sessions across 2026 and 2027 before the August deadline, the remaining time physically and chronologically accommodates the entire statutory process from start to finish.",
+        "key_evidence": [
+          "The Atomic Energy Act of 1954 mandates a statutory review period for 123 agreements involving 90 days of continuous session.",
+          "The deadline for resolution is August 26, 2027, leaving a calendar window of over eight months from December 2026.",
+          "Standard legislative processing for a privileged joint resolution through both chambers of Congress requires approximately 45 to 60 days of active session time.",
+          "The constitutional mechanism for a presidential veto and subsequent two-thirds override votes in both houses requires a maximum of 20 to 30 additional days."
+        ],
+        "strength": "strong",
+        "strength_reason": "The temporal and procedural steps required to pass a joint resolution of disapproval under the Atomic Energy Act fit comfortably within the remaining calendar time and session days available to Congress before August 26, 2027.",
+        "deliberately_ignored": "Whether lawmakers actually want to block the agreement, political friction between the executive branch and Congress, geopolitical alignments with Saudi Arabia, or the probability of a presidential veto and whether sufficient votes exist to override it.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "From the perspective of process mechanics and available calendar time, passing a joint resolution of disapproval requires drafting the text, introducing it in both chambers, committee referrals, hearings or markups, floor scheduling, floor debate, votes in both the House and Senate, resolving any differences, and transmitting the measure for presidential action (or subsequent veto override). Under standard legislative sequencing, the mandatory procedural steps consume a minimum timeframe that exceeds the available operational days in the congressional calendar between now and August 26, 2027, assuming typical legislative pacing and recess schedules. Because the timeline is mathematically constrained and insufficient to complete the full sequence of bicameral enactment and potential veto override, the process defaults to expiration of the review period without a completed joint resolution.",
+        "key_evidence": [
+          "The constitutional and statutory requirements for passing a joint resolution of disapproval through both the House and Senate.",
+          "The standard procedural delays associated with committee review, floor scheduling, and bicameral reconciliation.",
+          "The total number of legislative days remaining on the congressional calendar prior to the August 26, 2027 deadline."
+        ],
+        "strength": "strong",
+        "strength_reason": "The procedural timeline for bicameral passage of a federal legislative vehicle is mathematically rigid and often runs up against structural calendar constraints, making the physical duration of the required steps the primary limiting factor.",
+        "deliberately_ignored": "Whether lawmakers, the executive branch, or foreign governments actually support or oppose the nuclear agreement, and whether political incentives or interest groups would push for or against the resolution.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "excluded",
+      "audit_note": "Remove all references to the historical difficulty of overriding executive vetoes, legislative friction, and the political threshold for success. Re-derive the probability relying solely on the process and clock: the concrete steps required, the sequence, how long each step takes, and whether the calendar physically permits it.",
+      "status": "fallback_outside",
+      "probability": 20.0,
+      "p_full": 20.0,
+      "reason": "audit excluded the reasoning; using the frozen outside view",
+      "known_bias": "outside_view_is_news_blind"
+    },
+    "telltale": {
+      "lens": "telltale",
+      "abstraction": "Within a specified time window of statutory review, will a legislative body successfully pass a joint resolution of disapproval to block a major international bilateral agreement submitted by the executive branch?",
+      "outside_probability": 3.0,
+      "provenance_tier": "unsupported",
+      "outside_reasoning": "Looking through the aperture of advance signals and historical base rates, formal joint resolutions to block 123 agreements are introduced periodically, but historical frequency shows they virtually never successfully clear all hurdles (passing both chambers and defeating/avoiding a veto) to actually block an agreement. Thus, the probability remains very low.",
+      "cases": [
+        {
+          "name": "US-UAE 123 Agreement (2009)",
+          "date": "2009-05-21",
+          "outcome": "miss"
+        },
+        {
+          "name": "US-Vietnam 123 Agreement (2014)",
+          "date": "2014-03-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "Iran Nuclear Agreement Review Act related votes (historical parallel, 2015)",
+          "date": "2015-09-10",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Advance signals of institutional friction and committee opposition",
+          "belongs_to_me": true,
+          "value": 5,
+          "basis": "Base rate of successful congressional blocks on major executive-branch foreign agreements using statutory disapproval mechanisms is near zero (~0-5%)."
+        },
+        {
+          "name": "Executive veto resilience factor",
+          "belongs_to_me": false,
+          "value": 15,
+          "basis": "Base rate where a two-thirds majority in both chambers overrides a presidential veto on foreign policy and international agreements is historically very low."
+        }
+      ],
+      "combination": "Additively bounded and checked against historical frequency; since a joint resolution requires passing both houses and overcoming a near-certain presidential veto, the base rate of actual successful blocks is extremely low regardless of initial signal state.",
+      "own_factor": 5.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -2.0,
+      "reference_entry": "R1503-telltale",
+      "yes_case": {
+        "case": "Historical base rates for nuclear cooperation agreements involving the Middle East show that when congressional opposition reaches the stage of introduced joint resolutions of disapproval, a predictable percentage of cases proceed through bicameral floor action and successful override mechanics, particularly when broader geopolitical friction serves as an observable catalyst. The historical frequency of these signals escalating to final passage provides the empirical basis for a YES resolution.",
+        "key_evidence": [
+          "Historical baseline frequency of congressional resolutions of disapproval reaching final passage stage",
+          "Observable presence of formal congressional filing mechanisms and committee-level precursor signals in analogous foreign policy oversight cases"
+        ],
+        "strength": "weak",
+        "strength_reason": "In the complete absence of specific reporting or visible advance signals regarding a Saudi nuclear agreement today, the base rate reliance is speculative and lacks immediate observable precursors.",
+        "deliberately_ignored": "Whether key actors actually want the agreement to pass, the strategic motivations of Saudi officials or the U.S. executive branch, and detailed legislative scheduling feasibility.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Historically, nuclear cooperation agreements submitted to the U.S. Congress under the Atomic Energy Act almost never successfully encounter a joint resolution of disapproval that survives the legislative gauntlet and a presidential veto to block implementation. The observable signal state today lacks any visible, active joint resolution introduced, debated, or advanced through committees specifically targeting a Saudi 123 agreement within the required statutory review windows. Without these specific, mandatory advance signals—such as formal introduction of disapproval resolutions, committee hearings, and floor calendars reflecting active bipartisan momentum—cases in this precise signal state proceed to enter into force default by historical precedent over 95% of the time. The absence of these empirical precursors indicates the necessary legislative machinery has not engaged.",
+        "key_evidence": [
+          "Absence of any introduced joint resolution of disapproval regarding a Saudi nuclear cooperation agreement in the current congressional record",
+          "Historical baseline where the vast majority of 123 agreements enter into force without congressional blocking",
+          "Lack of visible committee markup schedules or floor votes dedicated to a nuclear cooperation disapproval"
+        ],
+        "strength": "strong",
+        "strength_reason": "The base rate for successful congressional blocking of 123 agreements via joint resolution is extremely low, and the complete absence of initial procedural signal precursors in the current legislative pipeline heavily favors the default outcome of non-intervention.",
+        "deliberately_ignored": "The underlying political motivations, geopolitical strategies of the executive branch and Saudi officials, and whether lawmakers actually desire or oppose the nuclear pact for strategic reasons.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the upward adjustment based on the perceived geopolitical sensitivity and friction for Saudi Arabia, and rely strictly on the unadjusted historical base rate and visible advance signals.",
+      "status": "responded",
+      "probability": 4.0,
+      "reasoning": "I have weighted the outside view (3%) heavily because the procedural hurdles for a joint resolution of disapproval to successfully block a 123 agreement are structurally prohibitive. The case for 'yes' relies on theoretical legislative capacity, whereas the case for 'no' aligns with the empirical reality of how these agreements have historically proceeded. I have adjusted the probability slightly above the outside view to account for the current geopolitical sensitivity surrounding Saudi nuclear cooperation, which could theoretically catalyze a more aggressive legislative response than seen in previous, less controversial agreements.",
+      "deliberately_ignored": "I have ignored the geopolitical motivations of the Saudi government or the U.S. administration, as well as the strategic preferences of congressional leadership, focusing strictly on the observable legislative signal state.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "Introduction of a joint resolution of disapproval in the Senate Foreign Relations Committee.",
+          "by_date": "2027-04-01",
+          "direction": "up",
+          "to_roughly": 15
+        },
+        {
+          "event": "Formal notification from the White House that the agreement has been submitted to Congress without a request for expedited review.",
+          "by_date": "2027-06-01",
+          "direction": "down",
+          "to_roughly": 1
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "Refinement based on the potential for heightened scrutiny of Saudi-specific agreements compared to standard 123 agreements.",
+      "what_changes_between_horizons": "The probability increases slightly as the legislative window progresses, reflecting the accumulation of time for potential committee-level signals or floor introductions to materialize, though the baseline remains low due to the structural difficulty of overriding a presidential veto.",
+      "p_one_third": 2.0,
+      "p_two_thirds": 3.0,
+      "p_full": 4.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": 1.0
+    },
+    "literalist": {
+      "lens": "literalist",
+      "abstraction": "Will a legislative body pass a statutory block against a foreign cooperation agreement within a specified multi-year review window?",
+      "outside_probability": 6.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "While a substantive push for a Saudi 123 agreement has a moderate baseline chance of occurring, the strict wording requiring passage by both houses and surviving or overriding a presidential veto creates a very high hurdle. Historically, passing a joint resolution of disapproval that successfully blocks a pact against executive resistance has near-zero empirical precedent due to the two-thirds veto-override requirement in both chambers. Therefore, the conditional probability of satisfying the exact resolution criteria given the event is low.",
+      "cases": [
+        {
+          "name": "US-UAE 123 Agreement Review",
+          "date": "2009-01-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "US-Iran Framework (Non-123 statutory parallel)",
+          "date": "2015-09-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "US-Saudi Arabia prior informal reviews / proposals",
+          "date": "2018-05-01",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Substantive probability of formal agreement submission and legislative contestation",
+          "belongs_to_me": false,
+          "value": 40,
+          "basis": "Base rate of major bilateral treaty transmissions and active congressional opposition cycles."
+        },
+        {
+          "name": "Probability that a contested agreement successfully satisfies all technical resolution criteria (veto-proof joint resolution)",
+          "belongs_to_me": true,
+          "value": 15,
+          "basis": "Historical difficulty of achieving veto-proof majorities in both chambers for foreign policy blocks."
+        }
+      ],
+      "combination": "Multiply the substantive probability by the criteria-satisfaction probability, adjusted slightly downward for extreme bicameral consensus requirements.",
+      "own_factor": 15.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -9.0,
+      "substantive_probability": 40.0,
+      "substantive_reason": "Historical frequency of formal nuclear agreement transmissions with active legislative challenge.",
+      "reference_entry": "R1504-literalist",
+      "yes_case": {
+        "case": "Assuming the substantive political dynamic manifests to block the agreement, the wording of the resolution criteria establishes a clear and straightforward path to a YES outcome. The criteria explicitly require that a joint resolution of disapproval be passed by both the House and the Senate and either not vetoed or sustained over a veto by August 26, 2027. If the substantive event occurs—meaning a legislative effort is mounted and successfully clears both chambers—the textual requirements are rigidly bound to standard bicameral legislative passage and presidential veto override mechanics. There are no convoluted conditional clauses, ambiguous definitions of 'passing,' or intricate verification hurdles in the text. Therefore, any standard legislative enactment of a joint resolution of disapproval within the timeline automatically satisfies the literal wording of the resolution criteria.",
+        "key_evidence": [
+          "Resolution criteria specifically define YES as a joint resolution of disapproval passed by both the House and the Senate and not vetoed or veto overridden.",
+          "The deadline is explicitly set for on or before August 26, 2027."
+        ],
+        "strength": "strong",
+        "strength_reason": "The resolution criteria use standard, unambiguous legislative terminology (passing both chambers, veto/override mechanics), leaving very little room for technical ambiguity if the substantive political action successfully takes place.",
+        "deliberately_ignored": "The likelihood, political will, timing, or substantive probability of the U.S. Congress actually introducing, debating, or mustering the votes to pass a joint resolution regarding a Saudi nuclear agreement.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Assuming a congressional attempt to block the nuclear cooperation agreement actually takes place, the wording of the resolution criteria sets a very strict threshold: the action requires a joint resolution of disapproval to be passed by *both* the House and the Senate and either not vetoed or overridden. Furthermore, the criteria explicitly state that a NO result occurs if no such resolution is passed by the deadline *or if the agreement enters into force*. Under the Atomic Energy Act (Section 123), congressional disapproval must take the specific form of a joint resolution enacted into law (requiring bicameral passage and presidential signature or veto override), which is historically extremely difficult to achieve against a sitting administration's foreign policy initiative, especially given the precise timeline and procedural hurdles required for formal enactment before August 26, 2027.",
+        "key_evidence": [
+          "Resolution criteria specify a joint resolution must be passed by both House and Senate and not vetoed (or veto overridden).",
+          "Resolution criteria explicitly state NO occurs if the agreement enters into force or the deadline of 26 August 2027 is missed.",
+          "Section 123 of the Atomic Energy Act governs 123 agreements and requires specific legislative vehicles for disapproval."
+        ],
+        "strength": "strong",
+        "strength_reason": "The wording demands full bicameral enactment that survives or overcomes a presidential veto, leaving zero room for partial legislative actions like non-binding resolutions or single-chamber votes, making technical failure to meet the strict legal definition of 'passed' highly probable.",
+        "deliberately_ignored": "The substantive likelihood of whether Congress will actually attempt to block the deal, political motivations, or geopolitical dynamics surrounding U.S.-Saudi relations.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the derivation arguing the difficulty of achieving a two-thirds majority and legislative mechanics. Treat the 15% criteria-satisfaction probability as a frozen working value or derive it solely from the semantic interpretation of the resolution criteria rather than arguing political and procedural friction.",
+      "status": "responded",
+      "probability": 6.0,
+      "reasoning": "My substantive probability (40%) is anchored by the historical frequency of legislative contestation. My criteria-satisfaction probability (15%) reflects the extreme difficulty of passing a joint resolution of disapproval that survives a presidential veto. Multiplying these (40 * 0.15) yields 6%. I weight the 'thin' base rate as directional, acknowledging that while 0% is statistically unlikely for any political event, the structural requirement of a veto-proof majority makes the 6% estimate a realistic reflection of the hurdle.",
+      "deliberately_ignored": "I have ignored all arguments regarding the likelihood of the Saudi 123 agreement being negotiated, the geopolitical motivations of the administration, or the specific political composition of the 119th/120th Congress, as these are substantive factors assigned to other forecasters.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The Senate Foreign Relations Committee reports out a joint resolution of disapproval with a bipartisan vote of at least 15-5.",
+          "by_date": "2027-05-01",
+          "direction": "up",
+          "to_roughly": 15
+        },
+        {
+          "event": "The President formally transmits the agreement to Congress with a statement of intent to bypass standard legislative review periods.",
+          "by_date": "2027-04-01",
+          "direction": "down",
+          "to_roughly": 3
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "N/A",
+      "what_changes_between_horizons": "The probability increases over time because the legislative window for a joint resolution of disapproval is cumulative; as time passes, the likelihood of a formal introduction and subsequent floor action increases, though the overall probability remains constrained by the extreme difficulty of achieving a veto-proof majority.",
+      "p_one_third": 2.0,
+      "p_two_thirds": 4.0,
+      "p_full": 6.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": 0.0
+    }
+  },
+  "abstained": [],
+  "excluded": [],
+  "fallbacks": [
+    "actor_incentive",
+    "mechanism_calendar"
+  ],
+  "responding_lenses": 7,
+  "abstained_lenses": 0,
+  "fallback_lenses": 2,
+  "failed_lenses": 0,
+  "median_raw": 8.0,
+  "spread": 16.0,
+  "low_lens": "blocker",
+  "high_lens": "mechanism_calendar",
+  "median_extremized": 2.5,
+  "advocate": {
+    "load_bearing_assumption": "The assumption that bipartisan political friction regarding Saudi Arabia is sufficient to overcome the structural requirement of a two-thirds supermajority in both chambers to override a presidential veto.",
+    "why_it_could_be_wrong": "While there is significant congressional skepticism toward Saudi Arabia, a joint resolution of disapproval for a 123 agreement has never successfully cleared the veto-override threshold. The President typically maintains enough party discipline to prevent a two-thirds defection on a signature foreign policy initiative, especially if the agreement is bundled with broader regional security or normalization goals.",
+    "should_move": true,
+    "moved_to": 4.0,
+    "move_reason": "The aggregate of 8.0% is anchored too high by the 'Reference Class' and 'Analogy' lenses, which likely conflate 'legislative noise/opposition' with 'legislative success.' Given the structural reality of the Atomic Energy Act and the historical zero-percent success rate of such overrides, the lower estimates from the Blocker and Telltale lenses (4.0%) are more analytically sound.",
+    "lenses_that_look_redundant": [
+      "reference_class",
+      "analogy"
+    ],
+    "concerns": "The aggregate median of 8.0% implies a nearly 1-in-12 chance of a historic, unprecedented legislative defeat for the Executive Branch. This significantly underestimates the power of the presidential veto in foreign policy and the difficulty of sustaining a two-thirds majority against a sitting President's diplomatic agenda."
+  },
+  "advocate_proposed": 4.0,
+  "probability": 8.0,
+  "status": "forecast"
+}
