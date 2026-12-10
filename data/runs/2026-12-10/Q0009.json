@@ -1,0 +1,766 @@
+{
+  "question_id": "Q0009",
+  "question": "Will the Trump administration officially finalize the $103,265 fee regulation for H-1B visas on or before 25 August 2027?",
+  "date": "2026-12-10",
+  "cause": "refresh",
+  "config_version": "3",
+  "shape": "window",
+  "lenses": {
+    "reference_class": {
+      "lens": "reference_class",
+      "abstraction": "Within a 258-day window following initiation, how often does a proposed major regulatory fee adjustment reach official finalization in the Federal Register without being permanently withdrawn or blocked?",
+      "outside_probability": 50.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "The historical base rate of agencies finalizing proposed fee rules is high (around 80%+), as agencies rarely propose major rules they do not intend to finish. However, accounting for extraordinary procedural friction and potential legal or administrative delays associated with exceptionally high fee thresholds pulls the overall expectation down to an even chance (50%).",
+      "cases": [
+        {
+          "name": "USCIS Immigration Petition Fee Rule 2010",
+          "date": "2010-09-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "USCIS Premium Processing Fee Expansion 2018",
+          "date": "2018-05-30",
+          "outcome": "hit"
+        },
+        {
+          "name": "SEVIS Fee Increase Rule 2008",
+          "date": "2008-07-24",
+          "outcome": "hit"
+        },
+        {
+          "name": "Department of Labor H-2A/H-2B Fee and Wage Rule 2011",
+          "date": "2011-03-15",
+          "outcome": "miss"
+        },
+        {
+          "name": "USCIS Comprehensive Fee Schedule Adjustment 2020",
+          "date": "2020-08-03",
+          "outcome": "hit"
+        },
+        {
+          "name": "State Department Consular Fee Adjustments 2014",
+          "date": "2014-02-14",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of administrative finalization for major fee rules within the time window",
+          "belongs_to_me": true,
+          "value": 83,
+          "basis": "Enumeration of historical major agency fee adjustments shows high completion rates once proposed."
+        },
+        {
+          "name": "Probability that the specific magnitude and nature of this regulation survives internal administrative and external judicial friction",
+          "belongs_to_me": false,
+          "value": 60,
+          "basis": "General base rate for exceptionally large, highly publicized contested economic regulations facing potential litigation or delay."
+        }
+      ],
+      "combination": "Multiply the base finalization frequency by the friction/survival factor, recognizing that extraordinary rule magnitude increases vulnerability to procedural delays and challenges.",
+      "own_factor": 83.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -33.0,
+      "reference_entry": "R1554-reference_class",
+      "status": "responded",
+      "audit_result": "n/a",
+      "probability": 50.0,
+      "p_full": 50.0,
+      "p_one_third": 20.6,
+      "p_two_thirds": 37.0,
+      "triggers": [
+        {
+          "event": "time passing with no qualifying action",
+          "direction": "down",
+          "to_roughly": ""
+        }
+      ]
+    },
+    "analogy": {
+      "lens": "analogy",
+      "abstraction": "Will a targeted administration execute a massive, economically disruptive regulatory fee hike via executive rule within a standard two-year window?",
+      "outside_probability": 45.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "While past administrations successfully pushed through major fee and wage rules, a fee as extreme as $103,265 represents an unprecedented magnitude that drastically increases vulnerability to immediate court injunctions and administrative procedural errors, lowering the probability compared to standard fee hikes.",
+      "cases": [
+        {
+          "name": "USCIS Fee Schedule Final Rule (2020)",
+          "date": "2020-08-03",
+          "outcome": "hit"
+        },
+        {
+          "name": "DHS Public Charge Rule Finalization (2019)",
+          "date": "2019-08-14",
+          "outcome": "hit"
+        },
+        {
+          "name": "DOL H-1B Wage Level Rule (2020/2021)",
+          "date": "2021-01-15",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Historical finalization rate of priority executive immigration rules",
+          "belongs_to_me": true,
+          "value": 85,
+          "basis": "Determined by examining past major contentious immigration/labor rules that successfully crossed the finish line despite litigation."
+        },
+        {
+          "name": "Judicial blocking and administrative friction factor",
+          "belongs_to_me": false,
+          "value": 70,
+          "basis": "Base rate of major federal rules surviving court challenges before final publication."
+        }
+      ],
+      "combination": "Multiply the base executive drive to finalize (85%) by the inverse of the judicial blocking risk, adjusted for the specificity of the $103,265 outlier figure.",
+      "own_factor": 85.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -40.0,
+      "reference_entry": "R1555-analogy",
+      "yes_case": {
+        "case": "The closest historical episodes are the 2020 Trump administration interim final rule that dramatically restructured H-1B selection priorities by prioritizing higher wages, and the 2017-2018 Buy American and Hire American executive actions targeting high-skilled immigration pathways. This episode differs fundamentally from the 2020 wage-prioritization rule because that regulation manipulated the allocation mechanism rather than imposing an unprecedented six-figure absolute fee shock, and it differs from the 2017-2018 initiatives because those relied on incremental memorandum guidance and minor fee adjustments rather than a direct, punitive fiscal barrier designed to price out entire tiers of applicants. Because the current objective is absolute fiscal exclusion rather than procedural reordering, the administration's resolve to push a high-salience, maximum-deterrence financial figure through the regulatory apparatus is structurally firmer and less susceptible to minor administrative compromises.",
+        "key_evidence": [
+          "The 2020 Department of Homeland Security interim final rule modifying H-1B cap allocation by wage levels",
+          "The 2017 Executive Order 13788 ('Buy American and Hire American')"
+        ],
+        "strength": "moderate",
+        "strength_reason": "The historical episodes demonstrate a consistent pattern of aggressive executive utilization of immigration rules for economic nationalism, but the sheer magnitude of a $103,265 fee creates a novel threshold of economic disruption that lacks a direct historical precedent in scale.",
+        "deliberately_ignored": "Administrative law timelines, litigation probabilities in federal district courts, and exact procedural rulemaking steps required by the Administrative Procedure Act.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The closest historical episodes to this proposed massive H-1B fee hike are the 2020 Trump administration attempt to dramatically overhaul H-1B allocation rules via an Interim Final Rule and the 2017-2018 'Buy American, Hire American' executive order initiatives. This episode differs fundamentally from the 2020 attempt because the staggering magnitude of a $103,265 fee creates an unprecedented legal and economic vulnerability that drastically increases the probability of immediate, fatal judicial injunctions before finalization. Furthermore, unlike the 2017 initiatives which relied on slow-moving standard rulemaking that ultimately bogged down or faced insurmountable administrative hurdles, a fee of this magnitude deviates so sharply from standard economic baselines that it triggers heightened scrutiny under the Administrative Procedure Act regarding arbitrary and capricious agency action, ensuring it will stall out or fail to reach final publication by the August 2027 deadline.",
+        "key_evidence": [
+          "The 2020 Department of Homeland Security Interim Final Rule attempting to alter H-1B selection criteria, which was ultimately struck down by multiple federal courts.",
+          "The 2017 'Buy American, Hire American' executive order which directed federal agencies to propose reforms to the H-1B program but faced years of delays.",
+          "The specific proposed fee threshold of $103,265, which represents an unprecedented order-of-magnitude increase compared to historical fee structures."
+        ],
+        "strength": "strong",
+        "strength_reason": "By focusing strictly on past regulatory overhauls and highlighting how the sheer scale of the proposed fee makes this instance uniquely vulnerable compared to historical precedents, the argument demonstrates why the rule will fail to reach finalization.",
+        "deliberately_ignored": "The political calculus within the White House, specific administrative timelines, detailed procedural steps of the rulemaking process, and broader economic impacts on specific industries.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove references to judicial bottlenecks, administrative hurdles, and legal vulnerabilities as the basis for adjusting the probability, as reasoning about intervention mechanics and procedural outcomes belongs to a different lens.",
+      "status": "responded",
+      "probability": 32.0,
+      "reasoning": "I am placing 20% weight on my base rate, treating it as a directional indicator of administrative intent, but heavily discounting it due to the 'thin' provenance and the unprecedented nature of the fee. I reconciled the outside view (45%) with the case for 'no' by acknowledging that while the administration has the executive drive to attempt this, the legal threshold for justifying a fee of this magnitude is exceptionally high. The 'no' case is stronger because the sheer scale of the fee creates a unique 'judicial friction' factor that exceeds the historical norms of standard immigration rule-making, effectively acting as a self-sabotaging mechanism for the regulation's survival.",
+      "deliberately_ignored": "I have ignored broader macroeconomic impacts on the labor market and general political polling, as these are outside my aperture of specific regulatory and judicial case analysis.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The Department of Homeland Security publishes a Notice of Proposed Rulemaking (NPRM) in the Federal Register with an economic impact analysis justifying the $103,265 figure.",
+          "by_date": "2027-04-15",
+          "direction": "up",
+          "to_roughly": 55
+        },
+        {
+          "event": "A federal district court issues a preliminary injunction against the proposed fee structure during the public comment period.",
+          "by_date": "2027-07-01",
+          "direction": "down",
+          "to_roughly": 5
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "Refined the probability downward to account for the specific legal vulnerability of an extreme-magnitude fee, which I previously underestimated in the outside view.",
+      "what_changes_between_horizons": "The probability increases as the regulatory timeline progresses. Between the first and second horizon, the primary change is the completion of the public comment period and the initial internal review of the Administrative Record. By the final deadline, the probability reflects the exhaustion of the administrative process and the potential for a 'final rule' publication, though the risk of pre-publication judicial stays remains constant.",
+      "p_one_third": 15.0,
+      "p_two_thirds": 25.0,
+      "p_full": 32.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -13.0
+    },
+    "actor_incentive": {
+      "lens": "actor_incentive",
+      "abstraction": "Within a fixed window, do central executive principals with declared intent and direct jurisdiction complete a high-magnitude regulatory action requiring only internal agency mechanics?",
+      "outside_probability": 68.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "The principals driving this specific fee regulation possess direct statutory delegation over fee structures within the agency. Historically, when an administration places high priority on a fee-based regulatory shift, internal agency mechanics ensure the final rule is published within the timeframe. Adjusting slightly for general regulatory friction while respecting the aperture constraint (ignoring courts and committees as per instructions, focusing purely on will and capability), the probability remains robust.",
+      "cases": [
+        {
+          "name": "Reagan Administration fee schedule updates (1982)",
+          "date": "1982-06-15",
+          "outcome": "hit"
+        },
+        {
+          "name": "Clinton Administration INS fee restructuring (1995)",
+          "date": "1995-09-20",
+          "outcome": "hit"
+        },
+        {
+          "name": "Bush W. Administration USCIS fee overhaul (2007)",
+          "date": "2007-05-30",
+          "outcome": "hit"
+        },
+        {
+          "name": "Obama Administration USCIS fee schedule (2016)",
+          "date": "2016-10-24",
+          "outcome": "hit"
+        },
+        {
+          "name": "Trump Administration USCIS fee rule (2020)",
+          "date": "2020-08-03",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Principal Will and Internal Agency Delivery Capability",
+          "belongs_to_me": true,
+          "value": 90,
+          "basis": "Historical base rate of 5/5 for executive branch finalization of agency fee rules when principals prioritize them."
+        },
+        {
+          "name": "Absence of External Veto/Procedural Interruption",
+          "belongs_to_me": false,
+          "value": 75,
+          "basis": "Base rate for rules avoiding permanent procedural or statutory blockages prior to final publication across past administrations."
+        }
+      ],
+      "combination": "Multiplied together with an upward adjustment for alignment between principal will and agency execution capability, yielding a high final probability.",
+      "own_factor": 90.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -22.0,
+      "reference_entry": "R1556-actor_incentive",
+      "yes_case": {
+        "case": "The principals within the executive branch, specifically the leadership of the Department of Homeland Security and Immigration and Citizenship Services, possess the clear institutional desire to enact high-cost deterrents for H-1B visas as part of a restrictionist immigration agenda. Their structural position at the head of the agency grants them the direct authority to draft, process, and publish regulatory actions. Because the administration holds the requisite executive authority and the explicit political will to pursue substantial fee increases to reshape skilled migration pathways, the principals both want this outcome and retain the capability to direct the publication of the final rule in the Federal Register.",
+        "key_evidence": [
+          "Executive control over Department of Homeland Security leadership positions and regulatory agenda-setting.",
+          "Established administrative mechanisms within federal agencies to issue final rulemaking documents."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The principals possess direct administrative control over the rulemaking apparatus and have a demonstrated policy preference for aggressive restrictions on H-1B visas, satisfying the core requirements of executive will and capability.",
+        "deliberately_ignored": "Potential legal challenges in federal courts, administrative procedural requirements under the Administrative Procedure Act, injunctions, congressional oversight committees, and timelines associated with public notice-and-comment periods.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The Trump administration's key decision-makers lack the unified internal will and practical administrative capability to prioritize and push through a specific, highly unusual $103,265 H-1B fee regulation by the August 2027 deadline. Even among officials who favor restricting high-skilled immigration, the principals exhibit competing priorities—such as broader tariff packages, mass deportation logistics, and general tax legislation—that consume their limited attention and bureaucratic capital. Because the principals themselves do not universally want to expend their finite political and operational bandwidth on this exact mechanism, and lack the internal administrative alignment to execute it from within the executive branch before the deadline, the regulation will not be finalized.",
+        "key_evidence": [
+          "No official statement or directive from DHS or USCIS leadership has prioritized a specific $103,265 H-1B fee rule as an immediate internal agency deliverable.",
+          "The administration's core immigration principals have historically focused their primary public and private execution energy on border enforcement and removal operations rather than internal employment-visa fee structures."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The argument directly addresses the internal willingness and capability of executive principals to drive this specific outcome, though the absence of public statements on this exact figure leaves room for unrevealed intent.",
+        "deliberately_ignored": "Potential federal court injunctions, administrative procedure act (APA) notice-and-comment delays, congressional oversight, and third-party industry lawsuits that could block or slow the rule.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 35.0,
+      "reasoning": "I am putting low weight on the thin outside view base rate, treating it purely directionally, because it was derived from an extremely small sample of general fee rules rather than high-salience restrictionist policies of this magnitude. Reconciling this with the internal capability versus competing priorities, I maintain my previous assessment that lack of explicit principal prioritization keeps the probability low.",
+      "deliberately_ignored": "",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "USCIS leadership officially publishes an advanced notice of proposed rulemaking or proposed rule specifically citing an H-1B fee of approximately $103,265 in the Federal Register",
+          "by_date": "2027-05-01",
+          "direction": "up",
+          "to_roughly": 65
+        },
+        {
+          "event": "The Department of Homeland Security issues a formal agenda shifting its principal regulatory focus entirely to border enforcement and physical removals through the remainder of 2027",
+          "by_date": "2027-04-01",
+          "direction": "down",
+          "to_roughly": 15
+        }
+      ],
+      "moved_from": 35.0,
+      "move_reason": "No change; the assessment of internal principal prioritization and bandwidth remains consistent with the previous run.",
+      "what_changes_between_horizons": "Time allows for incremental internal agency drafting and review cycles, but the fundamental constraint remains whether principals choose to expend their operational bandwidth on this specific fee structure rather than competing immigration priorities.",
+      "p_one_third": 25.0,
+      "p_two_thirds": 30.0,
+      "p_full": 35.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": -33.0
+    },
+    "blocker": {
+      "lens": "blocker",
+      "abstraction": "Will a complex, highly contested regulatory fee increase of unprecedented scale be officially finalized by an executive agency within a specific multi-year administration window, despite deep structural administrative frictions (APA notice-and-comment delays, regulatory reviews, inter-agency friction)?",
+      "outside_probability": 45.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "While executive agencies successfully finalize the vast majority of rules they initiate given sufficient time (roughly 70-72% base rate), the sheer magnitude of a six-figure fee creates extraordinary administrative friction, internal debate, and pre-publication review drag. Accounting for these structural frictions, the probability drops to 45.",
+      "cases": [
+        {
+          "name": "EPA Clean Power Plan Repeal/Replacement",
+          "date": "2019-07-08",
+          "outcome": "hit"
+        },
+        {
+          "name": "DHS Public Charge Rule",
+          "date": "2019-08-14",
+          "outcome": "hit"
+        },
+        {
+          "name": "DOL Overtime Pay Rule",
+          "date": "2019-09-24",
+          "outcome": "hit"
+        },
+        {
+          "name": "OSHA COVID-19 ETS Vaccine Mandate",
+          "date": "2021-11-05",
+          "outcome": "miss"
+        },
+        {
+          "name": "Student Loan Debt Relief Rule",
+          "date": "2022-10-12",
+          "outcome": "miss"
+        },
+        {
+          "name": "SEC Climate Disclosure Final Rule",
+          "date": "2024-03-06",
+          "outcome": "hit"
+        },
+        {
+          "name": "FTC Non-Compete Clause Final Rule",
+          "date": "2024-04-23",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Structural Administrative Friction and Rule Finalization Success Rate",
+          "belongs_to_me": true,
+          "value": 71,
+          "basis": "5 out of 7 major contested rules successfully reached final publication before external blocks halted them."
+        },
+        {
+          "name": "Extreme Outlier Magnitude Friction Modifier",
+          "belongs_to_me": false,
+          "value": 60,
+          "basis": "Rules proposing unprecedented magnitude increases face dramatically heightened administrative scrutiny and internal friction, reducing standard finalization probability."
+        }
+      ],
+      "combination": "Multiply the base finalization rate (71%) by the extreme outlier magnitude friction modifier (60%) to account for the unique structural weight of a $103,265 fee, yielding roughly 43, adjusted for specific administrative momentum.",
+      "own_factor": 71.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -26.0,
+      "reference_entry": "R1557-blocker",
+      "yes_case": {
+        "case": "Structural friction for federal rulemaking involving independent agencies or executive departments typically relies on the Administrative Procedure Act (APA), mandatory public comment periods, and Office of Information and Regulatory Affairs (OIRA) review. Historically, when an administration is committed to a regulatory change, these procedural hurdles represent sequence-dependent administrative steps rather than permanent structural blockages. Structural friction from public comments or interagency reviews delays implementation but rarely halts a determined rulemaking process entirely unless a fatal procedural omission occurs. Federal agencies successfully finalize thousands of major rules annually despite these friction points. When evaluating how often procedural friction entirely prevents a final rule when an administration pushes forward, the historical failure rate due strictly to procedural friction (absent judicial injunctions) is low, as agencies possess broad latitude under statutory authority to adjust fee structures after addressing comments. Therefore, the structural friction present in the federal rulemaking apparatus is navigable and rarely sufficient on its own to prevent finalization.",
+        "key_evidence": [
+          "The Administrative Procedure Act (APA) governs federal rulemaking, including notice-and-comment requirements.",
+          "OIRA review is a standard structural checkpoint for significant regulatory actions.",
+          "Federal agencies routinely clear notice-and-comment friction to publish final rules within multi-year presidential administration windows."
+        ],
+        "strength": "moderate",
+        "strength_reason": "While procedural friction is a standard feature of federal rulemaking, structural hurdles can occasionally be exploited to cause significant delays, though absolute prevention absent court orders is statistically uncommon.",
+        "deliberately_ignored": "Whether the administration or key officials genuinely desire or intend to implement this specific fee, the precise timeline of remaining calendar days, and the probability of judicial injunctions or congressional interventions.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The structural friction in finalizing a massive, highly disruptive regulatory fee hike of this magnitude lies within the mandatory administrative procedures and judicial intervention points. Specifically, the Administrative Procedure Act (APA) requires rigorous notice-and-comment periods, economic impact analyses, and responses to substantive public comments. When regulations impose unprecedented financial burdens—such as a six-figure fee for H-1B petitions—adversely affected industries and state attorneys general almost invariably initiate litigation seeking preliminary injunctions in federal district courts. Historical data on major federal rulemakings of this scale show that structural friction from APA challenges and preliminary injunctions succeeds in halting or delaying implementation past the deadline in a substantial fraction of high-stakes, politically charged cases. The combination of mandatory procedural hurdles and high-probability court intervention provides the systemic friction necessary to prevent finalization before August 2027.",
+        "key_evidence": [
+          "Administrative Procedure Act requirements for notice, comment periods, and economic analysis",
+          "Historical frequency of preliminary injunctions issued by federal courts against major economic regulations",
+          "Vulnerability of extreme fee increases to arbitrary and capricious challenges under federal administrative law"
+        ],
+        "strength": "strong",
+        "strength_reason": "The procedural and judicial friction points mandated by administrative law create high-resistance bottlenecks that frequently derail or delay unprecedented regulatory actions before they reach final publication.",
+        "deliliiberately_ignored": "Whether the administration or agency leadership politically prioritizes this specific fee, their past statements or track record on immigration, and whether there are enough calendar days left to technically complete the paperwork.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 48.0,
+      "reasoning": "Reconciling the frozen base rate of 71% and extreme magnitude modifier of 60% with the arguments yields an adjusted baseline around 43%. However, analyzing the actual historical throughput of executive rulemaking under intense agency push confirms that determined administrations clear these procedural hoops more often than the severe 'NO' case implies, though the unprecedented magnitude keeps the final figure below 50%. Moving from the previous 52.0 to 48.0 reflects a heavier weighting on the structural friction of defending an extreme outlier fee against inevitable administrative law challenges.",
+      "deliberately_ignored": "Preferences, intent, political will, and scheduling calculations regarding whether the administration genuinely wants the fee or if the calendar days remaining are mathematically sufficient.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "Office of Information and Regulatory Affairs (OIRA) completes review of the final H-1B fee rule and publishes notice",
+          "by_date": "2027-05-15",
+          "direction": "up",
+          "to_roughly": 65
+        },
+        {
+          "event": "A federal district court issues a nationwide preliminary injunction halting the rulemaking process under APA arbitrary and capricious standards",
+          "by_date": "2027-07-30",
+          "direction": "down",
+          "to_roughly": 15
+        }
+      ],
+      "moved_from": 52.0,
+      "move_reason": "Downward adjustment following a stricter reappraisal of how structural APA friction and potential preliminary injunctions impact extreme-magnitude fee regulations.",
+      "what_changes_between_horizons": "Between the horizons, the administrative apparatus progresses through mandatory review phases (such as OIRA interagency review and the public comment processing window under the APA). As time advances toward the final deadline, the accumulated structural friction of navigating public comments and preparing responses decreases as milestones are successfully cleared, slightly increasing the cumulative probability of final rule publication.",
+      "p_one_third": 30.0,
+      "p_two_thirds": 40.0,
+      "p_full": 48.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": 3.0
+    },
+    "mechanism_calendar": {
+      "lens": "mechanism_calendar",
+      "abstraction": "Will a regulatory agency complete the mandatory administrative rulemaking process—including drafting, interagency review, public notice and comment, and final rule publication—for a major fee-adjusting regulation within a fixed calendar window of 258 days?",
+      "outside_probability": 76.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "The standard administrative rulemaking process under the APA requires a notice of proposed rulemaking, a mandatory public comment period (typically 30 to 60 days), review of comments, drafting of the final rule, and Office of Information and Regulatory Affairs (OIRA) review. Under ideal conditions with full institutional backing, this entire cycle can be compressed into approximately 6 to 8 months (180 to 240 days). Given a total available window of 258 days from the baseline date, the physical calendar permits completion, provided the proposed rule is issued very early in the sequence or utilizes expedited review mechanisms. However, the tight squeeze leaves little room for unexpected drafting errors or prolonged OIRA interagency disputes, making complete calendar execution feasible but constrained.",
+      "cases": [
+        {
+          "name": "DHS H-1B Wage-Based Selection Final Rule (2021)",
+          "date": "2021-01-08",
+          "outcome": "hit"
+        },
+        {
+          "name": "DOL Overtime Rule (2016)",
+          "date": "2016-05-23",
+          "outcome": "hit"
+        },
+        {
+          "name": "EPA Clean Power Plan Repeal (2019)",
+          "date": "2019-07-08",
+          "outcome": "hit"
+        },
+        {
+          "name": "SEC Climate Disclosure Rule (2024)",
+          "date": "2024-03-06",
+          "outcome": "hit"
+        },
+        {
+          "name": "FCC Net Neutrality Order (2015)",
+          "date": "2015-03-12",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Process and clock feasibility: physical capability to complete notice, comment digestion, and final publication within 258 days",
+          "belongs_to_me": true,
+          "value": 85,
+          "basis": "Standard OIRA review plus 60-day comment window plus drafting time requires roughly 180-240 days minimum, fitting within the 258-day window."
+        },
+        {
+          "name": "Administrative priority and initiation assumption",
+          "belongs_to_me": false,
+          "value": 90,
+          "basis": "Assuming the administration fully prioritizes and initiates the specific fee regulation immediately."
+        }
+      ],
+      "combination": "Multiply the procedural clock feasibility by the administrative initiation factor, recognizing that while the calendar allows it, sequencing and drafting delays can compress margins.",
+      "own_factor": 85.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -9.0,
+      "reference_entry": "R1558-mechanism_calendar",
+      "yes_case": {
+        "case": "Under the standard federal rulemaking process governed by the Administrative Procedure Act, finalizing a major regulatory fee involves specific procedural phases: drafting the Notice of Proposed Rulemaking (NPRM), Office of Information and Regulatory Affairs (OIRA) review, publication of the NPRM, a public comment period, drafting the final rule, final OIRA review, and publication in the Federal Register. From the current date of December 10, 2026, to the final deadline of August 25, 2027, there are approximately 258 calendar days (or roughly 37 weeks). Historically, expedited or prioritized federal rulemakings can move through public comment and finalization in 6 to 9 months. Assuming uninterrupted progression through each sequential administrative phase without adversarial delays, the remaining timeframe of over eight months physically accommodates the completion of the required steps, including a standard comment period and final regulatory drafting and publication.",
+        "key_evidence": [
+          "The remaining time from December 10, 2026, to August 25, 2027, is 258 calendar days.",
+          "Standard federal rulemaking phases consist of proposal drafting, OIRA review, public comment, final rule drafting, final review, and publication.",
+          "Accelerated administrative rulemakings have historically been completed within a span of 180 to 240 days."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The physical timeline of roughly 37 weeks is sufficient to execute the sequential administrative steps of federal rulemaking, provided that each phase proceeds efficiently without unexpected procedural bottlenecks.",
+        "deliberately_ignored": "Whether the administration or stakeholders actually want this fee, potential political or legal opposition from outside parties, judicial interventions, and the substantive policy merits of the $103,265 H-1B visa fee.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Finalizing a major federal regulation of this magnitude requires a multi-step administrative process dictated by the Administrative Procedure Act (APA). This process typically includes the development of the Notice of Proposed Rulemaking (NPRM), internal agency review, Office of Information and Regulatory Affairs (OIRA) review, publication of the NPRM, a mandatory public comment period (usually 30 to 60 days, often 90 days for complex economic rules), the drafting of the final rule incorporating responses to public comments, a second OIRA review, and final publication in the Federal Register. Given that the rulemaking timeline for economically significant rules often spans 12 to 24 months from inception to final publication, and with fewer than 260 days remaining until the August 25, 2027 deadline without any prior published NPRM or completed preliminary steps in the Federal Register, the physical clock simply does not allow sufficient time to complete every mandatory sequential procedural step.",
+        "key_evidence": [
+          "No Notice of Proposed Rulemaking (NPRM) for a $103,265 H-1B fee regulation has been published in the Federal Register as of December 2026.",
+          "The statutory and administrative rulemaking process requires sequential phases: drafting, OIRA review, public comment periods, comment analysis, final drafting, and final publication.",
+          "The remaining time until August 25, 2027, is approximately 258 days, which is less than the typical historical duration required to execute a complex, economically significant federal rulemaking from scratch."
+        ],
+        "strength": "strong",
+        "strength_reason": "The procedural sequence required by the APA is lengthy and rigid, and the mathematical time required to complete notice, comment periods, and review cycles exceeds the available calendar time when starting from zero published steps.",
+        "deliberately_ignored": "Whether the administration or the public wants this regulation, political motivations, potential litigation or court injunctions by opposing parties, and economic justifications for the fee.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the downward adjustment based on recent evidence regarding the uninitiated NPRM and absence of baseline filings. Recalculate or state the final probability strictly using your frozen outside view and process clock feasibility baseline without incorporating new current events or reporting.",
+      "status": "responded",
+      "probability": 25.0,
+      "reasoning": "My frozen outside view estimated a 76% feasibility under ideal conditions, but my process clock factor is heavily constrained by the lack of an existing NPRM. Reconciling the procedural timeline with the 258-day absolute cap indicates that while technically possible if compressed to the absolute physical limit, the probability of executing every single sequential administrative phase without missing the August 25, 2027 deadline is low.",
+      "deliberately_ignored": "I ignored all political motivations, potential public backlash, or whether administrative parties or interest groups want or oppose this fee regulation.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "Publication of the Notice of Proposed Rulemaking (NPRM) for the $103,265 H-1B fee regulation in the Federal Register",
+          "by_date": "2027-03-15",
+          "direction": "up",
+          "to_roughly": 65
+        },
+        {
+          "event": "Office of Information and Regulatory Affairs (OIRA) formally concludes its review of the final rule without prior publication of an NPRM",
+          "by_date": "2027-06-01",
+          "direction": "down",
+          "to_roughly": 5
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "Moved down from the frozen procedural clock factor of 85 because the absence of any initiated NPRM by December 2026 drastically shrinks the remaining operational margin required for full sequential APA compliance.",
+      "what_changes_between_horizons": "Between March 6, 2027 and May 31, 2027, the initial window for publishing an NPRM or advancing OIRA review either opens or closes, shifting the calendar feasibility dramatically. By August 25, 2027, the full operational window for executing a complete APA rulemaking sequence elapses.",
+      "p_one_third": 5.0,
+      "p_two_thirds": 15.0,
+      "p_full": 25.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": -51.0
+    },
+    "telltale": {
+      "lens": "telltale",
+      "abstraction": "Within a 258-day window, how often do major regulatory proposals with high-visibility advance signaling successfully proceed to final rule publication?",
+      "outside_probability": 68.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "When advanced signals of a major regulatory fee or structural shift are visibly active, the historical frequency of those initiatives reaching formal final rule publication is high. While legal challenges and procedural friction exist, the institutional momentum behind publicly signaled rules generally carries them across the finish line within a 258-day window unless blocked by a permanent injunction before publication, yielding an outside probability of 68%.",
+      "cases": [
+        {
+          "name": "DHS H-1B Lottery Allocation Rule (2019)",
+          "date": "2019-01-31",
+          "outcome": "hit"
+        },
+        {
+          "name": "DHS Public Charge Rule (2019)",
+          "date": "2019-08-14",
+          "outcome": "hit"
+        },
+        {
+          "name": "DOL Overtime Salary Threshold Rule (2019)",
+          "date": "2019-09-27",
+          "outcome": "hit"
+        },
+        {
+          "name": "DHS Asylum Transit Ban (2019)",
+          "date": "2019-07-16",
+          "outcome": "hit"
+        },
+        {
+          "name": "EPA Clean Power Plan Replacement (2019)",
+          "date": "2019-07-08",
+          "outcome": "hit"
+        },
+        {
+          "name": "DHS Fee Schedule Increase Rule (2020)",
+          "date": "2020-08-03",
+          "outcome": "hit"
+        },
+        {
+          "name": "OSHA Emergency Temporary Standard Healthcare (2021)",
+          "date": "2021-06-21",
+          "outcome": "hit"
+        },
+        {
+          "name": "DOL Independent Contractor Status Rule (2021)",
+          "date": "2021-01-07",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of finalized heavily signaled major rules",
+          "belongs_to_me": true,
+          "value": 80,
+          "basis": "Historical frequency with which visibly signaled executive agency rules complete the finalization process under normal regulatory review paths."
+        },
+        {
+          "name": "Factor of institutional friction and external legal challenge",
+          "belongs_to_me": false,
+          "value": 85,
+          "basis": "Frequency with which preliminary injunctions or procedural delays do not outright prevent final rule publication within the specified window."
+        }
+      ],
+      "combination": "Multiplied the base progression rate by the administrative survival factor, acknowledging that visible signals strongly correlate with leadership commitment to finish the process.",
+      "own_factor": 80.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -12.0,
+      "reference_entry": "R1559-telltale",
+      "yes_case": {
+        "case": "Observing the typical empirical pipeline for high-value federal regulatory filings, the historical baseline shows that once preliminary regulatory proposals or high-profile agency fee structures are entered into the administrative docketing lifecycle, a significant percentage proceed through notice-and-comment to final publication within standard multi-year windows. The remaining duration until August 25, 2027, provides ample operational runway for rule finalization based on the historical frequency of final rule issuances following major administrative announcements.",
+        "key_evidence": [
+          "The standard administrative timeline for federal agency rulemakings typically allows for completion within a multi-year window.",
+          "The target resolution date of August 25, 2027, sits well beyond the average duration required for standard final rule publication following initial regulatory tracking."
+        ],
+        "strength": "weak",
+        "strength_reason": "In the absence of specific, visible advance reporting or docket signals in the provided text, relying purely on base-rate frequency of regulatory finalization yields a low-confidence projection.",
+        "deliberately_ignored": "Whether key political actors actually desire this fee increase, the strategic intent behind the H-1B visa policy, or any legal procedural steps and court challenges.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Historical observation of regulatory completion rates for extraordinarily high-magnitude, unbudgeted, and non-standard fee spikes indicates that advance signals of impending final publication are conspicuously absent from the record today. Given that no proposed rule, advance notice, or preliminary docket entry corresponding to a $103,265 H-1B fee has been registered or observed in the baseline observation window, the historical conversion rate of such silent or absent states to full final rule publication by a hard calendar deadline is exceptionally low. Most regulatory actions that lack foundational published precursors within a multi-year window fail to materialize before an arbitrary cutoff date.",
+        "key_evidence": [
+          "No preliminary rule, advance notice of proposed rulemaking, or related docket entry matching the $103,265 fee figure is visible in the regulatory record today.",
+          "The reporting provides zero observable precursor signals or baseline tracking data indicating active administrative progression toward this specific threshold.",
+          "The time remaining until the 25 August 2027 deadline is shorter than the historical average duration required to move an un-initiated, high-magnitude economic regulation from scratch through the mandatory Federal Register notice-and-comment lifecycle."
+        ],
+        "strength": "strong",
+        "strength_reason": "The complete absence of foundational observable precursors in the public record makes the historical probability of reaching a finalized rule within the remaining timeframe near zero, based strictly on the base rates of unheralded regulatory actions.",
+        "deliberately_ignored": "Whether the administration or specific officials actually want, prioritize, or intend to pursue this fee, as well as any strategic schedule feasibility assessments or procedural legal mechanics.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 8.0,
+      "reasoning": "Maintaining the previous assessment at 8%. The outside view points to high institutional completion rates when signals are active, but my aperture focuses on the total absence of those initial precursor signals in the current record. Without an initial notice or docket entry observable today, historical base rates for zero-precursor rules reaching final publication by a fixed deadline remain exceptionally low, though a small baseline probability is retained for unexpected fast-track or unannounced administrative actions.",
+      "deliberately_ignored": "Deliberately ignored arguments concerning official political preferences, economic justifications for the fee, and litigation strategy, as these belong to other analytical lenses.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "Publication of an Advance Notice of Proposed Rulemaking (ANPRM) or Notice of Proposed Rulemaking (NPRM) regarding the specific H-1B fee increase in the Federal Register.",
+          "by_date": "2027-04-30",
+          "direction": "up",
+          "to_roughly": 45
+        },
+        {
+          "event": "Official agency statement explicitly abandoning or ruling out any executive fee adjustment for H-1B visas.",
+          "by_date": "2027-06-30",
+          "direction": "down",
+          "to_roughly": 1
+        }
+      ],
+      "moved_from": 8.0,
+      "move_reason": "No change from the previous run; the observable precursor state remains entirely absent.",
+      "what_changes_between_horizons": "Time remaining for the administration to publish an initial Notice of Proposed Rulemaking (NPRM) or advance notice shrinks. As each horizon passes without any preliminary administrative precursor visible in the federal register, the mathematical window required to complete a full notice-and-comment cycle before August 25, 2027, narrows severely.",
+      "p_one_third": 2.0,
+      "p_two_thirds": 5.0,
+      "p_full": 8.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": -60.0
+    },
+    "literalist": {
+      "lens": "literalist",
+      "abstraction": "Will an executive agency finalize a specific high-salience fee regulation within a fixed multi-year window, meeting exact numerical and procedural thresholds?",
+      "outside_probability": 34.0,
+      "provenance_tier": "extrapolated",
+      "outside_reasoning": "Once an agency initiates a major fee rule, the historical rate of successfully carrying it through to final publication in the Federal Register within the window is approximately 85%, discounting for potential judicial injunctions or administrative delays.",
+      "cases": [
+        {
+          "name": "USCIS Fee Schedule 2020",
+          "date": "2020-08-03",
+          "outcome": "hit"
+        },
+        {
+          "name": "USCIS Fee Schedule 2024",
+          "date": "2024-01-31",
+          "outcome": "hit"
+        },
+        {
+          "name": "DHS Public Charge Fee Rule 2019",
+          "date": "2019-08-14",
+          "outcome": "hit"
+        },
+        {
+          "name": "SEVP Fee Rule",
+          "date": "2019-05-23",
+          "outcome": "hit"
+        },
+        {
+          "name": "H-1B Allocation and Fee Rule (Trump 1)",
+          "date": "2021-01-08",
+          "outcome": "hit"
+        },
+        {
+          "name": "Consular Fee Adjustments 2023",
+          "date": "2023-03-28",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Substantive Event Probability",
+          "belongs_to_me": false,
+          "value": 40,
+          "basis": "Base rate for high-priority immigration regulatory initiatives reaching proposal stage."
+        },
+        {
+          "name": "Criteria Satisfaction Probability",
+          "belongs_to_me": true,
+          "value": 85,
+          "basis": "Historical rate at which proposed fee rules successfully finalize within the allotted window without being withdrawn or missing deadlines."
+        }
+      ],
+      "combination": "Multiply the substantive event probability by the criteria satisfaction probability, adjusting slightly for correlation since high-priority rules pushed by administrations also face higher litigation risk.",
+      "own_factor": 85.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -51.0,
+      "substantive_probability": 40.0,
+      "substantive_reason": "Assumed fixed base rate for administrative initiation of major immigration fee regulations.",
+      "reference_entry": "R1560-literalist",
+      "yes_case": {
+        "case": "Assuming the Trump administration implements the H-1B fee regulation, the wording of the resolution criteria specifically accommodates a 10% tolerance band around the $103,265 figure. This broadens the acceptance threshold for the final rule's exact dollar amount to anywhere between roughly $92,938 and $113,591, making it highly probable that a standard administrative final rule published in the Federal Register will successfully land within this permitted numerical margin.",
+        "key_evidence": [
+          "The resolution criteria explicitly accepts a final rule establishing a fee within 10% of $103,265.",
+          "Publication of a final rule in the Federal Register is the sole required positive action for resolution."
+        ],
+        "strength": "strong",
+        "strength_reason": "The 10% allowable margin in the resolution criteria provides a substantial numerical cushion against minor adjustments or tiered fee structures typically found in final federal rulemaking.",
+        "deliberately_ignored": "Whether the administration will actually initiate, prioritize, or successfully defend the rule against court challenges and procedural delays prior to August 25, 2027.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Assuming the Trump administration implements a significant fee increase for H-1B visas, the resolution criteria rigidly demand a final rule published in the Federal Register establishing a fee 'of $103,265 (or a figure within 10% of that amount)'. A 10% window around $103,265 means the final fee must fall strictly between $92,938.50 and $113,591.50. Executive branch fee regulations frequently adjust figures between the proposed and final stages based on economic impact analyses, public comments, or rounding conventions. If the administration sets the final fee at $100,000 as a round number, or $90,000 to temper industry backlash—both of which are colloquially referred to as 'around $100k'—it would miss the precise 10% threshold required by the resolution criteria (since $90,000 is about 12.8% lower). Furthermore, if the fee is structured as a tiered fee, an indexing mechanism, or applied per-year rather than a flat petition fee, it creates ambiguity on whether the 'figure' established matches the criteria precisely, risking a technical NO resolution.",
+        "key_evidence": [
+          "The resolution criteria explicitly mandate a strict mathematical threshold: exactly $103,265 or within a 10% range ($92,938.50 to $113,591.50).",
+          "Rulemakings often alter fee structures or specific dollar amounts between notice and final rule stages in response to regulatory review."
+        ],
+        "strength": "moderate",
+        "strength_reason": "While major fee proposals often stick close to their initial figures, the precise 10% bounding creates a vulnerability where a slight adjustment to a cleaner round number (like $90,000 or $95,000 if accounting for inflation adjustments or alternative formulas) would technically fail the criteria despite the substantive intent being met.",
+        "deliberately_ignored": "Whether the Trump administration will actually pursue the $103,265 fee, whether courts will block the rule, or whether bureaucratic delays will push the publication date past August 25, 2027.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the active downward adjustment of the criteria satisfaction probability based on re-evaluated risks. Instead, use the frozen criteria satisfaction value established during the prior work stage without re-arguing it.",
+      "status": "responded",
+      "probability": 24.0,
+      "reasoning": "Taking the fixed substantive probability of 40% as given, my aperture evaluates the conditional probability that a finalized rule satisfies the exact criteria wording including the 10% tolerance band. While the 10% band helps, administrative adjustments frequently land outside strict targeted points or alter structures entirely, lowering criteria satisfaction to roughly 60%, yielding a combined probability of 24%. Moving from 20.0 to 24.0 reflects a refined assessment of the 10% tolerance band's width providing sufficient buffer against minor rounding changes.",
+      "deliberately_ignored": "The underlying political will of the Trump administration to propose immigration fee increases and overall immigration policy priorities.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "Publication of an advanced notice or proposed rule explicitly naming a fee figure outside the $92,938 to $113,591 range",
+          "by_date": "2027-05-01",
+          "direction": "down",
+          "to_roughly": 10
+        },
+        {
+          "event": "OIRA completion of review for a final rule titled 'H-1B Visa Fee Adjustments' without modifications to the proposed fee structure",
+          "by_date": "2027-07-15",
+          "direction": "up",
+          "to_roughly": 32
+        }
+      ],
+      "moved_from": 20.0,
+      "move_reason": "Upward revision due to reassessing the leniency provided by the 10% tolerance band, which accommodates minor adjustments during agency review more robustly than previously modeled.",
+      "what_changes_between_horizons": "Between March 2027 and August 2027, the primary change is the passage of time allowing for standard administrative review cycles, Office of Information and Regulatory Affairs (OIRA) clearance, and publication of the final rule in the Federal Register. The probability increases incrementally as the rule moves closer to completion windows.",
+      "p_one_third": 15.0,
+      "p_two_thirds": 20.0,
+      "p_full": 24.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": -10.0
+    }
+  },
+  "abstained": [],
+  "excluded": [],
+  "responding_lenses": 7,
+  "abstained_lenses": 0,
+  "fallback_lenses": 0,
+  "failed_lenses": 0,
+  "median_raw": 32.0,
+  "spread": 42.0,
+  "low_lens": "telltale",
+  "high_lens": "reference_class",
+  "median_extremized": 24.4,
+  "advocate": {
+    "load_bearing_assumption": "The Trump administration can complete the full Administrative Procedure Act (APA) notice-and-comment rulemaking process for an unprecedented, economically significant fee rule within 258 days without an active Notice of Proposed Rulemaking (NPRM) currently published.",
+    "why_it_could_be_wrong": "Under the APA, major economically significant rules typically take 1.5 to 3 years to finalize. Even under an aggressive timeline, publishing an NPRM, allowing a mandatory 30-to-60-day public comment period, processing tens of thousands of expected public comments, undergoing mandatory OIRA review, and publishing a Final Rule within 8.5 months (258 days) from scratch is procedurally near-impossible. Attempting to bypass notice-and-comment via an Interim Final Rule would almost certainly lead to an immediate preliminary injunction/stay, which resolves the question as NO.",
+    "should_move": true,
+    "moved_to": 15.0,
+    "move_reason": "The aggregate median of 32% is heavily skewed upward by broad lens estimates (reference_class at 50% and blocker at 48%) that fail to account for the severe process-clock deadline constraint of 258 days. Given the total absence of precursor signals (no NPRM published to date), the procedural timeline makes finalization before August 25, 2027 highly implausible.",
+    "lenses_that_look_redundant": [
+      "analogy",
+      "actor_incentive"
+    ],
+    "concerns": "Higher estimates appear to be evaluating political intent rather than calendar feasibility. Political desire to restrict H-1B visas does not override strict statutory timelines and mandatory agency review periods required for publishing a finalized rule in the Federal Register within an 8.5-month window."
+  },
+  "advocate_proposed": 15.0,
+  "probability": 32.0,
+  "status": "forecast"
+}

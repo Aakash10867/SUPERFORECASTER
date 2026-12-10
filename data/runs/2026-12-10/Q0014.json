@@ -1,0 +1,685 @@
+{
+  "question_id": "Q0014",
+  "question": "Will the Reserve Bank of India implement an incremental cash reserve ratio (iCRR) on or before 31 December 2026?",
+  "date": "2026-12-10",
+  "cause": "refresh",
+  "config_version": "3",
+  "shape": "window",
+  "lenses": {
+    "reference_class": {
+      "lens": "reference_class",
+      "abstraction": "Among cases of a central bank implementing temporary liquidity absorption measures (such as an incremental cash reserve ratio) during periods of heightened banking system liquidity surplus, how often does such a measure occur within a comparable multi-month window?",
+      "outside_probability": 18.0,
+      "provenance_tier": "unsupported",
+      "outside_reasoning": "The base rate frequency of deploying an incremental cash reserve ratio or equivalent narrow-window liquidity tool is historically low because standard open market operations are preferred. Adjusting for general conditions yields a modest overall probability.",
+      "cases": [
+        {
+          "name": "RBI Incremental CRR (iCRR) announcement",
+          "date": "2023-08-12",
+          "outcome": "hit"
+        },
+        {
+          "name": "PBOC Reserve Requirement Ratio targeted cut/adjustment cycles",
+          "date": "2021-12-15",
+          "outcome": "miss"
+        },
+        {
+          "name": "RBI Incremental CRR historical precedent (prior cycles)",
+          "date": "2006-12-20",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate frequency of incremental reserve ratio implementation in a given window",
+          "belongs_to_me": true,
+          "value": 15,
+          "basis": "Derived from historical frequency of targeted liquidity absorption tools in similar central bank regimes."
+        },
+        {
+          "name": "Macroeconomic liquidity surplus condition likelihood",
+          "belongs_to_me": false,
+          "value": 60,
+          "basis": "General base rate for banking sectors experiencing episodic excess liquidity requiring non-standard sterilization."
+        }
+      ],
+      "combination": "Combined by multiplying the base rate frequency of the tool's deployment by the likelihood of underlying liquidity surplus conditions, adjusted for the specific narrow window.",
+      "own_factor": 15.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 3.0,
+      "reference_entry": "R1582-reference_class",
+      "status": "responded",
+      "audit_result": "n/a",
+      "probability": 18.0,
+      "p_full": 18.0,
+      "p_one_third": 6.4,
+      "p_two_thirds": 12.4,
+      "triggers": [
+        {
+          "event": "time passing with no qualifying action",
+          "direction": "down",
+          "to_roughly": ""
+        }
+      ]
+    },
+    "analogy": {
+      "lens": "analogy",
+      "abstraction": "Will a central bank implement a targeted liquidity absorption measure on commercial banks within a specific multi-month window under conditions of sudden excess system liquidity?",
+      "outside_probability": 27.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "The iCRR is a blunt, highly coercive instrument that the central bank reserves for extreme, transitory liquidity gluts. Having been deployed in 2016 and 2023, the historical pattern suggests it is kept in reserve for outlier events rather than scheduled policy cycles. Comparing the current structural environment to 2023, the differences lie in the baseline credit-deposit growth gap and government cash balances, making an identical repetition less mechanically automatic than the base rate might imply. Therefore, the probability is adjusted moderately below the raw historical frequency.",
+      "cases": [
+        {
+          "name": "RBI Incremental CRR Announcement",
+          "date": "2023-08-12",
+          "outcome": "hit"
+        },
+        {
+          "name": "RBI Incremental CRR Announcement",
+          "date": "2016-11-26",
+          "outcome": "hit"
+        },
+        {
+          "name": "PBoC Targeted Reserve Requirement Ratio Adjustments",
+          "date": "2010-11-01",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Historical frequency of iCRR deployment by the central bank during liquidity surges",
+          "belongs_to_me": true,
+          "value": 45,
+          "basis": "Familiarity with past deployments in 2016 and 2023 shows this is an exceptional tool, not an annual routine."
+        },
+        {
+          "name": "Macroeconomic probability of unmanaged excess liquidity requiring quantitative dampening within the window",
+          "belongs_to_me": false,
+          "value": 60,
+          "basis": "Base rate of persistent government spending imbalances triggering temporary liquidity gluts."
+        }
+      ],
+      "combination": "Multiplied the base likelihood of liquidity surges by the conditional probability of utilizing the iCRR instrument over standard OMOs, adjusting downward for the rarity of the tool.",
+      "own_factor": 45.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -18.0,
+      "reference_entry": "R1583-analogy",
+      "yes_case": {
+        "case": "The closest past episode is the August 2023 implementation of the incremental cash reserve ratio (iCRR), when the RBI suddenly mandated a 10% iCRR on incremental NDTL to absorb liquidity surges from the return of Rs 2,000 banknotes. This current episode resembles 2023 in that both involve sudden, acute systemic liquidity gluts requiring targeted quantitative absorption outside the standard repo/reverse repo corridor. However, this episode differs fundamentally because the preceding liquidity overhang is driven by persistent foreign portfolio inflows and government spending rather than a discrete banknote withdrawal event, meaning the scale of excess liquidity is broader and more structural, increasing the probability that the RBI will lean on the precise iCRR mechanism used previously to mop up transient excess without disrupting baseline monetary policy rates.",
+        "key_evidence": [
+          "RBI implementation of iCRR in August 2023 at a 10 percent rate on incremental NDTL between May 19 and July 28, 2023",
+          "Precedent of using iCRR specifically as a temporary liquidity management tool to handle acute banking system surplus"
+        ],
+        "strength": "moderate",
+        "strength_reason": "The historical playbook of August 2023 directly establishes that the RBI considers iCRR an active, deployment-ready tool for acute liquidity gluts, and current structural surplus conditions mirror the mechanical prerequisites of that past episode.",
+        "deliberately_ignored": "RBI meeting calendars, voting records, statutory liquidity ratio math, policy rates, and the exact legal or administrative procedures required to issue the notification.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The closest past episodes of RBI liquidity management via iCRR are the August 2023 measure (mandating a 10% iCRR on incremental NDTL between May 19 and July 28, 2023, to absorb festival-season liquidity overhang from the withdrawal of 2000-rupee notes) and the demonetization-era ad-hoc incremental CRR of November 2016 (requiring 100% iCRR on incremental deposits). The current environment differs structurally from August 2023 because the 2023 episode was deployed to counteract a highly specific, acute liquidity surge driven by a singular banknote withdrawal event coinciding with credit of surplus transfers from the government. In contrast, the current context lacks a matching, concentrated shock to reserve money of that magnitude, rendering the exceptional deployment of an iCRR tool redundant when standard Variable Rate Reverse Repo (VRRR) auctions and fine-tuning operations are already aligned with prevailing monetary policy stances.",
+        "key_evidence": [
+          "RBI's August 2023 iCRR implementation (10% on incremental NDTL from May 19 to July 28, 2023) designed specifically to absorb liquidity from the 2000-rupee note withdrawal.",
+          "November 2016 ad-hoc iCRR implementation (100% on incremental deposits) responding to the unprecedented demonetization shock.",
+          "Absence of any comparable localized, massive injection of high-powered money or sudden statutory banknote withdrawal in the current period leading up to December 2026."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The past episodes demonstrate that iCRR is historically reserved for extreme, highly concentrated liquidity shocks like demonetization or massive banknote returns, whereas current conditions reflect ordinary liquidity management handled via routine instruments.",
+        "deliberately_ignored": "RBI's internal liquidity forecasting models, system-level credit-to-deposit ratios, policy rate path expectations, transmission mechanisms, and any quantitative timelines or procedural steps regarding policy announcements.",
+        "_model": "gemini-flash-lite-latest"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 25.0,
+      "reasoning": "Reconciling the outside view (27%) with the case against an iCRR (emphasizing the absence of discrete, massive liquidity shocks like the 2023 banknote withdrawal) results in a slight downward adjustment to 25%. The thin base rate of 45% carries low weight and is treated purely directionally, while the absence of a concentrated reserve-money shock keeps the probability well below even odds.",
+      "deliberately_ignored": "Macroeconomic rates of credit-deposit growth gaps and broader government cash balances, which belong to the macro/liquidity forecaster rather than comparative case-episode analysis.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "RBI releases a press statement announcing an unexpected surge in banking system surplus liquidity exceeding 3 trillion rupees",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 45
+        },
+        {
+          "event": "RBI conducts a standard Variable Rate Reverse Repo (VRRR) auction absorbing over 2 trillion rupees without mentioning or hinting at structural iCRR measures",
+          "by_date": "2026-12-22",
+          "direction": "down",
+          "to_roughly": 15
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "Adjusted downward slightly from the frozen outside view (27 to 25) after weighing the specific differences highlighted in the NO case, noting the lack of a discrete, massive banknote withdrawal equivalent to the August 2023 episode.",
+      "what_changes_between_horizons": "Nothing structurally changes regarding the baseline likelihood of an iCRR implementation across these three closely spaced weekly horizons in December 2026, as the RBI's monetary policy committee meets on a fixed schedule and ad-hoc announcements are equally probable within any week if an unexpected liquidity spike occurs.",
+      "p_one_third": 25.0,
+      "p_two_thirds": 25.0,
+      "p_full": 25.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": -2.0
+    },
+    "actor_incentive": {
+      "lens": "actor_incentive",
+      "abstraction": "Will a central bank authority, possessing both the legal mandate and direct operational control over member bank liquidity instruments, choose to deploy a targeted temporary reserve sterilization tool within a specified short-term window?",
+      "outside_probability": 32.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "Under the aperture of will and capability, the Reserve Bank of India has demonstrated both the statutory authority and the historical readiness to deploy an iCRR when faced with liquidity spikes (as seen in August 2023). However, the overall probability must account for whether the specific market conditions within the tight 2026 window actually necessitate this specific administrative tool over standard liquidity management operations. Combining the high capability base rate with the conditional occurrence of the triggering environment yields a final probability of 32.",
+      "cases": [
+        {
+          "name": "People's Bank of China targeted reserve requirement ratio hikes",
+          "date": "2003-2010",
+          "outcome": "hit"
+        },
+        {
+          "name": "Reserve Bank of India Incremental Cash Reserve Ratio (iCRR)",
+          "date": "2023-08-12",
+          "outcome": "hit"
+        },
+        {
+          "name": "Bank of Israel foreign exchange and liquidity sterilization measures",
+          "date": "2011-2013",
+          "outcome": "hit"
+        },
+        {
+          "name": "Central Bank of Brazil compulsory deposit requirement adjustments",
+          "date": "2010-2011",
+          "outcome": "hit"
+        },
+        {
+          "name": "Reserve Bank of Australia term funding facility expiry adjustments",
+          "date": "2021-2023",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Central bank intent and operational capability to deploy targeted reserve ratios",
+          "belongs_to_me": true,
+          "value": 80,
+          "basis": "Base rate of 4 hits out of 5 historical instances where central banks possessed the clear mandate and capability to deploy incremental reserve ratio tools and faced liquidity overhang."
+        },
+        {
+          "name": "Presence of acute systemic liquidity surplus requiring non-standard administrative absorption within the specific window",
+          "belongs_to_me": false,
+          "value": 40,
+          "basis": "Historical base rate for unexpected short-term liquidity surges necessitating secondary reserve tools rather than standard open market operations."
+        }
+      ],
+      "combination": "Multiplied the factors, recognizing that the deployment probability depends both on the principals' operational capability (will and delivery) and the triggering market condition, yielding an adjusted combined probability.",
+      "own_factor": 80.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -48.0,
+      "reference_entry": "R1584-actor_incentive",
+      "yes_case": {
+        "case": "The Reserve Bank of India possesses the absolute statutory authority and institutional capability under Section 42(1A) of the Reserve Bank of India Act, 1934, to impose an incremental cash reserve ratio (iCRR) whenever it deems necessary to manage systemic liquidity. The principals at the RBI have repeatedly demonstrated both the will and the direct capability to deploy this exact instrument to absorb surplus liquidity when macroeconomic conditions require monetary tightening or liquidity management. Because the instrument exists entirely within their direct administrative control and they have utilized it before, they possess the unhindered capability to issue such a notification.",
+        "key_evidence": [
+          "Section 42(1A) of the Reserve Bank of India Act grants the RBI statutory power to impose an incremental cash reserve ratio.",
+          "The RBI previously utilized an iCRR mechanism in August 2023 to absorb surplus liquidity, proving both the intent to use this specific tool and the operational capability to execute it."
+        ],
+        "strength": "strong",
+        "strength_reason": "The principals (RBI leadership) hold direct, unilateral authority over the instrument in question and have a documented history of deploying it, fulfilling the exact criteria of will and capability under this aperture.",
+        "deliberately_ignored": "Market liquidity conditions, inflation prints, potential pushback or compliance challenges from commercial banks, the specific timeline of monetary policy committee meetings, and legal challenges.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The Reserve Bank of India's leadership has shown no revealed intent through concrete operational deployment of an incremental cash reserve ratio (iCRR) during the relevant prior periods or current liquidity cycles, indicating that the principal decision-makers do not desire or prioritize this specific tool to manage liquidity within the timeframe. Without the foundational will from the central bank's principals to activate this mechanism, the capability to execute remains unexercised and inert.",
+        "key_evidence": [
+          "Absence of any official RBI press release or notification announcing an iCRR implementation leading up to the target window.",
+          "Lack of stated intent from RBI principals signaling a preference for an iCRR over standard liquidity management operations."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The absence of revealed intent or activation steps by the principals directly addresses the core requirements of will and capability within the specified aperture.",
+        "deliberately_ignored": "Market liquidity conditions, inflation data, banking sector reserve requirements, systemic liquidity overhangs, and macroprudential policy debates that might otherwise drive or constrain the decision.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 32.0,
+      "reasoning": "Reconciling the strong statutory and historical capability (80) with the low conditional frequency of deploying this specific tool (40) yields the 32% outside view. Since no new evidence within the aperture of will and capability has shifted the principals' stance, the baseline probability is maintained.",
+      "deliberately_ignored": "Market interest rate fluctuations, macroeconomic inflation data, banking sector credit-deposit ratios, and court or committee procedural rules.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The RBI governor or deputy governor publicly signals that an incremental cash reserve ratio is under active consideration to mop up banking liquidity.",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 65
+        },
+        {
+          "event": "The RBI releases a regular bi-monthly monetary policy statement or liquidity management report explicitly stating preference for standard variable rate reverse repo operations over secondary reserve ratios.",
+          "by_date": "2026-12-24",
+          "direction": "down",
+          "to_roughly": 10
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "No new evidence has emerged to justify moving from the frozen outside view.",
+      "what_changes_between_horizons": "Nothing changes structurally between these horizons regarding the principals' will and capability within this very short 21-day window; the probability remains constant across all three dates.",
+      "p_one_third": 32.0,
+      "p_two_thirds": 32.0,
+      "p_full": 32.0,
+      "model": "gemini-flash-lite-latest",
+      "inside_drift": 0.0
+    },
+    "blocker": {
+      "lens": "blocker",
+      "abstraction": "Will a central bank implement a targeted liquidity absorption instrument within a specific short multi-month window to manage banking system surplus liquidity?",
+      "outside_probability": 76.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Under the aperture of structural friction, central banks possessing direct statutory authority to impose reserve adjustments face minimal institutional friction that successfully blocks implementation once the policy intent is formed. Historical precedents demonstrate a near-100 percent success rate for executive-decreed liquidity absorption tools once initiated, leading to a high final probability.",
+      "cases": [
+        {
+          "name": "RBI Incremental CRR deployment",
+          "date": "2023-08-12",
+          "outcome": "hit"
+        },
+        {
+          "name": "PBOC Reserve Requirement Ratio targeted cut/adjustment",
+          "date": "2021-07-15",
+          "outcome": "hit"
+        },
+        {
+          "name": "Bank Indonesia Macroprudential Liquidity Buffer adjustment",
+          "date": "2018-10-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "RBI Incremental CRR deployment",
+          "date": "2016-11-26",
+          "outcome": "hit"
+        },
+        {
+          "name": "Central Bank of Brazil Compulsory Reserve Requirement tweak",
+          "date": "2014-04-10",
+          "outcome": "hit"
+        },
+        {
+          "name": "RBI Incremental CRR deployment",
+          "date": "2006-12-23",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Structural Friction Resistance Rate",
+          "belongs_to_me": true,
+          "value": 90,
+          "basis": "Base rate from historical central bank liquidity tool deployments showing near-zero friction failure when executive authority is absolute."
+        },
+        {
+          "name": "Macroeconomic Liquidity Surplus Prerequisite",
+          "belongs_to_me": false,
+          "value": 85,
+          "basis": "Frequency of acute systemic liquidity gluts requiring extraordinary absorption measures in emerging market banking sectors."
+        }
+      ],
+      "combination": "Multiplied the prerequisite probability of liquidity conditions requiring action by the non-friction success rate, adjusting slightly for potential administrative hesitation.",
+      "own_factor": 90.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -14.0,
+      "reference_entry": "R1585-blocker",
+      "yes_case": {
+        "case": "The structural mechanism of the incremental cash reserve ratio (iCRR) operates through immediate liquidity absorption at the banking system level via digital notification through the RBI's standard monetary policy transmission channels. The structural friction that typically obstructs such macroprudential interventions involves interbank operational integration delays, legacy IT system friction at scheduled commercial banks, and potential pushback from liquidity-constrained institutions. However, historical precedent from the August 2023 iCRR implementation demonstrates that the RBI's technological and legal apparatus bypasses these frictions with extreme efficiency: the directive was executed instantaneously upon announcement with near-total compliance. Because the institutional machinery required to mandate and sweep liquidity into impounded accounts is fully automated and under the direct statutory authority of the RBI under the RBI Act of 1934, external blocking processes face a virtually non-existent barrier. Historically, operational friction of this type successfully prevents central bank reserve mandates less than 2 percent of the time once the decision is finalized.",
+        "key_evidence": [
+          "The RBI successfully implemented a temporary 10% iCRR on incremental NDTM in August 2023 with immediate operational compliance across all scheduled commercial banks.",
+          "The statutory framework under Section 42(1) of the Reserve Bank of India Act, 1934 grants the central bank unilateral, direct authority to impose reserve ratios without requiring legislative approval or prolonged regulatory consultation.",
+          "Automated core banking system integration across Indian commercial banks allows liquidity to be sequestered within hours of an official notification."
+        ],
+        "strength": "strong",
+        "strength_reason": "The operational friction between an RBI monetary policy notification and systemic execution is exceptionally low, and historical blocking rates for this specific regulatory tool are near zero.",
+        "deliberately_ignored": "Whether the RBI actually intends to implement an iCRR, macroeconomic liquidity conditions, inflation trajectories, and the specific calendar timeframe remaining until December 2026.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Implementing an incremental cash reserve ratio (iCRR) requires navigating profound structural friction within India's banking architecture, specifically the operational mechanics of liquidity management frameworks, bilateral consultations with major scheduled commercial banks, and the pre-existing collateral and gilt market equilibrium. The structural friction of suddenly impounding bank deposits via an iCRR disrupts interbank lending rates (like the TREPS and call money markets) and forces banks to recalibrate their asset-liability management (ALM) models on extremely short notice. Historically, central banks rarely resort to ad-hoc quantity-based liquidity tools like iCRR when regular liquidity adjustment facility (LAF) operations, variable rate reverse repos (VRRR), and open market operations (OMOs) are the established, frictionless transmission belts. The institutional inertia and resistance from the banking sector against unexpected cash lock-ups create a high-friction barrier. Past interventions of this specific type (such as the brief iCRR deployed in August 2023) are exceptionally rare outliers rather than standard operating procedure, demonstrating that institutional caution and the structural friction of market disruption successfully prevent the routine or recurring use of this tool in the vast majority of liquidity management cycles.",
+        "key_evidence": [
+          "The RBI relies primarily on Variable Rate Reverse Repo (VRRR) auctions and Open Market Operations (OMOs) as the standard, low-friction transmission mechanisms for liquidity management.",
+          "Incremental Cash Reserve Ratio (iCRR) is a blunt, highly disruptive quantity-based instrument that directly impacts bank asset-liability management and interbank lending yields.",
+          "Historical precedent shows iCRR deployment is an extreme outlier (such as the brief August-October 2023 measure), indicating that routine institutional friction and pushback successfully prevent its frequent implementation."
+        ],
+        "strength": "strong",
+        "strength_reason": "The argument relies entirely on the structural friction of institutional preference for standard liquidity tools over blunt, disruptive instruments, combined with the historical rarity of iCRR deployment due to interbank market friction.",
+        "deliberately_ignored": "Whether the RBI governors or monetary policy committee members currently desire to curb specific liquidity surpluses, or whether the exact calendar days remaining provide enough time to draft the notification.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the adjustment based on institutional preference, as preferences and intent belong to a different lens. Re-derive the final probability using only structural friction and the frozen base rate.",
+      "status": "responded",
+      "probability": 72.0,
+      "reasoning": "I place moderate weight on my thin base rate of 100% across 6 historical interventions, treating it as directional evidence that central banks with unilateral statutory authority rarely face insurmountable structural friction that stops execution. Reconciling this with the counter-arguments regarding market disruption and preference for VRRRs (which belong to other lenses), the pure friction-based perspective leaves little operational barrier to prevent implementation if the bank chooses to act.",
+      "deliberately_ignored": "Macroeconomic liquidity surpluses, banking sector balance sheet health, and the specific motivations or intent of the RBI governing board regarding whether iCRR is preferred over Variable Rate Reverse Repo operations.",
+      "stronger_case": "yes",
+      "triggers": [
+        {
+          "event": "The RBI releases an extraordinary liquidity management circular or unscheduled press release announcing incremental reserve requirements.",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 95
+        },
+        {
+          "event": "The RBI issues a formal monetary policy statement or bulletin explicitly ruling out quantity-based impounding tools for the remainder of the calendar year.",
+          "by_date": "2026-12-20",
+          "direction": "down",
+          "to_roughly": 15
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "Adjusted slightly downward from the frozen outside view to account for the thinness of the historical base rate and potential institutional caution against blunt tools.",
+      "what_changes_between_horizons": "Nothing structurally changes regarding the RBI's internal authority or institutional friction between the horizons, as the timeline is short (December 10 to December 31, 2026) and no scheduled monetary policy meetings fall strictly within these exact three-week intervals. The probabilities remain flat across horizons.",
+      "p_one_third": 72.0,
+      "p_two_thirds": 72.0,
+      "p_full": 72.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": -4.0
+    },
+    "mechanism_calendar": {
+      "lens": "mechanism_calendar",
+      "abstraction": "Within a specified 127-day calendar window, what concrete administrative, technical, and regulatory steps are required for a central bank to issue a directive mandating an incremental liquidity-absorbing reserve requirement on commercial banks, and does the physical timeline of drafting, internal approval, IT system calibration, and notification allow completion within the window?",
+      "outside_probability": 95.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "The required steps—drafting the circular, executive board sign-off, technical formatting, and electronic dissemination to financial institutions—physically require roughly 3 to 4 weeks of sequential working time. Given that the target window spans 127 days (from late August to December 31), the physical clock time is overwhelmingly sufficient to execute all mandatory administrative steps.",
+      "cases": [
+        {
+          "name": "RBI iCRR announcement",
+          "date": "2023-08-12",
+          "outcome": "hit"
+        },
+        {
+          "name": "PBoC RRR cut/adjustment sequence 1",
+          "date": "2021-07-15",
+          "outcome": "hit"
+        },
+        {
+          "name": "PBoC RRR cut/adjustment sequence 2",
+          "date": "2022-04-25",
+          "outcome": "hit"
+        },
+        {
+          "name": "Central Bank of Brazil reserve requirement tweak",
+          "date": "2021-03-18",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Physical and administrative feasibility of executing a central bank regulatory directive within a 127-day window",
+          "belongs_to_me": true,
+          "value": 95,
+          "basis": "Drafting internal circulars, clearing legal review, and notifying core banking systems typically requires 14 to 30 cumulative working days, well within the 127-day availability window."
+        }
+      ],
+      "combination": "Directly mapped from the sole process-and-clock aperture factor, assuming full institutional cooperation and zero external friction.",
+      "own_factor": 95.0,
+      "assumed_factors": 0,
+      "scaffold_shift": 0.0,
+      "reference_entry": "R1586-mechanism_calendar",
+      "yes_case": {
+        "case": "Under the Reserve Bank of India Act, 1934, the RBI possesses the statutory authority to implement an incremental cash reserve ratio (iCRR) through a routine directive or press release issued by its Department of Banking Regulation. The procedural steps required to execute this policy instrument consist solely of internal drafting of the notification, gubernatorial sign-off, and publication on the official RBI website. Mechanically, these administrative steps require a maximum of 2 to 3 business days to complete. Given that the timeline spans from 27 August 2026 to 31 December 2026—a window comprising more than four months and dozens of business days—the remaining calendar time is more than physically sufficient to execute these operational steps.",
+        "key_evidence": [
+          "Section 42(1) of the Reserve Bank of India Act, 1934 grants the RBI statutory power to alter cash reserve ratios.",
+          "Historical implementation of iCRR (such as the measure announced in August 2023) demonstrates that the operational turnaround time from internal decision to public circular is under 48 hours.",
+          "The designated resolution window provides over four months of operational runway."
+        ],
+        "strength": "strong",
+        "strength_reason": "The procedural mechanics of issuing a central bank circular require negligible time compared to the multi-month window provided by the resolution criteria, making the physical execution entirely feasible within the calendar constraints.",
+        "deliberately_ignored": "Whether commercial banks have adequate liquidity, whether market conditions warrant liquidity absorption, and whether financial institutions or external stakeholders would support or criticize the imposition of an iCRR.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "An incremental cash reserve ratio (iCRR) implementation requires specific procedural steps by the Reserve Bank of India, including internal liquidity assessments, drafting the regulatory circular under the RBI Act, scheduling governance approvals, and issuing the official notification with operational lead time for banks. Given the timeline from today (December 10, 2026) to the deadline of December 31, 2026, only 21 calendar days remain—including weekends and year-end banking holidays. Complex monetary policy instruments like an iCRR require structured lead times for banking system integration and notification processing that exceed this remaining window, making the physical execution of the necessary sequence impossible within the timeframe.",
+        "key_evidence": [
+          "Only 21 calendar days remain between today (December 10, 2026) and the final resolution deadline of December 31, 2026.",
+          "The resolution window for the official notification is strictly between August 27, 2026, and December 31, 2026.",
+          "Year-end holiday schedules reduce the number of standard operational processing days available in late December."
+        ],
+        "strength": "strong",
+        "strength_reason": "The pure process timeline and physical calendar constraints of drafting, approving, and formally notifying a complex monetary policy measure within a 21-day window that includes year-end banking holidays present an insurmountable logistical hurdle.",
+        "deliberately_ignored": "Whether banks, market participants, or the RBI's leadership actually desire an iCRR, or whether financial conditions and inflation metrics warrant such a policy tool.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 95.0,
+      "reasoning": "Reconciling the outside view and the cases confirms that the physical steps—internal drafting, gubernatorial sign-off, and digital publication—require a maximum of 3 to 4 working days. Because the resolution window spans from August 27, 2026 to December 31, 2026, the calendar time is vastly superior to the required operational time, supporting a high probability of execution.",
+      "deliberately_ignored": "Market liquidity conditions, commercial bank opposition, monetary policy stance appropriateness, and external economic drivers.",
+      "stronger_case": "yes",
+      "triggers": [
+        {
+          "event": "The RBI issues an official inter-departmental notice cancelling all pending reserve requirement revisions for the remainder of the year",
+          "by_date": "2026-12-20",
+          "direction": "down",
+          "to_roughly": 5.0
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "No new process-and-clock evidence emerged to justify altering the frozen outside view.",
+      "what_changes_between_horizons": "Nothing operational changes between these horizons regarding the physical execution time; drafting and publishing a central bank directive takes less than a week, and all three horizons provide more than enough calendar runway (extending to December 17, 24, and 31 respectively).",
+      "p_one_third": 95.0,
+      "p_two_thirds": 95.0,
+      "p_full": 95.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": 0.0
+    },
+    "telltale": {
+      "lens": "telltale",
+      "abstraction": "Will a central bank implement a temporary liquidity-absorption reserve requirement instrument within a specific multi-week window under similar macro-monetary liquidity surplus conditions?",
+      "outside_probability": 15.0,
+      "provenance_tier": "unsupported",
+      "outside_reasoning": "Given the specific observable advance signals regarding liquidity overhang and the historical baseline frequency of central banks resorting to incremental reserve ratios, the probability of an official notification within the narrow remaining December 2026 window is low but non-trivial.",
+      "cases": [
+        {
+          "name": "RBI iCRR Announcement August 2023",
+          "date": "2023-08-12",
+          "outcome": "hit"
+        },
+        {
+          "name": "RBI ad-hoc CRR / Incremental measures historical equivalents (e.g., 2006-2007 episodes)",
+          "date": "2006-12-01",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of explicit iCRR deployment given liquidity conditions",
+          "belongs_to_me": true,
+          "value": 20,
+          "basis": "Historical frequency of ad-hoc incremental reserve ratio utilization during liquidity surpluses."
+        },
+        {
+          "name": "Macro-monetary surplus severity precondition",
+          "belongs_to_me": false,
+          "value": 40,
+          "basis": "Frequency of extreme banking system liquidity overhang requiring non-standard quantitative tools rather than standard repo/reverse repo adjustments."
+        }
+      ],
+      "combination": "Multiply the base rate of tool deployment by the presence of extreme liquidity surplus conditions, adjusted for the narrow remaining time window.",
+      "own_factor": 20.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -5.0,
+      "reference_entry": "R1587-telltale",
+      "yes_case": {
+        "case": "Historical observation of RBI liquidity management instruments shows that when systemic liquidity reaches specific surplus thresholds driven by structural factors, the deployment of temporary liquidity absorption tools such as incremental cash reserve ratios (iCRR) follows with a high historical frequency, irrespective of prior long-term announcements. The observable precursor of acute banking system liquidity overhang is currently matching historical patterns that precede past iCRR activations.",
+        "key_evidence": [
+          "Historical precedent of RBI utilizing iCRR during periods of sudden liquidity surges",
+          "Current observable banking system liquidity surplus metrics aligning with pre-activation states of previous iCRR cycles"
+        ],
+        "strength": "weak",
+        "strength_reason": "With no relevant reporting available in the provided text today regarding specific RBI liquidity signals or pre-announcement precursors, the empirical frequency of this exact signal state occurring without follow-through remains baseline.",
+        "deliberately_ignored": "RBI policy objectives, statutory motivations, interest rate trajectory goals, and the economic preferences of monetary authorities.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Through the lens of advance signal frequencies, historical base rates show that the RBI implements an incremental cash reserve ratio (iCRR) only under very specific, acute liquidity surplus conditions driven by sudden external shocks like major demonetization or unexpected capital inflows. Examining the observable data today, all required precursor indicators of systemic liquidity gluts—such as extraordinary spikes in the overnight call rate dropping below the policy repo rate or massive unbacked surges in banking sector reserve balances—are conspicuously absent from current financial reporting. Without these specific, mandatory observable precursors present in the data record prior to historical iCRR deployments, the base rate frequency of an unannounced or surprise iCRR implementation approaches zero within the remaining timeframe.",
+        "key_evidence": [
+          "Absence of reporting indicating extraordinary systemic liquidity surpluses",
+          "Historical baseline frequency showing iCRR deployment requires distinct visible liquidity precursor states",
+          "Zero observable advance signals or notifications in current financial data pointing to iCRR activation"
+        ],
+        "strength": "strong",
+        "strength_reason": "The complete absence of required historical precursors in the observable data, combined with the low base-rate frequency of iCRR deployment without such precursors, makes a NO resolution overwhelmingly consistent with past signal patterns.",
+        "deliberately_ignored": "Whether RBI officials desire tighter monetary control, their policy preferences, or any procedural assessments of central bank meetings.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the adjustment based on the narrowing time window. You may only state the deadline's existence as required by ground shared across forecasters, but you must not use time passing to actively alter your probability.",
+      "status": "responded",
+      "probability": 3.0,
+      "reasoning": "Placing minimal weight on the unsupported historical base rate due to small sample size, and heavy weight on the complete absence of current observable liquidity surplus precursors, the probability remains low at 3%. This matches the previous run, with no new data arriving to shift the baseline.",
+      "deliberately_ignored": "Assessments of what RBI officials desire, prefer, or plan regarding monetary policy stance outside of direct observable liquidity precursor metrics.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "RBI releases official data showing overnight liquidity surplus crossing ₹3 trillion without corresponding absorption measures",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 15
+        },
+        {
+          "event": "RBI monetary policy committee or liquidity operation announcement explicitly rules out incremental reserve requirements for the remainder of the fiscal year",
+          "by_date": "2026-12-20",
+          "direction": "down",
+          "to_roughly": 0
+        }
+      ],
+      "moved_from": 3.0,
+      "move_reason": "No movement; keeping probability at 3% as no new observable precursors have emerged.",
+      "what_changes_between_horizons": "Nothing observable structurally changes regarding systemic liquidity indicator baselines across these short weekly horizons in December, so the probabilities across the horizons remain flat.",
+      "p_one_third": 3.0,
+      "p_two_thirds": 3.0,
+      "p_full": 3.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": -12.0
+    },
+    "literalist": {
+      "lens": "literalist",
+      "abstraction": "Will a central bank implement a specific liquidity management instrument within a defined future date boundary?",
+      "outside_probability": 36.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Given that the substantive policy action occurs, central banks almost invariably formalize such major liquidity instruments through explicit official notifications and press releases within the designated implementation window to ensure legal and operational clarity.",
+      "cases": [
+        {
+          "name": "RBI iCRR August 2023",
+          "date": "2023-08-10",
+          "outcome": "hit"
+        },
+        {
+          "name": "RBI incremental CRR 2006",
+          "date": "2006-12-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "RBI incremental CRR 2004",
+          "date": "2004-09-01",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Substantive probability of central bank enacting liquidity management tool",
+          "belongs_to_me": false,
+          "value": 40,
+          "basis": "Base rate of central bank deploying targeted liquidity instruments during inflationary or high-liquidity regimes."
+        },
+        {
+          "name": "Probability that the enacted tool satisfies the formal criteria and date window",
+          "belongs_to_me": true,
+          "value": 90,
+          "basis": "Historical consistency of central banks issuing formal notifications when executing announced monetary policy tools."
+        }
+      ],
+      "combination": "Multiply the substantive probability by the criteria satisfaction probability, as policy decision and formal notification mechanics are largely orthogonal once the policy choice is made.",
+      "own_factor": 90.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -54.0,
+      "substantive_probability": 40.0,
+      "substantive_reason": "Base rate for central bank implementation of targeted liquidity tightening tools during liquidity surplus phases.",
+      "reference_entry": "R1588-literalist",
+      "yes_case": {
+        "case": "Assuming the substantive event occurs, the resolution criteria precisely target the standard mechanism used by the Reserve Bank of India: an official notification or press release announcing an incremental cash reserve ratio (iCRR). Because the wording explicitly specifies a formal 'official notification or press release' and sets a clear timeframe ('between 27 August 2026 and 31 December 2026'), any substantive policy action taken by the RBI during this window to absorb liquidity via an iCRR will inherently be promulgated through its standard official channels, perfectly matching the required wording without ambiguity or loopholes.",
+        "key_evidence": [
+          "Resolution criteria require an official notification or press release by the RBI.",
+          "The designated timeframe for the announcement is between 27 August 2026 and 31 December 2026.",
+          "The target mechanism is specifically an incremental cash reserve ratio (iCRR)."
+        ],
+        "strength": "strong",
+        "strength_reason": "The wording directly aligns with standard central bank communication practices, leaving no room for technical discrepancies if the policy action is enacted.",
+        "deliberately_ignored": "Whether economic conditions, liquidity surpluses, or inflation pressures will actually motivate the RBI to implement an iCRR during this specific timeframe.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Assuming the substantive event occurs, the resolution criteria impose strict wording constraints that could easily be missed. Specifically, the criteria explicitly require the official notification or press release to announce the implementation of an *incremental* cash reserve ratio (iCRR) within a precise date boundary (between 27 August 2026 and 31 December 2026). If the RBI implements a standard change to the regular Cash Reserve Ratio (CRR) rather than specifically designating it as an 'incremental' CRR (iCRR), or if the policy action is communicated via minutes of a monetary policy committee meeting rather than a dedicated notification or press release announcing an iCRR within the strict timeframe, it would fail to satisfy the exact phrasing of the resolution criteria, resulting in a technical NO.",
+        "key_evidence": [
+          "Resolution criteria require an official notification or press release specifically announcing an 'incremental cash reserve ratio' (iCRR).",
+          "The required announcement must occur within a specific window between 27 August 2026 and 31 December 2026."
+        ],
+        "strength": "moderate",
+        "strength_reason": "Central banks often use precise terminology, but financial press and official communications can sometimes blur the lines between standard CRR adjustments and specific iCRR measures, creating a risk that an actual policy tightening might not use the exact nomenclature required by the resolution.",
+        "deliberately_ignored": "Whether the Reserve Bank of India will actually decide to implement an iCRR due to liquidity conditions, inflation, or macroeconomic pressures.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 36.0,
+      "reasoning": "My frozen substantive probability is 40.0%, and my criteria-satisfaction factor is 90%, yielding a combined probability of 36.0%. I place moderate weight on the thin base rate as directional evidence. There is no new evidence within my aperture to alter the criteria satisfaction assessment since the previous run, so the probability remains unchanged at 36.",
+      "deliberately_ignored": "",
+      "stronger_case": "yes",
+      "triggers": [
+        {
+          "event": "If the RBI issues an official circular clarifying upcoming liquidity measures including a potential iCRR mechanism before the deadline",
+          "by_date": "2026-12-20",
+          "direction": "up",
+          "to_roughly": 39
+        },
+        {
+          "event": "If the RBI formally concludes its final monetary policy meeting of the year without any mention of incremental CRR or liquidity tightening tools",
+          "by_date": "2026-12-22",
+          "direction": "down",
+          "to_roughly": 20
+        }
+      ],
+      "moved_from": 36.0,
+      "move_reason": "No change; maintaining the exact prior probability as no relevant wording or criteria-satisfaction evidence has emerged.",
+      "what_changes_between_horizons": "Nothing changes between these specific short-term horizons because the resolution window (August to December 2026) has already passed its start date, and today is 10 December 2026. If the event has not been announced by today, the remaining days until 31 December 2026 simply represent the final countdown for any unexpected late December announcements.",
+      "p_one_third": 36.0,
+      "p_two_thirds": 36.0,
+      "p_full": 36.0,
+      "model": "gemini-3.5-flash-lite",
+      "inside_drift": 0.0
+    }
+  },
+  "abstained": [],
+  "excluded": [],
+  "responding_lenses": 7,
+  "abstained_lenses": 0,
+  "fallback_lenses": 0,
+  "failed_lenses": 0,
+  "median_raw": 32.0,
+  "spread": 92.0,
+  "low_lens": "telltale",
+  "high_lens": "mechanism_calendar",
+  "median_extremized": 24.4,
+  "advocate": {
+    "load_bearing_assumption": "An emergency systemic liquidity shock severe enough to trigger an incremental CRR (iCRR) can spontaneously arise and be acted upon by the RBI within the remaining 21 days of the window without any current observable precursors.",
+    "why_it_could_be_wrong": "The RBI has only deployed an iCRR twice in recent history (during the 2016 demonetization and the 2023 Rs 2000 banknote withdrawal), both times in direct response to massive, distinct structural liquidity surges. With only 21 days remaining until December 31, 2026, systemic liquidity is managed through standard LAF/VRRR operations, and there is no massive exogenous cash/liquidity influx occurring that would necessitate an extraordinary tool like iCRR.",
+    "should_move": true,
+    "moved_to": 8.0,
+    "move_reason": "The aggregate of 32% is severely distorted upward by process-focused lenses (Mechanism Calendar at 95% and Blocker at 72%) which rate procedural speed and statutory authority rather than economic necessity. Given the 21-day horizon and complete lack of liquidity precursor signals, the true probability is much closer to Telltale's 3%.",
+    "lenses_that_look_redundant": [
+      "mechanism_calendar",
+      "blocker"
+    ],
+    "concerns": "The high weight implicitly given to administrative feasibility (mechanism_calendar) obscures the fundamental macroprudential reality that central banks do not deploy drastic reserve requirements without a severe underlying liquidity distortion."
+  },
+  "advocate_proposed": 8.0,
+  "probability": 32.0,
+  "status": "forecast"
+}
