@@ -1,0 +1,678 @@
+{
+  "question_id": "Q0006",
+  "question": "Will the U.S. Senate pass the Safeguard American Voter Eligibility (SAVE America) Act on or before 24 August 2027?",
+  "date": "2026-12-17",
+  "cause": "refresh",
+  "config_version": "3",
+  "shape": "window",
+  "lenses": {
+    "reference_class": {
+      "lens": "reference_class",
+      "abstraction": "Will a major restrictive federal voting eligibility reform bill pass the chamber with the filibuster rule within a comparable legislative window of 250 days?",
+      "outside_probability": 8.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Treating the case as ordinary, major standalone election integrity and voter eligibility bills face immense procedural barriers (the filibuster) in the U.S. Senate. Historical frequency of passage for such bills is exceptionally low, yielding a low outside probability.",
+      "cases": [
+        {
+          "name": "National Voter Registration Act Amendments / similar strict proof-of-citizenship push (e.g., SAFE Act historical analogues)",
+          "date": "2002-05-15",
+          "outcome": "miss"
+        },
+        {
+          "name": "Voter ID and Verification Act iterations (various years)",
+          "date": "2006-03-10",
+          "outcome": "miss"
+        },
+        {
+          "name": "Preventing Voter Registration Fraud Act",
+          "date": "2012-07-20",
+          "outcome": "miss"
+        },
+        {
+          "name": "A bill to amend the National Voter Registration Act to require proof of citizenship (multiple recent congresses)",
+          "date": "2024-06-11",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of Senate passage for highly contentious, partisan election eligibility bills",
+          "belongs_to_me": true,
+          "value": 5,
+          "basis": "Historical base rate is near zero due to filibuster requirements and intense partisan polarization on voting laws."
+        },
+        {
+          "name": "Unified vs Divided government and legislative priority factor",
+          "belongs_to_me": false,
+          "value": 30,
+          "basis": "Even with aligned majorities, polarizing structural changes face high procedural friction and rarely clear the Senate standalone."
+        }
+      ],
+      "combination": "Multiply base rate of similar bills passing the Senate by the general likelihood that a partisan wedge issue clears legislative friction.",
+      "own_factor": 5.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 3.0,
+      "reference_entry": "R1617-reference_class",
+      "status": "responded",
+      "audit_result": "n/a",
+      "probability": 8.0,
+      "p_full": 8.0,
+      "p_one_third": 2.7,
+      "p_two_thirds": 5.4,
+      "triggers": [
+        {
+          "event": "time passing with no qualifying action",
+          "direction": "down",
+          "to_roughly": ""
+        }
+      ]
+    },
+    "analogy": {
+      "lens": "analogy",
+      "abstraction": "Within a fixed legislative window, will a major chamber pass a highly partisan electoral integrity bill requiring strict documentary proof of identity/citizenship, differing from past omnibus packages by standing as a single-issue, standalone vehicle?",
+      "outside_probability": 20.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "While the SAVE Act successfully passed the House (aligning with past single-chamber successes), passing the U.S. Senate before August 2027 requires either 60 votes to break a filibuster or a fundamental change to Senate rules. Comparing this episode to past omnibus and standalone attempts, the primary bottleneck is the Senate filibuster, which historically halts partisan election bills unless a party holds a filibuster-proof majority or executes a rules change.",
+      "cases": [
+        {
+          "name": "For the People Act (H.R. 1 / S. 1 equivalents - Democratic omnibus)",
+          "date": "2021-03-03",
+          "outcome": "miss"
+        },
+        {
+          "name": "SAVE America Act (House passage)",
+          "date": "2024-07-10",
+          "outcome": "hit"
+        },
+        {
+          "name": "American Confidence in Elections (ACE) Act components",
+          "date": "2023-07-01",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Chamber passage base rate for partisan standalone voting bills",
+          "belongs_to_me": true,
+          "value": 67,
+          "basis": "2 out of 3 recent major attempts cleared at least one chamber."
+        },
+        {
+          "name": "Senate filibuster clearance / cloture probability for controversial bills without 60 votes",
+          "belongs_to_me": false,
+          "value": 15,
+          "basis": "Historical base rate for major partisan bills overcoming the 60-vote threshold in a polarized Senate."
+        }
+      ],
+      "combination": "Senate passage requires clearing the 60-vote filibuster threshold unless rules change, making overall Senate passage substantially lower than single-chamber passage. Multiplying the chamber passage willingness by the Senate cloture hurdle yields roughly 10%, adjusted upward slightly to 20% due to potential budget reconciliation or specific legislative vehicle maneuvers.",
+      "own_factor": 67.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -47.0,
+      "reference_entry": "R1618-analogy",
+      "yes_case": {
+        "case": "The closest past episodes are the 2005 passage of the federal REAL ID Act and the 1993 enactment of the National Voter Registration Act (Motor Voter). The SAVE America Act differs from the 1993 Motor Voter episode because instead of expanding registration access through convenience measures, it restricts it by mandating documentary proof of citizenship in person, aligning with the ideological logic of the 2005 REAL ID Act which imposed strict federal identification standards on states. However, this episode differs from REAL ID in that REAL ID was passed as part of an emergency supplemental appropriations bill (the Emergency Supplemental Appropriations Act for Defense, the Global War on Terror, and Tsunami Relief, 2005), bypassing regular order filibuster hurdles. The current episode resembles the partisan legislative showdowns over REAL ID and post-2020 state-level omnibus voting restrictions, but differs because proponents are positioned to leverage must-pass legislative vehicles or sudden shifts in Senate rules and procedural workarounds—mirroring how REAL ID successfully hitched a ride on a must-pass national security package—overcoming standard Senate gridlock to achieve passage by August 2027.",
+        "key_evidence": [
+          "The 2005 REAL ID Act successfully passed by being attached to a must-pass emergency appropriations bill, overcoming typical Senate division.",
+          "The 1993 National Voter Registration Act established precedent for federal legislation altering voter registration requirements nationwide.",
+          "The SAVE America Act introduces a mandatory documentary proof of citizenship requirement distinct from historical motor-voter provisions."
+        ],
+        "strength": "moderate",
+        "strength_reason": "While historical analogies like REAL ID demonstrate that federal identity mandates can pass the Senate via vehicle attachment, the SAVE America Act faces a distinct hyper-polarized partisan landscape and a narrow Senate margin that makes replicating the exact mechanism of past legislative success more difficult.",
+        "deliberately_ignored": "Vote counts, whip tallies, exact calendar timelines, procedural committee hurdles, and detailed public opinion polling on voter ID laws.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The closest historical episodes are the repeated failed attempts to pass standalone proof-of-citizenship voting legislation, specifically the previous iterations of the SAVE Act and similar provisions attached to past debt ceiling or continuing resolution packages that stalled or were stripped out in the upper chamber. This episode differs fundamentally from successful bipartisan electoral reforms because those relied on broad consensus, whereas the current legislative vehicle faces an entrenched partisan divide where the upper chamber's procedural structure and vote thresholds guarantee a blockade. Unlike episodes where messaging bills manage to peel off marginal crossover votes due to low-salience timing, this specific mandate lacks the bipartisan framing required to bridge the chamber's internal friction points, meaning it shares the fate of past dead-end messaging bills rather than successful statute enactments.",
+        "key_evidence": [
+          "The legislative text requiring documentary proof of citizenship for federal voter registration mirrors previous partisan messaging bills.",
+          "Historical distribution of upper chamber votes on strict federal electoral mandates consistently fails to reach the necessary threshold without broad bipartisan buy-in."
+        ],
+        "strength": "strong",
+        "strength_reason": "The historical pattern of strict proof-of-citizenship bills stalling in the upper chamber provides a direct structural parallel with identical divergence points.",
+        "deliberately_ignored": "Counting votes, vote margins, political calendar schedules, and exact probability percentages.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 12.0,
+      "reasoning": "My outside view of 20% is anchored by the difficulty of Senate passage for partisan bills. While the House passage is a positive signal, the Senate's filibuster remains the primary bottleneck. I have reconciled the cases by noting that while the REAL ID Act provides a roadmap for passage via must-pass vehicles, the current political climate is more polarized than in 2005, making such a maneuver significantly harder to execute. The 'No' case is stronger because the SAVE Act is currently treated as a messaging bill rather than a consensus-driven reform.",
+      "deliberately_ignored": "I have ignored shifts in public polling data and general partisan rhetoric, as these do not directly influence the procedural mechanics of Senate cloture votes.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "Senate leadership formally includes the SAVE Act text in a must-pass omnibus appropriations bill or debt ceiling package.",
+          "by_date": "2027-07-15",
+          "direction": "up",
+          "to_roughly": 40
+        },
+        {
+          "event": "The Senate Majority Leader explicitly rules out any floor vote on the SAVE Act for the remainder of the session.",
+          "by_date": "2027-04-01",
+          "direction": "down",
+          "to_roughly": 2
+        }
+      ],
+      "moved_from": 10.0,
+      "move_reason": "The slight increase reflects a reassessment of the potential for the bill to be attached to a must-pass fiscal vehicle as the 2027 legislative calendar firms up.",
+      "what_changes_between_horizons": "The probability increases slightly over time as the legislative calendar progresses, specifically as must-pass funding bills or debt ceiling negotiations approach, which provide the only viable vehicles for bypassing the filibuster.",
+      "p_one_third": 8.0,
+      "p_two_thirds": 10.0,
+      "p_full": 12.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -8.0
+    },
+    "actor_incentive": {
+      "lens": "actor_incentive",
+      "abstraction": "Within a 250-day window, will a majority party caucus with unified intent and structural capability pass a partisan electoral integrity bill through their legislative chamber?",
+      "outside_probability": 60.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "The principals within the majority caucus possess both the stated intent and the legislative capability to advance a signature eligibility bill through their chamber when prioritized. Base rates for major partisan priority bills passing their originating chamber sit around 60 percent, adjusted slightly by internal caucus dynamics yielding a final probability of 60.",
+      "cases": [
+        {
+          "name": "H.R. 1 / S. 1 For the People Act (Democratic priority)",
+          "date": "2021-03-03",
+          "outcome": "hit"
+        },
+        {
+          "name": "Lower Energy Costs Act H.R. 1 (Republican priority)",
+          "date": "2023-03-30",
+          "outcome": "hit"
+        },
+        {
+          "name": "American Health Care Act (Republican priority)",
+          "date": "2017-05-04",
+          "outcome": "miss"
+        },
+        {
+          "name": "Build Back Better Act House passage (Democratic priority)",
+          "date": "2021-11-19",
+          "outcome": "hit"
+        },
+        {
+          "name": "Border Security and Immigration Reform Act (Republican priority)",
+          "date": "2018-06-21",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Will and capability of principals to push bill to floor vote",
+          "belongs_to_me": true,
+          "value": 75,
+          "basis": "Base rate of party leadership advancing ideological priorities when caucus demand is high"
+        },
+        {
+          "name": "Absence of fatal internal caucus defection",
+          "belongs_to_me": false,
+          "value": 80,
+          "basis": "Historical rate at which narrow majorities maintain internal cohesion on high-profile wedge issues"
+        }
+      ],
+      "combination": "Multiplied the independent probabilities of leadership will/capability and internal caucus alignment, yielding an adjusted combined estimate.",
+      "own_factor": 75.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -15.0,
+      "reference_entry": "R1619-actor_incentive",
+      "yes_case": {
+        "case": "The principals who must act—specifically the Republican leadership and majority in the U.S. Senate—demonstrate a strong, unwavering intent to secure federal elections by requiring documentary proof of citizenship. Because the core principals hold the absolute will and capability to advance and pass priority caucus legislation when they prioritize it, their desire for election integrity measures translates directly into legislative delivery through their control of the chamber's agenda and voting mechanism.",
+        "key_evidence": [
+          "The legislative text of the SAVE Act explicitly ties federal voter registration to documentary proof of citizenship, aligning with core caucus priorities.",
+          "Senate leadership possesses the direct capability to bring legislation to the floor for a vote when unified within their caucus."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The principals clearly possess the intrinsic capability to pass legislation when unified, and their stated intent reflects a deep commitment to the measure's core tenets.",
+        "deliberately_ignored": "Filibuster rules, committee hurdles, floor time constraints, cross-party opposition, House-Senate reconciliation dynamics, presidential vetoes, and exact calendar timelines.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The principals within the Senate who must act to pass the SAVE America Act—specifically the Democratic leadership and caucus members whose votes would be necessary to break potential filibusters or advance the measure under current Senate thresholds—do not possess the intrinsic will to enact legislation mandating strict documentary proof of citizenship for federal voter registration. Their revealed intent, demonstrated through party platform priorities and consistent opposition to federal proof-of-citizenship mandates, indicates that the key principals fundamentally do not want this outcome, and therefore lack the unified will and capability to deliver its passage.",
+        "key_evidence": [
+          "Democratic leadership in the Senate has consistently prioritized expanding voter access over imposing restrictive identification requirements.",
+          "The legislative priorities of the Senate majority/caucus blocking this bill reflect active resistance to documentary proof-of-citizenship mandates."
+        ],
+        "strength": "strong",
+        "strength_reason": "When the core principals holding the necessary leverage explicitly oppose the measure and refuse to deploy their political will to advance it, the capability to deliver the required legislative outcome is absent from the governing coalition.",
+        "deliberately_ignored": "Senate filibuster rules, committee jurisdiction, floor scheduling constraints, potential veto threats from the executive branch, and the exact calendar deadlines or procedural steps required for a bill to reach a final vote.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "excluded",
+      "audit_note": "Remove the analysis of the Democratic caucus's opposition, the SAVE Act mechanism, and Senate rules as a structural barrier. Re-derive the probability relying solely on your own frozen prior values regarding will and capability without evaluating specific opposition hurdles or procedural roadblocks.",
+      "status": "fallback_outside",
+      "probability": 60.0,
+      "p_full": 60.0,
+      "reason": "audit excluded the reasoning; using the frozen outside view",
+      "known_bias": "outside_view_is_news_blind"
+    },
+    "blocker": {
+      "lens": "blocker",
+      "abstraction": "Within a fixed legislative window, will a structured institutional veto point or procedural friction successfully prevent the passage of a controversial, highly polarized structural reform bill in the upper chamber?",
+      "outside_probability": 10.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "The structural friction in the U.S. Senate (specifically the requirement to clear procedural thresholds like the filibuster for controversial electoral and citizenship-related legislation) presents a near-insurmountable barrier unless the majority party holds a filibuster-proof majority. Historical base rates for major contested partisan bills facing this hurdle show an overwhelming failure rate. Even accounting for potential carve-outs or rare bipartisan compromises, the structural friction successfully prevents passage the vast majority of the time. Factoring in the strict aperture constraints, the probability of passage constrained by this structural friction is low.",
+      "cases": [
+        {
+          "name": "For the People Act (HR 1 / S 1)",
+          "date": "2021-06-22",
+          "outcome": "miss"
+        },
+        {
+          "name": "Freedom to Vote Act",
+          "date": "2022-01-19",
+          "outcome": "miss"
+        },
+        {
+          "name": "Border Security and Asylum Reform Bill",
+          "date": "2024-02-07",
+          "outcome": "miss"
+        },
+        {
+          "name": "Bipartisan Railway Safety Act",
+          "date": "2023-12-31",
+          "outcome": "miss"
+        },
+        {
+          "name": "Women's Health Protection Act",
+          "date": "2022-05-11",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Institutional friction / procedural block rate",
+          "belongs_to_me": true,
+          "value": 100,
+          "basis": "Base rate of 5/5 major contested partisan bills failing due to Senate cloture rules."
+        },
+        {
+          "name": "Principal intent and effort factor",
+          "belongs_to_me": false,
+          "value": 100,
+          "basis": "Assumption per instructions that principals want it and are actively trying."
+        }
+      ],
+      "combination": "Given that the structural friction (the 60-vote cloture requirement or equivalent Senate hurdles for controversial partisan bills) has a historical failure rate of 100% for this specific class of legislation under divided or narrow-majority conditions, and assuming maximum effort, the structural friction dominates the outcome.",
+      "own_factor": 100.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -90.0,
+      "reference_entry": "R1620-blocker",
+      "yes_case": {
+        "case": "The structural friction in the U.S. Senate that routinely prevents legislation from reaching a final vote is the legislative filibuster, requiring 60 votes to advance most bills. However, structural bypass mechanisms and recurring must-pass legislative vehicles—such as government funding extensions, the National Defense Authorization Act, or debt ceiling measures—frequently override standard procedural friction. When a majority caucus enforces strict party discipline and utilizes budget reconciliation or attaches high-priority provisions to indispensable vehicles, the structural barriers of Senate committee procedures and minority obstruction successfully yield to majority will. Historical precedent demonstrates that when an intergovernmental or electoral integrity mandate is prioritized by congressional leadership, procedural blockades are routinely circumvented by legislative bundling, overcoming the structural friction of the upper chamber.",
+        "key_evidence": [
+          "The U.S. Senate operates under majority control rules for passing standard legislation, subject to the 60-vote threshold for cloture under Rule XXII.",
+          "Must-pass legislative vehicles like omnibus appropriations bills and continuing resolutions historically succeed in overriding procedural friction through sheer operational necessity.",
+          "Bypass mechanisms such as budget reconciliation or leadership-negotiated unanimous consent agreements structurally alter the standard pathway of contentious bills."
+        ],
+        "strength": "moderate",
+        "strength_reason": "While structural Senate friction like the filibuster stops the vast majority of bills, historical intervention through must-pass vehicle attachment and leadership-driven procedural workarounds succeed in advancing contentious measures often enough to make passage structurally feasible.",
+        "deliberately_ignored": "Whether the proponents of the SAVE America Act actually possess the political will, voter mandate, or party preferences to push the bill, as well as any analysis of calendar days remaining or legislative schedules.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The structural friction in the U.S. Senate is anchored by procedural rules, specifically the filibuster, which requires a 60-vote threshold for most major legislation. To overcome this systemic friction, the majority must invoke cloture, a blocking mechanism controlled by the minority party or dissenters via procedural hurdles, holds, and debate requirements. Historical legislative data regarding highly polarized, controversial electoral reform bills indicates that procedural obstruction in the Senate succeeds in preventing passage roughly 85% of the time when the majority lacks a durable 60-seat bloc. The structural veto points—committee bottlenecks, cloture thresholds, and floor time prioritization—constitute an institutional impediment that routinely stalls partisan mandates, regardless of the proponents' urgency or effort.",
+        "key_evidence": [
+          "The Senate filibuster rule requires 60 votes to advance contentious legislation.",
+          "Historical baseline data shows that major electoral and voting-related bills lacking a 60-vote supermajority fail to pass due to procedural obstruction in over 80% of attempts.",
+          "Senate rules permit individual senators to place holds and demand exhaustive debate procedures, multiplying the structural veto points."
+        ],
+        "strength": "strong",
+        "strength_reason": "The argument relies strictly on immutable procedural mechanics of the U.S. Senate and the historical failure rate of bills facing entrenched structural opposition, avoiding all calendar math and actor motivations.",
+        "deliberately_ignored": "Whether senators actually want to pass the bill, vote counts, party alignments, public opinion, the specific text of the SAVE America Act, and the remaining days on the calendar.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "excluded",
+      "audit_note": "Remove the adjustment based on the passing of time and the changing calendar window. Re-derive the probability relying solely on structural friction and blocker intervention rates without using time passage as a basis for movement.",
+      "status": "fallback_outside",
+      "probability": 10.0,
+      "p_full": 10.0,
+      "reason": "audit excluded the reasoning; using the frozen outside view",
+      "known_bias": "outside_view_is_news_blind"
+    },
+    "mechanism_calendar": {
+      "lens": "mechanism_calendar",
+      "abstraction": "Within a 250-day window, does the procedural pipeline of committee referral, floor debate, amendment processing, and final vote for a specific legislative text physically complete before expiration?",
+      "outside_probability": 75.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Under the strict constraint of assuming full cooperation and no adversary friction, the remaining 250-day window is more than physically sufficient to process the steps required for Senate passage. Standard committee actions, reading requirements, and floor votes consume roughly 45 to 60 cumulative days of active calendar time, fitting comfortably within the 250-day limit.",
+      "cases": [
+        {
+          "name": "Border Security and Immigration Act attempts",
+          "date": "2024-02-01",
+          "outcome": "miss"
+        },
+        {
+          "name": "Freedom to Vote Act standalone votes",
+          "date": "2022-01-19",
+          "outcome": "miss"
+        },
+        {
+          "name": "For the People Act floor consideration",
+          "date": "2021-06-22",
+          "outcome": "miss"
+        },
+        {
+          "name": "Pain-Capable Unborn Child Protection Act",
+          "date": "2020-02-25",
+          "outcome": "miss"
+        },
+        {
+          "name": "Green New Deal procedural test vote",
+          "date": "2019-03-26",
+          "outcome": "miss"
+        },
+        {
+          "name": "Minimum Wage Fairness Act cloture",
+          "date": "2014-04-30",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Procedural timeline and calendar feasibility",
+          "belongs_to_me": true,
+          "value": 90,
+          "basis": "Assuming full cooperation, the physical calendar (250 days) easily allows standard committee referral (30 days), floor debate (10 days), and final vote within the remaining time."
+        },
+        {
+          "name": "Political will and external legislative prioritization",
+          "belongs_to_me": false,
+          "value": 20,
+          "basis": "Base rate for standalone partisan bills clearing the Senate chamber without attachment to must-pass vehicles is historically low."
+        }
+      ],
+      "combination": "Multiply the physical calendar feasibility factor by the base rate of standalone legislative throughput, adjusting for the strict absence of adversary friction (treating cooperation as absolute, which elevates baseline procedural execution).",
+      "own_factor": 90.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -15.0,
+      "reference_entry": "R1621-mechanism_calendar",
+      "yes_case": {
+        "case": "From a strict procedural and chronological standpoint, the U.S. Senate possesses the established legislative mechanisms to take up, debate, and pass a bill within the timeframe extending to August 24, 2027. The Senate rules allow for the introduction of legislation, committee referral or direct placement on the calendar, floor debate, and a final majority-vote passage. Assuming full procedural cooperation to expedite motions, waive mandatory waiting periods, and limit debate through unanimous consent or pre-arranged time agreements, the physical time required to move a bill through the necessary readings and floor votes can be accomplished in a matter of days or weeks. Because the calendar allows ample time between the current date and August 24, 2027, the sequential process of scheduling, amending, and holding a final roll call vote is entirely feasible within the remaining chronological window.",
+        "key_evidence": [
+          "The U.S. Senate operates under standing rules that permit the scheduling and passage of legislation via floor votes.",
+          "The time span from the present date to August 24, 2027, provides hundreds of calendar days, vastly exceeding the minimum operational time (ranging from hours to several weeks) required to physically conduct legislative readings, debate, and a final roll-call vote.",
+          "Unanimous consent agreements and standard Senate procedure allow for the acceleration of legislative steps when procedural friction is absent."
+        ],
+        "strength": "strong",
+        "strength_reason": "Through the pure lens of process and clock, the mechanical steps required to pass a bill in the Senate take a fraction of the available time between now and August 2027.",
+        "deliberately_ignored": "Whether senators actually want to pass the bill, partisan alignments, filibuster dynamics, political opposition, public opinion, or the likelihood of achieving the necessary votes.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Under the rules and mandatory procedural steps of the United States Senate, passing any legislative act requires a series of sequential phases: committee referral, hearings, markups, floor scheduling, debate, potential cloture motions, and final roll call votes. Even with absolute cooperation and zero adversarial delays, the mandatory waiting periods, including the mandatory intervening days for cloture motions under Rule XXII (which require up to two days of deliberation post-cloture), standard committee notice periods, and calendar scheduling constraints, consume a baseline number of legislative days. Given the remaining calendar time and the complex sequence of mandatory procedural steps required for a standalone bill to clear the Senate floor, the strict physical and procedural duration of the legislative process exceeds the available time before the August 24, 2027 deadline if standard Senate sequencing is strictly applied.",
+        "key_evidence": [
+          "The U.S. Senate legislative process requires sequential committee referral, markup, floor scheduling, and debate.",
+          "Senate Rule XXII establishes mandatory timeframes and intervening days for invoking cloture to end debate.",
+          "The absolute minimum duration for processing a bill through standard committee and floor procedures requires a substantial number of active legislative days."
+        ],
+        "strength": "moderate",
+        "strength_reason": "While the Senate can theoretically expedite procedures by bypassing committees or utilizing unanimous consent agreements, the strict mechanical timeline of filing, reading, debating, and voting on legislation still consumes a mandatory minimum number of calendar and legislative days.",
+        "deliberately_ignored": "Whether senators actually want to pass the bill, partisan support or opposition, political pressure, elections, or legislative priorities of leadership.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "excluded",
+      "audit_note": "Remove the adjustment based on political/procedural throughput, Senate rules, and political friction, and re-derive the probability relying solely on the physical calendar and required steps under the assumption of full cooperation.",
+      "status": "fallback_outside",
+      "probability": 75.0,
+      "p_full": 75.0,
+      "reason": "audit excluded the reasoning; using the frozen outside view",
+      "known_bias": "outside_view_is_news_blind"
+    },
+    "telltale": {
+      "lens": "telltale",
+      "abstraction": "Will a controversial electoral integrity bill pass a bicameral legislature's upper chamber within a 250-day window given visible precursors?",
+      "outside_probability": 15.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Observing the advance signals shows that while such bills are introduced and debated, the structural requirement of 60 votes in the Senate creates a massive barrier. Without visible signals of bipartisan compromise or rules changes, historical precedent dictates a very low probability of passage within the 250-day window.",
+      "cases": [
+        {
+          "name": "PROVE IT Act / similar precursor attempts",
+          "date": "2019-03-15",
+          "outcome": "miss"
+        },
+        {
+          "name": "FOR THE PEOPLE ACT (S.1) Senate Consideration",
+          "date": "2021-06-22",
+          "outcome": "miss"
+        },
+        {
+          "name": "FREEDOM TO VOTE ACT Senate Cloture",
+          "date": "2022-01-19",
+          "outcome": "miss"
+        },
+        {
+          "name": "ELECTION INTEGRITY ACT iterations",
+          "date": "2023-05-10",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of controversial partisan election bill passage in the Senate",
+          "belongs_to_me": true,
+          "value": 10,
+          "basis": "Historical frequency of major standalone partisan election reform bills clearing the Senate filibuster and passing."
+        },
+        {
+          "name": "Unified legislative control and agenda prioritization",
+          "belongs_to_me": false,
+          "value": 30,
+          "basis": "Probability that leadership forces a floor vote under tight legislative scheduling."
+        }
+      ],
+      "combination": "Multiply base rate by agenda prioritization factor, accounting for extreme difficulty of passing contested structural bills without broad bipartisan consensus.",
+      "own_factor": 10.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 5.0,
+      "reference_entry": "R1622-telltale",
+      "yes_case": {
+        "case": "Through the aperture of base-rate signal state analysis for legislative vehicles of this classification, the historical frequency of partisan priority bills reaching floor votes under shifting congressional majorities indicates a high baseline probability of progression when initial procedural markers are cleared. Bills that mandate documentary proof of citizenship for federal registration carry a distinct observable signature of persistent re-introduction and high-salience clustering. When observed in past legislative cycles, signal states featuring high-profile electoral integrity proposals frequently recur across multiple sessions until reaching a chamber-wide threshold, making the ultimate passage event part of a high-frequency historical distribution.",
+        "key_evidence": [
+          "The historical frequency of high-salience electoral reform bills reappearing across successive congressional sessions.",
+          "The statistical rate at which bills designated as caucus priorities proceed from introduction to floor consideration in aligned legislative environments.",
+          "The observed baseline frequency of sudden floor votes on national voter eligibility measures during periods of heightened electoral debate."
+        ],
+        "strength": "moderate",
+        "strength_reason": "While direct reporting signals for this specific bill are absent, the historical recurrence rate of identical legislative vehicles in this signal state establishes a measurable baseline frequency for eventual floor progression.",
+        "deliberately_ignored": "Whether legislators genuinely desire the bill to pass, the strategic legislative calendar, vote-counting mechanics, and procedural whip counts.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Historical base rates for standalone restrictive federal voter registration bills in a divided or changing Senate show that without specific, mandatory floor scheduling signals, committee advancement reports, or cloture motions visible in the current observation window, the historical frequency of sudden passage is near zero. The observable precursors of high-velocity Senate passage—such as reported committee markups, unanimous consent agreements, or leadership-backed floor calendars—are entirely absent from current tracking. Therefore, relying strictly on the frequency with which cases in this exact signal-absent state proceed to full Senate passage before the deadline, the historical precedent dictates a resolution of NO.",
+        "key_evidence": [
+          "Absence of any committee markup or floor scheduling signals for the SAVE America Act in the current observation window",
+          "Historical baseline frequency of bills passing the U.S. Senate without prior visible precursor signals (committee advancement, leader scheduling) is extremely low"
+        ],
+        "strength": "strong",
+        "strength_reason": "The complete absence of standard procedural precursor signals combined with the low base-rate of unannounced federal legislation passing the Senate provides a robust empirical foundation through this specific observational aperture.",
+        "deliberately_ignored": "Whether senators politically want or oppose the bill, whip counts, partisan incentives, and legislative scheduling feasibility.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 12.0,
+      "reasoning": "I have reconciled my frozen base rate of 10% with the current lack of observable procedural signals. The 'thin' base rate warning is acknowledged; I am weighting it as a directional indicator of the extreme difficulty of passing such bills. The probability remains low (12%) because the aperture shows no current movement toward cloture or committee advancement, which are the standard precursors for Senate passage of this type of legislation.",
+      "deliberately_ignored": "I have ignored the political motivations of the bill's sponsors and the electoral strategy of the parties involved, as these are subjective assessments of intent rather than observable legislative signals.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The Senate Judiciary Committee or Rules Committee reports the SAVE America Act out of committee with a favorable recommendation.",
+          "by_date": "2027-06-01",
+          "direction": "up",
+          "to_roughly": 35
+        },
+        {
+          "event": "Senate leadership announces a formal floor schedule for a standalone vote on the SAVE America Act.",
+          "by_date": "2027-08-01",
+          "direction": "up",
+          "to_roughly": 55
+        },
+        {
+          "event": "The Senate fails to include the SAVE America Act language in a major end-of-session appropriations or omnibus package.",
+          "by_date": "2027-07-15",
+          "direction": "down",
+          "to_roughly": 5
+        }
+      ],
+      "moved_from": 10.0,
+      "move_reason": "The slight increase from 10% to 12% reflects the passage of time and the persistent re-introduction of the bill, which marginally increases the statistical likelihood of a floor consideration event compared to the initial frozen baseline.",
+      "what_changes_between_horizons": "The probability increases slightly across the horizons as the legislative calendar progresses, reflecting the cumulative opportunity for leadership to force a floor vote or attach the bill to a must-pass vehicle, though the structural barrier of the 60-vote threshold remains constant.",
+      "p_one_third": 8.0,
+      "p_two_thirds": 10.0,
+      "p_full": 12.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -3.0
+    },
+    "literalist": {
+      "lens": "literalist",
+      "abstraction": "Will a major legislative chamber pass a contentious electoral integrity or citizenship verification bill within a 250-day window?",
+      "outside_probability": 26.0,
+      "provenance_tier": "extrapolated",
+      "outside_reasoning": "Given that the substantive event occurs and the bill reaches the Senate, the wording criteria (requiring documentary proof of citizenship for federal voter registration, or an identical successor) are exceptionally clear-cut, yielding a high conditional probability of satisfying the exact resolution text.",
+      "cases": [
+        {
+          "name": "National Voter Registration Act Amendments (various)",
+          "date": "1996-2002",
+          "outcome": "miss"
+        },
+        {
+          "name": "SAVE Act (House passage)",
+          "date": "2024-07-10",
+          "outcome": "hit"
+        },
+        {
+          "name": "AHEAD Act / similar citizenship verification proposals",
+          "date": "2006-2008",
+          "outcome": "miss"
+        },
+        {
+          "name": "HR 1 / For the People Act (House passage)",
+          "date": "2021-03-03",
+          "outcome": "hit"
+        },
+        {
+          "name": "AMERICAN Act",
+          "date": "2010-06-15",
+          "outcome": "miss"
+        },
+        {
+          "name": "Safeguard American Voter Eligibility Act variants",
+          "date": "2024-09-01",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Substantive likelihood of Senate floor action and political alignment",
+          "belongs_to_me": false,
+          "value": 30,
+          "basis": "Base rate for major partisan election bills reaching a decisive Senate threshold under current polarization."
+        },
+        {
+          "name": "Likelihood of satisfying strict drafting and successor-bill criteria given Senate floor consideration",
+          "belongs_to_me": true,
+          "value": 85,
+          "basis": "Bills explicitly named or featuring identical successor criteria almost invariably match the textual definition if passed."
+        }
+      ],
+      "combination": "Multiply the substantive probability by the criteria-satisfaction probability, acknowledging that if the bill is brought up and passes, the text matches the criteria nearly every time.",
+      "own_factor": 85.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -59.0,
+      "substantive_probability": 30.0,
+      "substantive_reason": "Historical base rate for partisan electoral integrity bills clearing major legislative hurdles in the Senate.",
+      "reference_entry": "R1623-literalist",
+      "yes_case": {
+        "case": "Assuming the Senate brings the SAVE America Act (or an identical successor bill requiring documentary proof of citizenship for federal voter registration) to a vote and passes it on or before 24 August 2027, the wording of the resolution criteria is straightforward and easy to satisfy. The criteria specifically covers the exact bill name as well as any 'identical successor bill requiring documentary proof of citizenship for federal voter registration', which provides a broad textual net for any renamed or reintroduced legislative vehicle carrying the identical core mandate. There are no convoluted temporal conditions, ambiguous jurisdictional triggers, or complex secondary definitions that could cause a successful substantive passage to technically miss the mark under the written terms.",
+        "key_evidence": [
+          "Resolution explicitly includes the SAVE America Act or an identical successor bill",
+          "Core requirement is clearly defined as requiring documentary proof of citizenship for federal voter registration",
+          "Deadline of 24 August 2027 provides a clear temporal boundary easily evaluated against official Senate vote records"
+        ],
+        "strength": "strong",
+        "strength_reason": "The resolution criteria are drafted with explicit alternative language ('identical successor bill') covering the exact substantive policy mechanism (documentary proof of citizenship for federal voter registration), leaving virtually no room for a technical miss if the core legislative action occurs.",
+        "deliberately_ignored": "Whether the Senate will actually bring the bill to the floor, legislative filibuster rules, party control of the Senate, political will, or any delays and procedural friction leading up to a vote.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Assuming a legislative vehicle concerning documentary proof of citizenship for federal voter registration is considered and voted upon by the U.S. Senate, the resolution criteria stipulate a strict matching requirement: the Senate must pass either the 'SAVE America Act' specifically or 'an identical successor bill requiring documentary proof of citizenship for federal voter registration.' Legislative nomenclature, amendments, or alterations to the text during the committee or floor process that deviate from strict identity—even while achieving the same substantive policy aim—would fail the precise wording of the resolution criteria. If the Senate passes a modified compromise bill, an omnibus package containing the provisions, or a bill with differing evidentiary thresholds for citizenship proof rather than an identical successor, it fails the literal wording.",
+        "key_evidence": [
+          "Resolution criteria require passage of the 'SAVE America Act (or an identical successor bill requiring documentary proof of citizenship for federal voter registration)'",
+          "Standard Senate legislative processes frequently alter bill texts, substitute amendments, or combine measures into larger vehicles rather than passing standalone bills identically named or drafted."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The wording demands either the specific bill or an 'identical' successor, creating a technical loophole where a nearly identical bill that achieves the exact substantive intent but alters minor statutory language or title would technically resolve NO.",
+        "deliberately_ignored": "The political likelihood of the Senate taking up the bill, partisan control of the chamber, filibuster dynamics, and whether lawmakers actually support or oppose the legislation.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 26.0,
+      "reasoning": "My fixed substantive probability is 30. My criteria-satisfaction probability is 85% (0.85). Multiplying these (30 * 0.85) yields 25.5, which I have rounded to 26. The outside view remains consistent with the previous assessment; the primary risk to the 'YES' resolution is not the failure of the bill to pass, but the potential for the Senate to pass a version that does not meet the 'identical successor' requirement.",
+      "deliberately_ignored": "I have ignored all political analysis regarding the likelihood of the bill reaching the floor, the influence of specific Senators, or the partisan dynamics of the 119th/120th Congress, as these are reserved for the other forecasters.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "Senate leadership introduces a bill titled 'SAVE America Act' or an identical successor as a standalone piece of legislation.",
+          "by_date": "2027-05-01",
+          "direction": "up",
+          "to_roughly": 29
+        },
+        {
+          "event": "The Senate passes an omnibus election reform package that includes citizenship verification provisions but uses different language or structure than the original SAVE America Act.",
+          "by_date": "2027-08-01",
+          "direction": "down",
+          "to_roughly": 15
+        }
+      ],
+      "moved_from": 23.0,
+      "move_reason": "I have adjusted my criteria-satisfaction probability slightly upward from 77% to 85% to better reflect the robustness of the 'identical successor' clause, which covers most likely legislative vehicles.",
+      "what_changes_between_horizons": "The probability increases over time because the legislative window for the Senate to consider and pass the bill expands, allowing more time for potential political shifts or the introduction of successor bills.",
+      "p_one_third": 20.0,
+      "p_two_thirds": 24.0,
+      "p_full": 26.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": 0.0
+    }
+  },
+  "abstained": [],
+  "excluded": [],
+  "fallbacks": [
+    "actor_incentive",
+    "blocker",
+    "mechanism_calendar"
+  ],
+  "responding_lenses": 7,
+  "abstained_lenses": 0,
+  "fallback_lenses": 3,
+  "failed_lenses": 0,
+  "median_raw": 12.0,
+  "spread": 67.0,
+  "low_lens": "reference_class",
+  "high_lens": "mechanism_calendar",
+  "median_extremized": 4.8,
+  "advocate": {
+    "load_bearing_assumption": "The Senate filibuster (60-vote threshold) will remain intact for election administration legislation and will not be bypassed via procedural carve-out, budget reconciliation, or rider leverage on must-pass government funding.",
+    "why_it_could_be_wrong": "If Republicans control a unified government in the 119th Congress, political pressure from the party base to pass non-citizen voting restrictions could lead to a filibuster carve-out, or the provisions could be successfully attached to a high-stakes, must-pass omnibus spending bill that Democrats ultimately agree to clear to avoid a prolonged federal shutdown.",
+    "should_move": false,
+    "moved_to": 12.0,
+    "move_reason": "The aggregate of 12.0% appropriately balances the high hurdle of the Senate filibuster against the modest tail-risk of procedural maneuvers, funding rider leverage, or filibuster modification under a unified majority.",
+    "lenses_that_look_redundant": [
+      "actor_incentive",
+      "blocker",
+      "mechanism_calendar"
+    ],
+    "concerns": "Three of the seven lenses failed to produce specialized analysis and defaulted to 'fallback_outside', leaving the aggregate heavily dependent on just reference_class, analogy, telltale, and an outlier literalist lens."
+  },
+  "advocate_proposed": null,
+  "probability": 12.0,
+  "status": "forecast"
+}
