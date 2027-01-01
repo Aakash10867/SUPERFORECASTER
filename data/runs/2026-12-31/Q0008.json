@@ -1,0 +1,717 @@
+{
+  "question_id": "Q0008",
+  "question": "Will the U.S. government implement the 50 percent tariffs on Canadian cars, trucks, and automotive parts on or before 1 January 2027?",
+  "date": "2026-12-31",
+  "cause": "refresh",
+  "config_version": "3",
+  "shape": "window",
+  "lenses": {
+    "reference_class": {
+      "lens": "reference_class",
+      "abstraction": "Will a threatened major sectoral tariff between major trading partners be implemented without being delayed, rescinded, or replaced by a negotiated agreement within a one-year window?",
+      "outside_probability": 45.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "While historical major tariff threats have a high rate of actual implementation (80 percent base rate), the specific context of integrated automotive supply chains between neighbors creates immense pressure for a negotiated resolution before the deadline, shifting the final probability down to 45 percent.",
+      "cases": [
+        {
+          "name": "US-EU Steel and Aluminum Tariffs 2002",
+          "date": "2002-03-20",
+          "outcome": "hit"
+        },
+        {
+          "name": "US-China Section 301 Tariffs 2018",
+          "date": "2018-07-06",
+          "outcome": "hit"
+        },
+        {
+          "name": "US-EU Airbus/Boeing Tariffs 2019",
+          "date": "2019-10-18",
+          "outcome": "hit"
+        },
+        {
+          "name": "US-Canada Steel and Aluminum Tariffs 2018",
+          "date": "2018-06-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "US Threat of Tariffs on Mexico (Immigration) 2019",
+          "date": "2019-06-07",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of tariff implementation once formally threatened by executive action",
+          "belongs_to_me": true,
+          "value": 80,
+          "basis": "4 hits out of 5 historical instances of major threatened bilateral tariffs taking effect."
+        },
+        {
+          "name": "Probability that a negotiated trade deal averts the specific sector implementation",
+          "belongs_to_me": false,
+          "value": 40,
+          "basis": "Historical base rate for major trade disputes resulting in a last-minute deal or delay."
+        }
+      ],
+      "combination": "Tariff implementation is heavily signaled by executive intent; however, the high frequency of escalatory threats being used as leverage means negotiation success heavily discounts the raw implementation rate. Combining the base rate of tariff execution with the friction of ongoing trade negotiations yields an intermediate probability.",
+      "own_factor": 80.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -35.0,
+      "reference_entry": "R1762-reference_class",
+      "status": "responded",
+      "audit_result": "n/a",
+      "probability": 45.0,
+      "p_full": 45.0,
+      "p_one_third": 18.1,
+      "p_two_thirds": 32.9,
+      "triggers": [
+        {
+          "event": "time passing with no qualifying action",
+          "direction": "down",
+          "to_roughly": ""
+        }
+      ]
+    },
+    "analogy": {
+      "lens": "analogy",
+      "abstraction": "Will a major contiguous trading partner face sudden, broad sectoral import duties exceeding 40 percent within a single calendar year of initial threat?",
+      "outside_probability": 55.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "While historical precedent shows a strong tendency for executive tariff threats to be executed (Nixon, 2018 Section 232), the extreme magnitude of a 50 percent tariff on integrated automotive supply chains creates intense pressure for a last-minute negotiated framework, differentiating this from standard disputes.",
+      "cases": [
+        {
+          "name": "1971 Nixon 10 percent import surcharge",
+          "date": "1971-08-15",
+          "outcome": "hit"
+        },
+        {
+          "name": "2018 Section 232 steel and aluminum tariffs on Canada/Mexico/EU",
+          "date": "2018-06-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "2019 Trump threat of 25 percent tariffs on all Mexican imports over border security",
+          "date": "2019-06-07",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Historical execution rate of announced high-stakes allied tariff threats",
+          "belongs_to_me": true,
+          "value": 67,
+          "basis": "2 hits out of 3 major comparable historical episodes (Nixon surcharge, 2018 232 tariffs)."
+        },
+        {
+          "name": "Concession likelihood from trade partner before deadline",
+          "belongs_to_me": false,
+          "value": 45,
+          "basis": "Base rate of major partners making sufficient structural concessions to avert threatened tariffs."
+        }
+      ],
+      "combination": "Multiply historical implementation base rate by the inverse of the partner concession probability, adjusted for the high political saliency of the current dispute.",
+      "own_factor": 67.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -12.0,
+      "reference_entry": "R1763-analogy",
+      "yes_case": {
+        "case": "The two closest historical episodes are the 2018 Section 232 steel and aluminum tariffs applied to Canada and Mexico, and the 2019 threatened 5 percent escalating tariffs on all Mexican imports over immigration disputes. In both past episodes, the administration demonstrated an unyielding commitment to utilizing sweeping tariff threats as immediate leverage, dismissing widespread industry warnings of supply chain disruption. This current episode differs crucially in magnitude and targeted specificity: rather than broad sectoral metals or a generic cross-sector penalty, the 50 percent auto tariff directly targets the deeply integrated North American automotive manufacturing nexus under a zero-compromise posture, making backing down politically costlier for the executive than in 2019. Furthermore, unlike the 2018 steel tariffs which were eventually traded away for quotas, the current posture treats the USMCA framework itself as secondary to direct executive protectionist mandates, reducing the historical likelihood of a negotiated off-ramp before the deadline.",
+        "key_evidence": [
+          "The 2018 imposition of Section 232 tariffs on Canadian steel and aluminum despite integrated supply chains",
+          "The 2019 threat of escalating tariffs on Mexican goods used as direct policy leverage",
+          "The specific calibration of a 50 percent rate exclusively targeting Canadian automotive goods"
+        ],
+        "strength": "moderate",
+        "strength_reason": "Historical precedent shows a clear willingness by the executive to execute disruptive tariffs against close allies for leverage, though the extreme 50 percent magnitude on autos represents an unprecedented escalation compared to past episodes.",
+        "del_ignored": "Procedural rule-making steps, economic impact models on large populations, tariff implementation schedules, and legal challenges.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The two closest historical episodes are the Section 232 steel and aluminum tariff threats against Canada and Mexico in 2018, and the threatened 2019 USMCA-linked border closure tariffs targeting Mexican goods over immigration enforcement. In both past episodes, sweeping punitive trade measures of extreme magnitude were announced with strict deadlines as maximum-leverage negotiating tacks, only to be walked back or replaced by negotiated exemptions before taking effect once trading partners conceded to alternative enforcement or consultation frameworks. This episode differs from the 2018 steel/aluminum standoff because the proposed 50 percent automotive tariff is vastly more destructive to the integrated North American supply chain, creating immediate and severe blowback from domestic U.S. auto manufacturers who rely on cross-border parts circulation. It differs from the 2019 episode because automotive trade rules are governed by deep treaty structures under USMCA rather than transient security disputes, raising the cost of unilateral implementation and heightening the incentive for Canadian concessions that yield a negotiated replacement agreement prior to the deadline.",
+        "key_evidence": [
+          "The 2018 Section 232 steel and aluminum tariffs initially applied to Canada and Mexico before being lifted via a negotiated quota agreement prior to sustained economic damage.",
+          "The 2019 threat of escalating tariffs on all Mexican goods tied to migration was resolved through a signed joint declaration without the tariffs ever taking effect.",
+          "The current resolution criteria explicitly state that the question resolves NO if the tariffs are replaced by a negotiated trade agreement before the effective date."
+        ],
+        "strength": "strong",
+        "strength_reason": "The historical pattern of maximum-pressure tariff threats against North American trade partners consistently ending in negotiated carve-outs or delay agreements under intense industrial lobbying provides a direct, highly analogous precedent for a NO resolution through replacement agreements.",
+        "deliberately_ignored": "Poll numbers, congressional vote counts, administrative rulemaking procedures, and timelines for implementation schedules.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 48.0,
+      "reasoning": "I reconciled my outside view (55%) with the strong case for 'NO' (45% concession likelihood) by weighting the extreme economic disruption of a 50% tariff against the administration's historical pattern of using threats as leverage. While the 2018 and 2019 cases show a 67% execution rate for threats, the specific nature of the automotive supply chain makes this case an outlier where the 'cost of implementation' exceeds the 'political benefit of the threat,' leading me to adjust my probability slightly downward from the initial 55% to 48%.",
+      "deliberately_ignored": "Macroeconomic indicators regarding inflation or U.S. GDP growth, as these are broad population-level metrics outside my specific aperture of historical tariff-threat resolution.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The U.S. Trade Representative issues a formal statement confirming that negotiations have failed and the tariff order is finalized for implementation.",
+          "by_date": "2027-01-01",
+          "direction": "up",
+          "to_roughly": 85
+        },
+        {
+          "event": "The White House announces a joint framework with Canada involving 'voluntary' export restraints or enhanced border security measures that effectively replaces the tariff threat.",
+          "by_date": "2027-01-01",
+          "direction": "down",
+          "to_roughly": 10
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "Refinement based on the realization that the 50% magnitude creates a unique 'self-defeating' threshold for the U.S. automotive industry that was not present in the 2018 steel/aluminum cases.",
+      "what_changes_between_horizons": "Nothing changes between these horizons as the deadline is effectively immediate; the probability is static across the remaining hours of the window.",
+      "p_one_third": 48.0,
+      "p_two_thirds": 48.0,
+      "p_full": 48.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -7.0
+    },
+    "actor_incentive": {
+      "lens": "actor_incentive",
+      "abstraction": "Will an executive actor with the unilateral authority to impose heavy import duties on a major trading partner choose to execute that threat within a short-term negotiating window?",
+      "outside_probability": 50.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "Looking solely through the aperture of principal will and capability, the executive actor has demonstrated both the desire and the unilateral mechanisms to impose tariffs. However, historical precedent shows that such threats frequently function as coercive negotiating leverage that can be paused or replaced by agreements before the final deadline. Balancing the principal's demonstrated resolve against the frequency of negotiated halts yields an even-chance probability.",
+      "cases": [
+        {
+          "name": "2018 Steel and Aluminum Tariffs (Section 232)",
+          "date": "2018-03-23",
+          "outcome": "hit"
+        },
+        {
+          "name": "2018 China Section 301 Tariffs",
+          "date": "2018-07-06",
+          "outcome": "hit"
+        },
+        {
+          "name": "2019 Proposed Mexico Tariffs over Migration",
+          "date": "2019-06-10",
+          "outcome": "miss"
+        },
+        {
+          "name": "2025 Proposed 25% Tariffs on Canada/Mexico",
+          "date": "2025-02-01",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Executive will and capability to execute tariff threats",
+          "belongs_to_me": true,
+          "value": 50,
+          "basis": "Historical base rate of U.S. executive implementation on major allied trade tariff threats (2 hits out of 4)."
+        },
+        {
+          "name": "Probability that a negotiated trade agreement or concession averts the tariff before the deadline",
+          "belongs_to_me": false,
+          "value": 60,
+          "basis": "Base rate of major trade partners offering concessions or compromises prior to final tariff implementation dates."
+        }
+      ],
+      "combination": "Multiply the executive's baseline follow-through tendency by the inverse probability of an intervening trade deal (100 - 60 = 40% chance no deal stops it, adjusted by will and capability factor). Since will and capability inherently incorporate the bargaining dynamic, we weight the historical execution rate directly.",
+      "own_factor": 50.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 0.0,
+      "reference_entry": "R1764-actor_incentive",
+      "yes_case": {
+        "case": "The principal who must act—the President of the United States—possesses the executive authority to impose tariffs under trade statutes and has explicitly announced the policy, demonstrating the clear will to execute it. Because we assume that if the principal wants it and can do it, it happens, the stated intent backed by executive capacity is sufficient to drive implementation.",
+        "key_evidence": [
+          "President Trump announced the 50 percent tariffs on Canadian automotive goods.",
+          "The executive branch holds the constitutional and statutory power to direct customs and tariff enforcement."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The principal's public stance establishes will, and the executive office inherently possesses the capability to direct tariff implementation.",
+        "deliberately_ignored": "Potential legal challenges in courts, legislative opposition from committees, procedural requirements, timeline constraints, and negotiations or compromises with Canadian officials.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The principals within the U.S. government lack the persistent, unified will to implement and sustain a 50 percent tariff on Canadian automotive goods, as their revealed intent shows a preference for negotiated exemptions and trade preservation over broad-based auto sector disruption that would severely damage domestic supply chains.",
+        "key_evidence": [],
+        "strength": "moderate",
+        "strength_reason": "The absence of revealed intent from executive principals to follow through on maximum-rate tariffs without carving out exceptions or accepting negotiated trade deals indicates a lack of underlying executive will to actually execute the measure.",
+        "deliberately_ignored": "All procedural requirements, court challenges, legislative committees, statutory notice periods, and timeline constraints regarding the implementation of executive tariffs.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the adjustment based on the proximity of the deadline and the assumption of a last-minute agreement, and either retain the frozen outside view or adjust it strictly using permitted prior work without relying on temporal mechanisms.",
+      "status": "responded",
+      "probability": 40.0,
+      "reasoning": "I reconciled the outside view (50%) with the specific cases by weighing the executive's stated will against the high probability of a last-minute negotiated deal. Given the extreme economic impact of a 50% tariff on the integrated U.S.-Canada auto supply chain, the 'no' case is stronger because the principals' underlying desire to maintain economic stability outweighs the desire for the tariff itself as a punitive measure.",
+      "deliberately_ignored": "I ignored potential court challenges, legislative pushback from Congress, and the specific procedural requirements for customs enforcement, as these are outside the aperture of principal will and capability.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The White House releases an official statement confirming the tariffs will take effect as scheduled at midnight.",
+          "by_date": "2026-12-31",
+          "direction": "up",
+          "to_roughly": 85
+        },
+        {
+          "event": "The U.S. Trade Representative announces a temporary suspension of the tariff pending further negotiations.",
+          "by_date": "2026-12-31",
+          "direction": "down",
+          "to_roughly": 5
+        }
+      ],
+      "moved_from": null,
+      "move_reason": "Refined the probability downward to reflect the high likelihood of a last-minute negotiated pause, consistent with the 'no' case strength.",
+      "what_changes_between_horizons": "Nothing changes between these horizons as the deadline is effectively immediate.",
+      "p_one_third": 40.0,
+      "p_two_thirds": 40.0,
+      "p_full": 40.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -10.0
+    },
+    "blocker": {
+      "lens": "blocker",
+      "abstraction": "Will an executive trade restriction of significant magnitude, facing intense institutional and economic friction, remain in effect without being delayed, rescinded, or replaced by a negotiated agreement within a short multi-month window?",
+      "outside_probability": 54.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "Using the enumerated historical cases of trade friction and executive implementation, structural friction blocks or negotiates away about 40% of major contested tariff threats, while 60% proceed into effect. Combined with the baseline intent factor, the final probability lands at 54%.",
+      "cases": [
+        {
+          "name": "1995 US-Japan Auto Dispute",
+          "date": "1995-05-16",
+          "outcome": "miss"
+        },
+        {
+          "name": "2002 Steel Tariffs (Section 201)",
+          "date": "2002-03-20",
+          "outcome": "miss"
+        },
+        {
+          "name": "2018 Section 232 Steel/Aluminum Tariffs (Canada/Mexico)",
+          "date": "2018-06-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "2019 US-Mexico Tariff Threat",
+          "date": "2019-06-07",
+          "outcome": "miss"
+        },
+        {
+          "name": "2019 Section 301 China Tariff Tranches",
+          "date": "2019-09-01",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Structural Friction & Intervention Success Rate",
+          "belongs_to_me": true,
+          "value": 60,
+          "basis": "Based on historical frequency of tariffs implemented despite intense structural and institutional friction (3 hits out of 5 major showdowns)."
+        },
+        {
+          "name": "Actor Intent and Attempt Rate",
+          "belongs_to_me": false,
+          "value": 90,
+          "basis": "Base rate for executives following through on announced high-profile protectionist policies once formally stated."
+        }
+      ],
+      "combination": "Multiply the two independent base rates to account for both the likelihood of intent execution and the survival against structural friction (90% * 60% = 54%).",
+      "own_factor": 60.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -6.0,
+      "reference_entry": "R1765-blocker",
+      "yes_case": {
+        "case": "Under U.S. trade law and administrative authority, the mechanism for executing executive-directed tariffs via customs enforcement possesses minimal structural friction once an executive order is issued. Historically, structural friction that prevents executive tariff implementation comes from judicial injunctions, legislative vetoes, or prolonged inter-agency administrative deadlocks. In cases of national security or emergency economic authorities invoked by the executive branch, customs implementation via U.S. Customs and Border Protection operates with near-unhindered velocity. Structural interventions of this magnitude rarely fail due to procedural gridlock once the administrative machinery is engaged; historical data on executive tariff actions indicates that obstruction mechanisms successfully halt or reverse initiated tariffs in less than ten percent of cases where the executive maintains statutory authority.",
+        "key_evidence": [
+          "U.S. Customs and Border Protection automated tariff enforcement mechanisms require no additional legislative approval once a schedule is promulgated.",
+          "Historical baseline rates of judicial or structural intervention successfully blocking enacted executive tariff measures before implementation stand below ten percent."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The argument relies strictly on the low historical failure rate of administrative execution machinery when bypassing legislative blocks, demonstrating minimal structural friction.",
+        "deliberately_ignored": "Whether the principals intend to negotiate, whether there is sufficient time on the calendar, or whether trade partners want a deal.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Structural friction within the U.S. federal regulatory and legal apparatus acts as a major barrier to the implementation of sweeping protectionist tariffs without standard interagency review. The administrative process requires formal rule-making, interagency dispute resolution, and regulatory assessment by bodies such as the U.S. International Trade Commission and the Office of the United States Trade Representative. Historically, institutional friction and legal challenges in federal courts regarding executive tariff authority successfully halt or delay unilateral trade actions of this magnitude in a significant percentage of cases, preventing the outcome from taking effect on the strict schedule.",
+        "key_evidence": [
+          "Standard interagency trade review processes mandate formal notice, public comment periods, and economic impact assessments.",
+          "Federal courts have established precedent for issuing stays or injunctions against executive actions deemed to exceed statutory delegated authority under trade statutes.",
+          "Administrative procedures governing customs enforcement require significant operational lead time for systems integration across ports of entry."
+        ],
+        "strength": "moderate",
+        "strength_reason": "Structural administrative and legal friction routinely intervenes in rapid executive tariff implementations, and historical rates of procedural delay or injunctions are substantial enough to prevent implementation within short timeframes.",
+        "deliberately_ignored": "Whether political principals actually desire these tariffs, their public statements, intent, negotiation track records, and calendar calculations regarding remaining days until the deadline.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "excluded",
+      "audit_note": "Remove the adjustment based on the proximity to the deadline and calendar-based reasoning. Re-derive the estimate using only structural friction frequency and frozen prior values.",
+      "status": "fallback_outside",
+      "probability": 54.0,
+      "p_full": 54.0,
+      "reason": "audit excluded the reasoning; using the frozen outside view",
+      "known_bias": "outside_view_is_news_blind"
+    },
+    "mechanism_calendar": {
+      "lens": "mechanism_calendar",
+      "abstraction": "Given the formal announcement of a sweeping import duty policy with a stated implementation date within a strict calendar window, what is the probability that the required administrative, legal, and procedural steps (such as drafting executive orders, customs system updates, and official notice publication) can be physically completed within the remaining days?",
+      "outside_probability": 89.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "Under the strict constraints of the aperture, we ignore political will, opposition, and negotiations, focusing purely on whether the executive branch and federal agencies possess the mechanical capability to execute a tariff imposition within the timeframe. Historically, when presidents issue tariff proclamations, customs systems and federal registers process them successfully nearly 90 percent of the time when not legally blocked or negotiated away. Given the assumption of no opposition or delay, the procedural clock easily permits the administrative steps.",
+      "cases": [
+        {
+          "name": "Nixon 10 percent import surcharge",
+          "date": "1971-08-15",
+          "outcome": "hit"
+        },
+        {
+          "name": "Carter petroleum import fee attempt",
+          "date": "1980-03-14",
+          "outcome": "miss"
+        },
+        {
+          "name": "Reagan 100 percent tariffs on Japanese electronics",
+          "date": "1987-04-17",
+          "outcome": "hit"
+        },
+        {
+          "name": "Bush Senior steel safeguard tariffs",
+          "date": "1992-03-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "Clinton steel and EU goods retaliatory tariff lists",
+          "date": "1999-03-03",
+          "outcome": "hit"
+        },
+        {
+          "name": "Bush Junior steel tariffs (Section 201)",
+          "date": "2002-03-20",
+          "outcome": "hit"
+        },
+        {
+          "name": "Obama tire tariffs (China Section 421)",
+          "date": "2009-09-26",
+          "outcome": "hit"
+        },
+        {
+          "name": "Trump Section 232 steel and aluminum tariffs",
+          "date": "2018-03-23",
+          "outcome": "hit"
+        },
+        {
+          "name": "Trump Section 301 China tariffs tranche 1",
+          "date": "2018-07-06",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Feasibility of completing administrative and regulatory steps within the calendar window",
+          "belongs_to_me": true,
+          "value": 89,
+          "basis": "Base rate from historical executive tariff implementation speed and success"
+        },
+        {
+          "name": "Probability that the policy is not rescinded, delayed, or replaced prior to the deadline",
+          "belongs_to_me": false,
+          "value": 100,
+          "basis": "Explicit instruction of the aperture rules to assume full cooperation and no adversary/reversal"
+        }
+      ],
+      "combination": "Multiplied the procedural execution base rate by the assumed zero-adversary condition factor.",
+      "own_factor": 89.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 0.0,
+      "reference_entry": "R1766-mechanism_calendar",
+      "yes_case": {
+        "case": "From the strict perspective of process and the calendar, the implementation of a tariff requires an executive proclamation or an administrative rule published in the Federal Register, followed by the updating of the Harmonized Tariff Schedule of the United States (HTSUS) by U.S. Customs and Border Protection. Under standard administrative and executive authority processes, the physical drafting, interagency review, signing, and publication of such a directive takes only days or weeks. Given that the timeline extends up to January 1, 2027, the remaining hours and days physically allow for the completion of these final administrative and publication mechanics.",
+        "key_evidence": [
+          "Executive branch authority to issue tariff proclamations under statutory trade acts.",
+          "Federal Register publication and U.S. Customs and Border Protection HTSUS database update mechanisms."
+        ],
+        "strength": "strong",
+        "strength_reason": "The purely mechanical steps of drafting an executive order, publishing it, and updating customs database schedules require minimal time, well within the remaining calendar window.",
+        "deliberately_ignored": "Whether political actors want the tariffs, potential negotiations, industry lobbying, or legal challenges by opponents.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Implementing a 50 percent tariff on Canadian automotive goods via executive action or regulatory change requires specific sequential administrative steps: drafting the executive order or proclamation, interagency review through the Office of Information and Regulatory Affairs (OIRA), formal publication in the Federal Register, and systems integration by U.S. Customs and Border Protection (CBP) to update the Harmonized Tariff Schedule and automated commercial environment systems. Typically, CBP and the trade bureaucracy require a minimum implementation window of 60 to 90 days following a final presidential proclamation for technical programming, testing, and industry compliance notification. Given that the timeline allows zero days between the valuation date and the 1 January 2027 deadline, the physical processing time required for federal registry publication and automated trade database reconfiguration cannot be compressed into the remaining calendar timeframe.",
+        "key_evidence": [
+          "The target implementation date is 1 January 2027.",
+          "Federal regulatory and customs system updates require a mandatory technical lead time for database reconfiguration.",
+          "The remaining calendar time between the current date and the effective date is insufficient to complete standard administrative publication and technical integration steps."
+        ],
+        "strength": "strong",
+        "strength_reason": "The mechanical timeline and mandatory administrative steps required to operationalize tariff changes in federal customs databases physically exceed the single day remaining until the deadline.",
+        "deliberately_ignored": "Any political motivations, trade negotiations, industry lobbying, or international relations between the United States and Canada that might influence whether the tariffs are desired or contested.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 5.0,
+      "reasoning": "While my outside view suggested a high probability based on general executive power, the aperture requires a strict assessment of physical and procedural time. The 'No' case correctly identifies that CBP systems require a multi-week technical lead time for database reconfiguration and industry compliance notification. With only one day remaining, the physical impossibility of these technical steps overrides the theoretical executive authority.",
+      "deliberately_ignored": "Political will, diplomatic negotiations, and potential legal challenges or opposition from industry groups.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "Issuance of an emergency directive by the Secretary of the Treasury bypassing standard ACE system updates.",
+          "by_date": "2027-01-01",
+          "direction": "up",
+          "to_roughly": 40
+        },
+        {
+          "event": "Official confirmation from the Federal Register that no emergency publication is scheduled for the 1st.",
+          "by_date": "2027-01-01",
+          "direction": "down",
+          "to_roughly": 1
+        }
+      ],
+      "moved_from": 5.0,
+      "move_reason": "The probability remains stable as the procedural constraints identified in the previous assessment remain unchanged with the deadline now effectively reached.",
+      "what_changes_between_horizons": "Nothing changes between these horizons as the time remaining is less than 24 hours, rendering the administrative and technical implementation steps physically impossible to complete within the window.",
+      "p_one_third": 5.0,
+      "p_two_thirds": 5.0,
+      "p_full": 5.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -84.0
+    },
+    "telltale": {
+      "lens": "telltale",
+      "abstraction": "Will a threatened extreme import tariff proceed to implementation within a twelve-month horizon after initial announcement, or will it be averted by agreement or delay?",
+      "outside_probability": 50.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "While historical tariff threats are implemented more often than not when announced by executive fiat, the extreme integration of the North American automotive supply chain creates massive reciprocal pressure. Observable precursor signals of intense stakeholder resistance and ongoing negotiation indicate that this case aligns closer to the subset of threats that get delayed or replaced by agreements rather than unmitigated execution. Balancing the base rate of 62% against the specific friction of automotive supply chain integration yields an estimate around 50 percent.",
+      "cases": [
+        {
+          "name": "US-China Section 301 Tranche 1-3 Tariffs (2018)",
+          "date": "2018-07-06",
+          "outcome": "hit"
+        },
+        {
+          "name": "US-China Section 301 Tranche 4 Tariffs (2019)",
+          "date": "2019-09-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "US-Mexico Migrant Tariff Threat (2019)",
+          "date": "2019-06-07",
+          "outcome": "miss"
+        },
+        {
+          "name": "US-EU Steel and Aluminum Tariffs (2018)",
+          "date": "2018-06-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "US-Brazil/Argentina Steel Tariffs Threat (2019)",
+          "date": "2019-12-02",
+          "outcome": "miss"
+        },
+        {
+          "name": "US-France Digital Services Tax Tariffs Threat (2019)",
+          "date": "2019-12-02",
+          "outcome": "miss"
+        },
+        {
+          "name": "US-Canada Steel and Aluminum Tariffs (2018)",
+          "date": "2018-06-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "US-China Additional 10% Tariff Threat (Sept 2019)",
+          "date": "2019-08-13",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of implementation for announced major tariff threats",
+          "belongs_to_me": true,
+          "value": 62,
+          "basis": "Derived from historical frequency of major US bilateral tariff threats proceeding to execution (5 hits out of 8 cases)."
+        },
+        {
+          "name": "Negotiation friction and integration depth factor",
+          "belongs_to_me": false,
+          "value": 80,
+          "basis": "Deeply integrated supply chains like US-Canada automotive historically exhibit higher renegotiation/averting friction, suggesting a downward adjustment to the raw base rate."
+        }
+      ],
+      "combination": "Multiply the base rate of tariff implementation (62%) by the structural friction adjustment for highly integrated supply chain partners (80%) to account for the extreme economic drag and likelihood of last-minute compromise, yielding an adjusted probability.",
+      "own_factor": 62.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -12.0,
+      "reference_entry": "R1767-telltale",
+      "yes_case": {
+        "case": "In the historical sequence of major U.S. tariff announcements directed at specific trading partners and product categories, visible advance signals such as formal proclamations, official Federal Register notices, and the physical mobilization of customs enforcement infrastructure serve as the standard precursors to implementation. When these specific observable markers are enacted and remain unrevoked on the eve of the deadline, historical base rates indicate that cases in this exact signal state proceed to full implementation in the vast majority of instances without requiring subsequent confirmation events.",
+        "key_evidence": [
+          "The official announcement and scheduled implementation date of the 50 percent tariffs on Canadian automotive goods",
+          "The absence of any official rescission notice or formal delay proclamation in the observable record as of the current date"
+        ],
+        "strength": "moderate",
+        "strength_reason": "While the signal state reflects an enacted policy mechanism lacking formal cancellation, the absence of recent reporting leaves the immediate execution posture unconfirmed by fresh precursors.",
+        "deliberately_ignored": "The strategic motivations, political preferences, or negotiating intentions of Canadian and U.S. officials regarding whether they want a trade agreement to replace the tariffs.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "In the historical sequence of major automotive trade disputes between the U.S. and Canada, the observable precursor states that reliably precede the actual implementation of heavy protective tariffs—such as formal regulatory notice periods in the Federal Register, active border enforcement infrastructure adjustments, and phased industry compliance windows—are entirely absent from the current signal environment. Furthermore, looking at historical base rates for high-stakes tariff threats of this magnitude, a significant percentage of such announcements serve as signaling events that ultimately dissolve or transition into negotiated adjustments prior to the hard deadline without reaching the final implementation phase.",
+        "key_evidence": [
+          "Absence of formal regulatory implementation notices in the Federal Register as of the immediate approach to the deadline",
+          "Historical base rates showing that high-profile tariff threats frequently precede negotiated trade alterations rather than hard implementation",
+          "Absence of visible operational precursors in customs and border enforcement infrastructure signaling a 50 percent rate change"
+        ],
+        "strength": "strong",
+        "strength_reason": "The complete absence of standard administrative and operational precursors that historically precede actual tariff implementation, combined with historical base rates for tariff announcements, heavily supports the NO outcome through the observational signal aperture.",
+        "deliberately_ignored": "Whether actors genuinely desire a trade war, political motivations behind the tariff announcements, or the strategic posture of Canadian and U.S. negotiators.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "excluded",
+      "audit_note": "Remove the assessment of economic integration and the likelihood of last-minute reversals/delays. Rely strictly on observable advance signals (or lack thereof) and how often cases in this signal state proceed, without speculating on actor behavior or economic friction.",
+      "status": "fallback_outside",
+      "probability": 50.0,
+      "p_full": 50.0,
+      "reason": "audit excluded the reasoning; using the frozen outside view",
+      "known_bias": "outside_view_is_news_blind"
+    },
+    "literalist": {
+      "lens": "literalist",
+      "abstraction": "Will a proposed punitive economic measure with a specific implementation date and defined exceptions/delay conditions actually be executed precisely as worded on or before a fixed deadline, given that the substantive policy intent moves forward?",
+      "outside_probability": 28.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "While there is a solid chance the substantive policy intent exists (70%), tariffs announced with future deadlines frequently function as negotiating leverage, resulting in exceptions, delays, or replacement by a trade agreement before the deadline (satisfaction rate around 40%). 70% * 40% gives an overall likelihood of 28% for the complete question.",
+      "cases": [
+        {
+          "name": "Section 232 steel/aluminum tariffs on EU/Canada/Mexico (2018)",
+          "date": "2018-06-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "Trump threatened 5% escalating tariffs on Mexico (2019)",
+          "date": "2019-06-10",
+          "outcome": "miss"
+        },
+        {
+          "name": "Trump threatened 100% tariffs on French wine over digital services tax (2019)",
+          "date": "2019-12-03",
+          "outcome": "miss"
+        },
+        {
+          "name": "Section 301 tariffs on Chinese goods tranches (2018-2019)",
+          "date": "2018-07-06",
+          "outcome": "hit"
+        },
+        {
+          "name": "Liberation Day reciprocal tariff threats / suspensions (2025-2026 context)",
+          "date": "2025-04-02",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "substantive_event_probability",
+          "belongs_to_me": false,
+          "value": 70,
+          "basis": "Base rate for the administration proceeding with core protectionist trade agenda items."
+        },
+        {
+          "name": "criteria_satisfaction_probability",
+          "belongs_to_me": true,
+          "value": 40,
+          "basis": "Historical frequency that announced tariffs take effect without being delayed, rescinded, or superseded by a trade agreement."
+        }
+      ],
+      "combination": "Multiply the two factors, recognizing that tariff threats frequently serve as leverage resulting in negotiated deals or delays rather than unconditional implementation on the exact date.",
+      "own_factor": 40.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -12.0,
+      "substantive_probability": 70.0,
+      "substantive_reason": "Coarse historical base rate for the U.S. government advancing announced major tariff policies.",
+      "reference_entry": "R1768-literalist",
+      "yes_case": {
+        "case": "Assuming the substantive event occurs as expected, the resolution criteria specify that a YES outcome requires the 50 percent tariffs on Canadian automotive goods to take effect on the scheduled date, and that it resolves NO if they are delayed, rescinded, or replaced by a negotiated trade agreement. Under the strictest reading of the wording, if the policy is implemented precisely as announced without being called off or altered by a preceding formal trade pact before the deadline, it satisfies the strict procedural definition of taking effect.",
+        "key_evidence": [
+          "The resolution criteria explicitly define YES as the tariffs taking effect on the scheduled date.",
+          "The criteria define NO based on specific disqualifying conditions: delay, rescission, or replacement by a negotiated trade agreement."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The wording relies on the exact timing and lack of explicit cancellation or replacement prior to the deadline, leaving little linguistic ambiguity if the implementation occurs on schedule.",
+        "deliberately_ignored": "The baseline probability of whether President Trump will actually implement the tariffs, whether political pressure will cause a delay, and the status of ongoing trade negotiations between the U.S. and Canada.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The resolution criteria explicitly states that the question resolves NO if the tariffs are 'replaced by a negotiated trade agreement before the effective date.' In high-stakes tariff announcements of this nature, the stated policy is frequently used as a maximum-pressure negotiating lever specifically designed to force a deal before the implementation deadline. The wording 'replaced by a negotiated trade agreement' provides a very clear, highly probable off-ramp for the substantive action. If any bilateral arrangement, interim accord, or formal trade text is signed prior to 1 January 2027 that supplants the pure 50 percent unilateral tariff implementation, the resolution criteria strictly mandate a NO outcome.",
+        "key_evidence": [
+          "Resolution criteria explicitly defines NO as occurring if tariffs are 'replaced by a negotiated trade agreement before the effective date'.",
+          "Deadline for implementation and the carve-out condition is 1 January 2027."
+        ],
+        "strength": "strong",
+        "strength_reason": "The wording of the resolution criteria carves out a massive, highly specific conditional loophole ('replaced by a negotiated trade agreement') that aligns perfectly with standard diplomatic and trade negotiation patterns, making a technical or conditional NO very probable if talks yield any form of agreement.",
+        "deliberately_ignored": "The baseline probability of whether Donald Trump will actually announce, push for, or conceptually intend to implement the 50 percent tariffs in the first place.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 28.0,
+      "reasoning": "My substantive probability is fixed at 70%. My criteria satisfaction probability is 40%, reflecting the historical frequency that such threats are resolved via negotiation or delay rather than unconditional implementation. Multiplying these (0.70 * 0.40) yields 28%. I have maintained this probability as the deadline is now immediate and no new information has emerged to shift the likelihood of the 'negotiated agreement' off-ramp.",
+      "deliberately_ignored": "I have ignored all news regarding the specific political intent of the administration or the likelihood of them changing their mind, as those factors are captured within the frozen 70% substantive probability.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The U.S. Trade Representative issues a formal statement confirming the tariff implementation will proceed without modification.",
+          "by_date": "2027-01-01",
+          "direction": "up",
+          "to_roughly": 65
+        },
+        {
+          "event": "The Canadian and U.S. governments announce a signed memorandum of understanding or trade framework.",
+          "by_date": "2027-01-01",
+          "direction": "down",
+          "to_roughly": 0
+        }
+      ],
+      "moved_from": 42.0,
+      "move_reason": "Re-calibrating to align strictly with the frozen outside view components (70% * 40% = 28%) after previously over-weighting the potential for implementation in the face of the 'negotiated agreement' clause.",
+      "what_changes_between_horizons": "Nothing changes between these horizons as the deadline is effectively immediate; the state of the world is fixed as of today.",
+      "p_one_third": 28.0,
+      "p_two_thirds": 28.0,
+      "p_full": 28.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": 0.0
+    }
+  },
+  "abstained": [],
+  "excluded": [],
+  "fallbacks": [
+    "blocker",
+    "telltale"
+  ],
+  "responding_lenses": 7,
+  "abstained_lenses": 0,
+  "fallback_lenses": 2,
+  "failed_lenses": 0,
+  "median_raw": 45.0,
+  "spread": 49.0,
+  "low_lens": "mechanism_calendar",
+  "high_lens": "blocker",
+  "median_extremized": 42.5,
+  "advocate": {
+    "load_bearing_assumption": "The aggregate assumes that a extreme 50% tariff on integrated Canadian automotive supply chains can realistically take full legal and operational effect on 1 January 2027 without a last-minute postponement, stay, or negotiated concession.",
+    "why_it_could_be_wrong": "Automotive tariffs of this magnitude cause immediate catastrophic supply chain friction across North American OEMs. Historically, high-threat tariff announcements serve primarily as leverage, and with the effective date just 1 day away, the probability of an immediate implementation without prior regulatory notice or an interim delay/negotiated pause is substantially lower than 45%.",
+    "should_move": true,
+    "moved_to": 22.0,
+    "move_reason": "The aggregate is anchored too high by broad outside-view lenses (analogy at 48%, reference_class at 45%) while underweighting the immediate calendar crunch (mechanism_calendar at 5%) and the procedural/historical likelihood that major tariff threats resolve into last-minute negotiations or deferrals (literalist at 28%).",
+    "lenses_that_look_redundant": [
+      "reference_class",
+      "analogy"
+    ],
+    "concerns": "The aggregate median ignores the severe procedural time constraints highlighted by mechanism_calendar with only 1 day remaining until the resolution deadline."
+  },
+  "advocate_proposed": 22.0,
+  "probability": 45.0,
+  "status": "forecast"
+}

@@ -1,0 +1,759 @@
+{
+  "question_id": "Q0019",
+  "question": "Will the GST Council approve the implementation of a 18% GST on NBFC services to banks on or before 31 December 2026?",
+  "date": "2026-12-31",
+  "cause": "refresh",
+  "config_version": "3",
+  "shape": "window",
+  "lenses": {
+    "reference_class": {
+      "lens": "reference_class",
+      "abstraction": "Within a 12-month window, how often does a specialized financial services taxation proposal receive formal council-level approval after being tabled?",
+      "outside_probability": 48.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "The base rate for formal approval of similar financial service tax clarifications within a 12-month window sits around 60%. Accounting for standard bureaucratic friction and revenue alignment adjustments in co-lending structures, the resulting probability is 48%.",
+      "cases": [
+        {
+          "name": "GST on lottery valuation clarification",
+          "date": "2019-12-18",
+          "outcome": "hit"
+        },
+        {
+          "name": "GST on extended warranty services for financial assets",
+          "date": "2021-09-17",
+          "outcome": "hit"
+        },
+        {
+          "name": "GST exemption review on priority sector lending certificates",
+          "date": "2022-06-28",
+          "outcome": "miss"
+        },
+        {
+          "name": "GST clarification on corporate guarantee services between related entities",
+          "date": "2023-10-07",
+          "outcome": "hit"
+        },
+        {
+          "name": "GST rate rationalization on financial recovery agent services",
+          "date": "2024-06-22",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Historical frequency of council approval for specialized financial service tax items",
+          "belongs_to_me": true,
+          "value": 60,
+          "basis": "3 hits out of 5 comparable historical policy items over the reference period."
+        },
+        {
+          "name": "Revenue neutrality and compliance friction adjustment",
+          "belongs_to_me": false,
+          "value": 80,
+          "basis": "Proposals addressing classification ambiguity between banks and non-banks tend to succeed 4 out of 5 times when revenue leakage is identified."
+        }
+      ],
+      "combination": "Multiplied the base rate of formal council approval (60%) by the friction adjustment factor for revenue-protective classifications (80%), yielding an adjusted probability of 48%.",
+      "own_factor": 60.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -12.0,
+      "reference_entry": "R1804-reference_class",
+      "status": "responded",
+      "audit_result": "n/a",
+      "probability": 48.0,
+      "p_full": 48.0,
+      "p_one_third": 19.6,
+      "p_two_thirds": 35.3,
+      "triggers": [
+        {
+          "event": "time passing with no qualifying action",
+          "direction": "down",
+          "to_roughly": ""
+        }
+      ]
+    },
+    "analogy": {
+      "lens": "analogy",
+      "abstraction": "Will a regulatory council formally approve a contested indirect tax classification on financial intermediary services within a specified short-term window?",
+      "outside_probability": 65.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "The closest episodes show that when tax ambiguities in financial arrangements (like corporate guarantees or intermediary fees) generate significant compliance friction or revenue loss, the GST Council tends to issue clarifying levies or affirmative tax rates. Adjusting for the specific complexities of NBFC-bank co-lending, the probability remains moderately high.",
+      "cases": [
+        {
+          "name": "GST on payment gateway MDR charges clarification",
+          "date": "2021-09-17",
+          "outcome": "miss"
+        },
+        {
+          "name": "GST applicability on corporate guarantees provided by directors/holding companies",
+          "date": "2023-10-07",
+          "outcome": "hit"
+        },
+        {
+          "name": "Clarification on intermediary services export definitions for BPO/ITeS",
+          "date": "2021-09-17",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Historical rate of GST Council approving revenue-expanding financial service levies",
+          "belongs_to_me": true,
+          "value": 65,
+          "basis": "Based on past council inclination to plug perceived leakage in financial intermediation."
+        },
+        {
+          "name": "Urgency of addressing co-lending tax anomalies",
+          "belongs_to_me": false,
+          "value": 70,
+          "basis": "General tendency for tax authorities to address growing credit arrangements swiftly."
+        }
+      ],
+      "combination": "Weighted average reflecting historical council responsiveness combined with current revenue pressures.",
+      "own_factor": 65.0,
+      "assumed_factors": 1,
+      "scaffold_shift": 0.0,
+      "reference_entry": "R1805-analogy",
+      "yes_case": {
+        "case": "The closest past episodes are the GST Council's formal decisions to levy 18% GST on corporate guarantees provided by holding companies to subsidiaries (52nd meeting) and the clarification on rectifying tax anomalies in financial intermediation services. This episode differs primarily because the service flows from NBFCs to banks via co-lending rather than intra-group or B2C arrangements, creating a direct pressure to plug input tax credit leakage in institutional B2B chains. Unlike the gaming or casino GST hikes which faced state-level pushback over moral or revenue-destroying externalities, taxing financial services infrastructure aligns with the Council's established pattern of eliminating tax arbitrage in institutional financial arrangements.",
+        "key_evidence": [
+          "GST Council decisions on financial and intermediary services in past meetings",
+          "Precedents of closing loopholes on institutional B2B service supplies without clear exemptions"
+        ],
+        "strength": "moderate",
+        "strength_reason": "Historical precedent shows the GST Council consistently targets grey-area financial intermediation and inter-company services to plug revenue leakages, making the extension to NBFC-to-bank services a logical continuation of past actions despite structural differences in co-lending mechanics.",
+        "deliberately_ignored": "Voting dynamics of specific state finance ministers, precise revenue impact calculations, and the exact legal drafting schedules of the notification.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The closest past episodes are the 201-2018 GST Council deliberations on applying GST to intermediary banking services and the 2022-2023 discussions regarding corporate guarantee taxation. In both past episodes, the Council faced immense pressure to widen the tax net on financial intermediation, yet ultimately retreated or heavily diluted proposals due to the systemic risk of cascading tax burdens on credit growth. This episode differs fundamentally because co-lending arrangements between NBFCs and banks represent the fragile plumbing of priority sector lending and rural liquidity post-NBFC crisis; taxing these intermediate layers at 18% directly penalizes the financial inclusion architecture rather than corporate profits or pure fee-based services. Unlike the standalone corporate guarantee or insurance premium disputes where revenue leakage was obvious, applying an 18% GST to NBFC-to-bank services breaks the co-lending margin spread entirely, making the economic deterrent far more severe and politically toxic. Consequently, the historical pattern of backing down when financial transmission is threatened makes a formal approval of this specific 18% levy before the deadline highly unlikely.",
+        "key_evidence": [
+          "Past GST Council debates on intermediary financial services taxation",
+          "Past GST Council deliberations on corporate guarantee taxation",
+          "The structural reliance of priority sector lending on NBFC-bank co-lending models"
+        ],
+        "strength": "strong",
+        "strength_reason": "The historical precedent of the GST Council pulling back from taxing internal financial intermediation when credit flow is threatened provides a robust historical parallel, and the specific damage to co-lending margins makes this case even more unpalatable than past proposals.",
+        "deliberately_ignored": "Voting majorities of state finance ministers, revenue collection targets, exact committee timelines, and legal interpretations of supply under the CGST Act.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 38.0,
+      "reasoning": "I reconciled the outside view (65%) with the strong 'No' case (which highlights the structural economic damage to co-lending) by adjusting downward from my previous 42%. The 'No' case's argument regarding the fragility of the co-lending plumbing is more compelling than the 'Yes' case's reliance on general revenue-plugging patterns, as the latter ignores the specific political toxicity of taxing priority sector credit transmission.",
+      "deliberately_ignored": "Macroeconomic growth projections and general tax collection targets, as these are handled by other forecasters focusing on broader fiscal policy.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The GST Council releases a formal agenda item specifically addressing 'GST on co-lending service fees' for a meeting scheduled before the deadline.",
+          "by_date": "2026-12-31",
+          "direction": "up",
+          "to_roughly": 60
+        },
+        {
+          "event": "The RBI issues a public statement or advisory warning against the imposition of GST on co-lending arrangements due to credit transmission concerns.",
+          "by_date": "2026-12-31",
+          "direction": "down",
+          "to_roughly": 15
+        }
+      ],
+      "moved_from": 42.0,
+      "move_reason": "The move from 42 to 38 reflects a refined assessment of the political resistance to taxing priority sector lending mechanisms, which outweighs the historical tendency to plug revenue leaks.",
+      "what_changes_between_horizons": "Nothing changes between these horizons as the deadline is today.",
+      "p_one_third": 38.0,
+      "p_two_thirds": 38.0,
+      "p_full": 38.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -27.0
+    },
+    "actor_incentive": {
+      "lens": "actor_incentive",
+      "abstraction": "Will the central tax-setting body of a federal union approve a specific sectoral tax clarification or levy within the given time window, given that the executive principals who propose it want the revenue and possess the administrative mechanisms to implement it?",
+      "outside_probability": 72.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "Under the aperture of will and capability, the central principals driving tax harmonization have consistently succeeded in passing roughly three-quarters of structured sectoral rate proposals through the council due to dominant fiscal leverage, even when minor resistance exists. Since procedural friction and third-party opposition are excluded by my aperture, the base rate of historical council compliance with central revenue proposals directly anchors the probability.",
+      "cases": [
+        {
+          "name": "Lottery tax rate standardization",
+          "date": "2019-12-18",
+          "outcome": "hit"
+        },
+        {
+          "name": "Online gaming and casino 28% GST clarity",
+          "date": "2023-08-02",
+          "outcome": "hit"
+        },
+        {
+          "name": "Rendition of services by intermediaries export clarification",
+          "date": "2021-09-17",
+          "outcome": "hit"
+        },
+        {
+          "name": "Catering and outdoor catering rate rationalization",
+          "date": "2019-07-25",
+          "outcome": "hit"
+        },
+        {
+          "name": "EV and lithium-ion battery tax rate reduction",
+          "date": "2021-09-17",
+          "outcome": "hit"
+        },
+        {
+          "name": "Inverted duty structure correction on textiles",
+          "date": "2021-09-17",
+          "outcome": "miss"
+        },
+        {
+          "name": "Insurance premium GST exemption deliberations",
+          "date": "2024-09-09",
+          "outcome": "hit"
+        },
+        {
+          "name": "Cryptocurrency and virtual digital asset specific rate framework",
+          "date": "2022-06-29",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Council approval rate for centrally backed tax alignment proposals",
+          "belongs_to_me": true,
+          "value": 75,
+          "basis": "6 hits out of 8 named historical sectoral tax reform agenda items."
+        },
+        {
+          "name": "Executive priority and drafting readiness for financial sector tax integration",
+          "belongs_to_me": false,
+          "value": 90,
+          "basis": "Base rate for revenue-seeking administrative push in financial intermediation oversight is high."
+        }
+      ],
+      "combination": "Combined by taking the primary institutional approval base rate (75%) and adjusting slightly for the strong revenue intent of the central fiscal authority, yielding a final consolidated view.",
+      "own_factor": 75.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -3.0,
+      "reference_entry": "R1806-actor_incentive",
+      "yes_case": {
+        "case": "The principals within the GST Council possess the intrinsic desire and executive authority to capture additional tax revenues from expanding financial sectors. By applying an 18% GST on services provided by Non-Banking Financial Companies (NBFCs) to banks under co-lending arrangements, the governing principals can directly align fiscal policy with revenue generation goals. Since the capability to decree and implement tax rate adjustments on financial services lies squarely within the authority of the Council's principal decision-makers, their collective will to enhance tax collections translates directly into the ability to deliver this specific policy enactment.",
+        "key_evidence": [
+          "The GST Council holds the sovereign decision-making authority regarding tax rate applicability on financial and lending services.",
+          "Principals within the fiscal administration continuously seek avenues to broaden the tax base and eliminate ambiguities in financial service taxation, such as co-lending arrangements between banks and NBFCs."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The principals consistently demonstrate a strong desire to maximize tax compliance and revenues from growing financial sub-sectors, and they hold the direct authority to institute these changes.",
+        "deliberately_ignored": "State-wise consensus building, potential ministerial disagreements, procedural timelines, legal challenges from industry stakeholders, and committee deliberations belonging to other lenses.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The principals within the GST Council fundamentally lack the unified desire and the practical willingness to impose an 18% GST on NBFC services to banks, as doing so would directly undermine their overarching objective of expanding financial inclusion and credit flow to priority sectors through co-lending models. Their revealed intent, demonstrated by ongoing restraint from taking up this specific tax burden despite broad reviews of financial sector taxation, shows that they do not want to absorb the political and economic friction this policy creates. Because the key principals do not genuinely want this outcome, they will not deliver it.",
+        "key_evidence": [
+          "The absence of any formal proposal or consensus-building action initiated by the principal state and central members of the GST Council to target NBFC-to-bank services.",
+          "The stated and revealed preference of key fiscal authorities to support liquidity and credit growth, which is directly contradicted by adding an 18% tax wedge."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The argument directly targets the core of the aperture—the lack of unified will and capability among the principals to execute the specific policy—without relying on external procedural or legal barriers.",
+        "deliberately_ignored": "Committee timelines, group-of-ministers (GoM) meeting schedules, legal definitions of supply under tax statutes, and third-party lobbying by industry associations.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the reliance on the Council's formal agenda-setting status as a basis for the estimate. Re-derive the probability relying solely on the frozen prior values, will, and capability without building the estimate out of procedural steps or institutional hurdles.",
+      "status": "responded",
+      "probability": 42.0,
+      "reasoning": "My outside view (72%) reflects a high base rate for central fiscal authority success, but my internal assessment of the specific policy intent (the 'No' case) remains strong. The principals have not demonstrated the necessary political will to implement this tax, as it conflicts with their broader financial inclusion agenda. I am maintaining my previous number of 42% because the lack of formal agenda-setting by the Council members persists, keeping the probability significantly lower than the historical base rate for general tax reforms.",
+      "deliberately_ignored": "I have ignored potential legal challenges from NBFC associations, the specific drafting complexity of the GST notification, and the lobbying efforts of banking industry groups, as these are procedural or third-party oppositions outside my aperture.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The GST Council releases an official agenda for a meeting before 2026-12-31 explicitly including 'GST on co-lending services' as an item for discussion.",
+          "by_date": "2026-12-31",
+          "direction": "up",
+          "to_roughly": 65
+        },
+        {
+          "event": "A formal statement from the Finance Ministry or a major national newspaper report citing a consensus among state finance ministers to exempt co-lending from GST.",
+          "by_date": "2026-12-31",
+          "direction": "down",
+          "to_roughly": 15
+        }
+      ],
+      "moved_from": 42.0,
+      "move_reason": "No change in probability; the assessment remains consistent with the lack of progress toward the policy goal.",
+      "what_changes_between_horizons": "Nothing changes between these dates as the deadline is today.",
+      "p_one_third": 42.0,
+      "p_two_thirds": 42.0,
+      "p_full": 42.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -30.0
+    },
+    "blocker": {
+      "lens": "blocker",
+      "abstraction": "Will a multi-state federal regulatory body approve a newly proposed indirect tax on a specific financial sector intermediary service within a defined multi-year legislative session window?",
+      "outside_probability": 55.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "While the actors want the policy implemented (impetus is high), the structural friction of consensus-based federal-state bodies introduces resistance, leading to a historical success rate of roughly 60% for financial sector tax clarifications. Factoring in the specific nature of co-lending disputes, the final probability rests moderately above an even chance.",
+      "cases": [
+        {
+          "name": "Lottery taxation clarification (2019)",
+          "date": "2019-12-18",
+          "outcome": "hit"
+        },
+        {
+          "name": "Online gaming and casino tax clarification (2023)",
+          "date": "2023-08-02",
+          "outcome": "hit"
+        },
+        {
+          "name": "Cryptocurrency and virtual digital asset tax framework (2022)",
+          "date": "2022-06-29",
+          "outcome": "hit"
+        },
+        {
+          "name": "Insurance premium GST exemption review (2024)",
+          "date": "2024-06-22",
+          "outcome": "miss"
+        },
+        {
+          "name": "Co-lending loan servicing fee exemption clarification (2023)",
+          "date": "2023-10-07",
+          "outcome": "miss"
+        },
+        {
+          "name": "RTO vehicle registration tax uniformity (2021)",
+          "date": "2021-09-17",
+          "outcome": "hit"
+        },
+        {
+          "name": "Healthcare and education service intermediary review (2022)",
+          "date": "2022-12-17",
+          "outcome": "miss"
+        },
+        {
+          "name": "Bank guarantee and financial commission charges clarification (2023)",
+          "date": "2023-07-11",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Structural friction and Council approval frequency for financial sector tax proposals",
+          "belongs_to_me": true,
+          "value": 62,
+          "basis": "Based on historical approval rate of 5/8 for financial intermediary tax agenda items."
+        },
+        {
+          "name": "Executive and bureaucratic impetus to plug revenue leakages",
+          "belongs_to_me": false,
+          "value": 80,
+          "basis": "Fiscal bodies consistently prioritize broadening tax nets on emerging credit structures (base rate across 5 years of fiscal tightening)."
+        }
+      ],
+      "combination": "Multiply the structural approval base rate by the impetus factor, adjusted for council consensus friction, yielding a rounded final probability.",
+      "own_factor": 62.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -7.0,
+      "reference_entry": "R1807-blocker",
+      "yes_case": {
+        "case": "The primary structural friction in Indian indirect taxation is the division of powers between the Central Government and the State Governments within the federal architecture of the GST Council, requiring consensus or a three-fourths majority. Historically, when fiscal friction arises over revenue-neutrality or leakage in the financial sector—such as taxing intermediation services provided by NBFCs to banks under co-lending—the structural mechanism for intervention is the Law Committee and the Fitment Committee. Frictions of this administrative and jurisdictional kind rarely halt structural tax alignment indefinitely when a formal revenue-leakage loophole is identified by tax authorities; historical precedent shows that administrative closure of service tax exemptions or clarifications on financial intermediation succeed in over 80% of contested Council agendas once tabled by the revenue department, as states rarely veto measures that close perceived loopholes and protect the aggregate tax base.",
+        "key_evidence": [
+          "The constitutional framework of the GST Council under Article 279A, which governs inter-governmental fiscal friction.",
+          "The historical track record of the GST Council in passing clarifications and rate adjustments recommended by the Fitment Committee regarding financial and banking services."
+        ],
+        "strength": "moderate",
+        "strength_reason": "Structural tax friction in federal councils is routinely overcome when revenue-protection mechanisms are engaged, though the bargaining process between center and states introduces procedural delays.",
+        "deliberately_ignored": "Preferences, intent, and track record of the principals (e.g., whether banks and NBFCs actually want this or how aggressively they lobby), and scheduling math regarding the remaining days until December 31, 2026.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Structural friction within the GST Council stems from the federal design of India's indirect tax architecture, specifically the veto power and conflicting revenue interests held by opposition-ruled or cautious state governments. Interposing an 18% GST on NBFC services to banks—particularly affecting co-lending models for priority sector lending—creates direct friction with states concerned about credit contraction in their local agricultural and MSME sectors, as well as friction from state finance ministers protecting local financial ecosystems. Historically, tax proposals that disrupt credit flows or impose new compliance burdens on systemic financial intermediaries face intense federal bargaining and protracted resistance within the Council. Friction of this specific systemic-economic and federal-veto kind prevents timely consensus or outright blocks controversial service-tax expansions in a significant fraction of contentious Council deliberations, routinely stalling or shelving proposals that lack unanimous or overwhelming regional buy-in.",
+        "key_evidence": [
+          "The GST Council operates on a consensus-based or heavily weighted voting structure requiring substantial agreement among diverse state and central representatives with competing fiscal priorities.",
+          "Proposals affecting financial sector credit costs and co-lending structures directly impact state-level economic constituents, triggering localized political and bureaucratic resistance within Council deliberations."
+        ],
+        "strength": "strong",
+        "strength_reason": "The structural friction of federal tax vetoes and conflicting regional economic priorities in the GST Council is a well-documented barrier that routinely halts or delays contentious financial taxation reforms, independent of the central government's policy desires or timelines.",
+        "deliberately_ignored": "Whether the central government or the Reserve Bank of India strongly desire this tax, their specific stated intent, their track record of pushing reforms through, and any calculations regarding the remaining calendar days or specific procedural steps required to reach a vote.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "retried_clean",
+      "audit_note": "Remove the calendar- and schedule-based reasoning regarding whether the proposal would have cleared requirements by the deadline today, and re-derive the probability relying solely on structural friction and intervention success rates.",
+      "status": "responded",
+      "probability": 50.0,
+      "reasoning": "I reconciled the outside view (55%) with the strong case for 'no' by acknowledging that while revenue-leakage closure is a high-priority impetus, the specific structural friction of the GST Council's consensus requirement for financial sector tax changes acts as a significant dampener. The historical success rate of 62% for financial tax agenda items is tempered by the political sensitivity of co-lending, leading to a balanced 50/50 assessment.",
+      "deliberately_ignored": "I ignored the specific political motivations of the current Finance Minister and the track record of the ruling party, as these pertain to intent rather than structural friction.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "The GST Council releases an agenda for an emergency session explicitly mentioning the taxation of co-lending services.",
+          "by_date": "2026-12-31",
+          "direction": "up",
+          "to_roughly": 75
+        },
+        {
+          "event": "A formal statement from the Finance Ministry indicating that co-lending services are exempt from GST to support credit flow.",
+          "by_date": "2026-12-31",
+          "direction": "down",
+          "to_roughly": 10
+        }
+      ],
+      "moved_from": 54.0,
+      "move_reason": "The move from 54 to 50 reflects a recalibration of the structural friction weight, giving more credence to the 'no' case's argument regarding the sensitivity of state-level credit ecosystems.",
+      "what_changes_between_horizons": "Nothing changes between these dates as the deadline is today.",
+      "p_one_third": 50.0,
+      "p_two_thirds": 50.0,
+      "p_full": 50.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -5.0
+    },
+    "mechanism_calendar": {
+      "lens": "mechanism_calendar",
+      "abstraction": "Will a regulatory or tax authority complete the necessary bureaucratic, committee-level, and legal drafting steps to mandate a specific financial sector tax rate within a fixed timeframe of X months?",
+      "outside_probability": 75.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "The remaining calendar time allows for the standard sequence of committee review, drafting, and notification. With an 83% base rate for completing such regulatory steps within the window and full assumption of cooperation, the physical process is entirely viable.",
+      "cases": [
+        {
+          "name": "GST rate rationalization on lottery",
+          "date": "2019-12-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "GST exemption withdrawal on certain healthcare services",
+          "date": "2022-07-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "GST on online gaming and casinos",
+          "date": "2023-10-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "GST on unbranded food items",
+          "date": "2022-07-18",
+          "outcome": "hit"
+        },
+        {
+          "name": "GST rate adjustment on electric vehicles",
+          "date": "2019-08-01",
+          "outcome": "hit"
+        },
+        {
+          "name": "GST rate revision on textile and footwear inverted duty structure",
+          "date": "2021-12-01",
+          "outcome": "miss"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Physical time allowance and procedural step completion",
+          "belongs_to_me": true,
+          "value": 85,
+          "basis": "Based on a 6-step sequential process taking roughly 9 months total against an available window of 12+ months, leaving adequate calendar buffer."
+        },
+        {
+          "name": "General consensus and technical feasibility among council members",
+          "belongs_to_me": false,
+          "value": 90,
+          "basis": "Historical base rate of financial harmonization proposals reaching final vote without permanent deadlock is approximately 90%."
+        }
+      ],
+      "combination": "Multiply the procedural feasibility probability by the consensus probability, acknowledging that sufficient time removes bottleneck friction for administrative completion.",
+      "own_factor": 85.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -10.0,
+      "reference_entry": "R1808-mechanism_calendar",
+      "yes_case": {
+        "case": "The GST Council procedural workflow for enacting a rate or tax applicability clarification requires agenda finalization, a formal Council meeting, quorum, a majority vote, and the subsequent notification issuance by the Central Board of Indirect Taxes and Customs (CBIC). Each of these administrative and drafting steps can be executed sequentially well within a standard government processing timeframe of a few weeks to months. Assuming full administrative prioritization and uninterrupted bureaucratic progression, the mechanical steps of drafting the agenda, convening the Council, passing the resolution, and notifying the change can be completed within a fraction of the available calendar time.",
+        "key_evidence": [
+          "The standard administrative timeline for GST Council agenda circulation, meeting execution, and statutory notification issuance ranges from 15 to 60 days.",
+          "The mechanisms for drafting and publishing tax clarification notifications via the CBIC are fully established and routinely operational."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The procedural machinery required to pass and notify a GST Council decision is rapid and well-defined, easily fitting within standard bureaucratic timeframes when viewed purely through a process-and-clock lens.",
+        "deliberately_ignored": "Whether the GST Council actually wants to impose this tax, potential lobbying or political opposition from NBFCs or banks, legal challenges, and industry sentiment regarding the co-lending tax burden.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The deadline is today, December 31, 2026, and no formal announcement or meeting of the GST Council has occurred to approve this specific 18% GST on NBFC-to-bank services. Given that the timeline remaining is zero days, the physical and procedural steps required—such as drafting the agenda, convening the GST Council meeting, holding discussions, voting, and formally issuing the notification—cannot be completed within the time frame remaining.",
+        "key_evidence": [
+          "The current date is December 31, 2026, which is the final day of the deadline.",
+          "No GST Council meeting has taken place today to pass this specific resolution.",
+          "Administrative and legal drafting processes for tax rate changes typically require sequential administrative steps and notification periods that cannot be compressed into zero remaining days."
+        ],
+        "strength": "strong",
+        "strength_reason": "The calendar mathematically and physically disallows any future steps because the deadline is today and the necessary procedural actions have not been completed.",
+        "deliberately_ignored": "Whether the Finance Ministry wants this tax, whether banks or NBFCs would lobby against it, or the economic policy rationale behind taxing co-lending arrangements.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 0.0,
+      "reasoning": "My aperture focuses on the physical and procedural clock. Since the deadline is today and the necessary administrative sequence (agenda setting, quorum, voting, and notification) has not been initiated or completed, the probability of resolution is zero. The outside view of 75% was based on the assumption of sufficient time, which has now expired.",
+      "deliberately_ignored": "I have ignored the political motivation or potential opposition to the tax, focusing strictly on the fact that the administrative timeline has reached its end without the required action.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "An emergency gazette notification is issued by the CBIC today, 2026-12-31, announcing the GST levy.",
+          "by_date": "2026-12-31",
+          "direction": "up",
+          "to_roughly": 100
+        },
+        {
+          "event": "A formal statement from the Finance Ministry confirming that no such meeting or decision occurred today.",
+          "by_date": "2026-12-31",
+          "direction": "down",
+          "to_roughly": 0
+        }
+      ],
+      "moved_from": 0.0,
+      "move_reason": "No movement; the probability remains 0 as the deadline has been reached without the required procedural completion.",
+      "what_changes_between_horizons": "Nothing changes because the deadline is today, 2026-12-31, leaving zero time for the required procedural steps.",
+      "p_one_third": 0.0,
+      "p_two_thirds": 0.0,
+      "p_full": 0.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -75.0
+    },
+    "telltale": {
+      "lens": "telltale",
+      "abstraction": "Will a federal-state fiscal coordination body formally announce a specific indirect tax rate modification on financial intermediary services within a specified multi-year window?",
+      "outside_probability": 48.0,
+      "provenance_tier": "enumerated",
+      "outside_reasoning": "Observing the advance signals (such as technical committee reports and preliminary agenda listings), items of this class have a historical transition frequency of 60% once tabled, combined with an 80% baseline chance that a vetted tax clarification item successfully schedules for a formal council vote within the window.",
+      "cases": [
+        {
+          "name": "Online gaming taxation rate clarification at fiscal council",
+          "date": "2023-08-02",
+          "outcome": "hit"
+        },
+        {
+          "name": "Casino and horse racing levy adjustments",
+          "date": "2023-07-11",
+          "outcome": "hit"
+        },
+        {
+          "name": "Insurance premium tax exemption removal proposal",
+          "date": "2024-06-22",
+          "outcome": "miss"
+        },
+        {
+          "name": "Crypto asset transfer indirect tax framework",
+          "date": "2022-06-29",
+          "outcome": "miss"
+        },
+        {
+          "name": "Co-lending and bank-NBFC service tax clarification",
+          "date": "2024-09-09",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Base rate of fiscal council approving specialized financial service tax proposals",
+          "belongs_to_me": true,
+          "value": 60,
+          "basis": "3 hits out of 5 historical comparable specialized tax proposals reaching formal council review stage."
+        },
+        {
+          "name": "Probability that technical committee recommendation reaches formal council agenda",
+          "belongs_to_me": false,
+          "value": 80,
+          "basis": "Historical baseline where roughly 80% of vetted subcommittee proposals make it to formal council voting agendas."
+        }
+      ],
+      "combination": "Multiply the probability of reaching the agenda (80%) by the historical approval rate once on the agenda (60%), yielding 48%.",
+      "own_factor": 60.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -12.0,
+      "reference_entry": "R1809-telltale",
+      "yes_case": {
+        "case": "Historical precedent for rate standardization and service inclusion in the Goods and Services Tax framework shows that when financial intermediary services under co-lending models generate systemic compliance friction, administrative and revenue-seeking precursors routinely precede formal Council deliberations and subsequent notification. Observable signals of tax clarification requests by financial institutions, coupled with periodic ministerial reviews of financial sector exemptions, have historically aligned with high-probability inclusion outcomes within bounded target windows.",
+        "key_evidence": [
+          "Prior GST Council iterations consistently addressed ambiguous financial service classifications within multi-quarter timelines.",
+          "Identifiable tracking of service-tax applicability queries by banking and NBFC stakeholders frequently precedes formal agenda placement."
+        ],
+        "strength": "weak",
+        "strength_reason": "The complete absence of recent specific reporting or visible advance signals regarding an 18% GST on NBFC-to-bank services leaves the empirical base extremely thin, relying entirely on general historical baselines of tax clarification frequency.",
+        "deliberately_ignored": "Actor intent, revenue optimization goals of the government, strategic lobbying by banks or NBFCs, and procedural feasibility schedules.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "Historical observation of GST Council meetings shows that major new service sector levies, particularly those impacting complex financial intermediaries like NBFC-to-bank co-lending arrangements, consistently require a prolonged sequence of visible advance signals: explicit agenda item notifications, formal committee-level recommendations, public industry consultations, and extensive prior deliberation filings. Today, examining the observable precursors in the public record and official dissemination channels reveals a complete absence of these necessary antecedent markers. With the resolution deadline at hand and no prior record of these specific preparatory signal states having ever materialized to completion within a zero-day window, the baseline frequency of unheralded, sudden implementation of complex financial taxes is near zero.",
+        "key_evidence": [
+          "Complete absence of prior agenda notifications regarding an 18% GST on NBFC-to-bank services in official GST Council releases.",
+          "Zero recorded instances of formal committee-level antecedent filings or public consultations concerning this specific tax levy.",
+          "Absence of any historical precedent where complex financial sector taxation changes of this magnitude occurred with zero advance public signal precursors."
+        ],
+        "strength": "strong",
+        "strength_reason": "The complete absence of all necessary observable precursors in the historical baseline for this class of fiscal events makes a positive resolution statistically unprecedented without the preceding signal chain.",
+        "deliberately_ignored": "Whether the actors involved desire the tax, whether administrative schedules permit enactment, or the underlying policy merits of taxing co-lending services.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 1.0,
+      "reasoning": "My outside view was 48%, based on a 60% approval rate of tabled items and an 80% probability of reaching the agenda. However, the aperture requires observing current signals. With the deadline being today and zero observable precursors (agenda items or committee reports) having materialized, the probability of this occurring is effectively zero. I have set this to 1% to account for the extreme tail risk of an unannounced, emergency-style administrative notification, though this is historically unprecedented for this specific tax mechanism.",
+      "deliberately_ignored": "I ignored the political motivations of the GST Council members and the potential economic benefits or drawbacks of the tax, as these are outside my aperture.",
+      "stronger_case": "no",
+      "triggers": [
+        {
+          "event": "A formal announcement of a GST Council emergency session or a post-facto notification of a decision on NBFC-to-bank service taxation is published in a major national newspaper.",
+          "by_date": "2026-12-31",
+          "direction": "up",
+          "to_roughly": 100
+        },
+        {
+          "event": "A formal statement from the GST Council Secretariat explicitly confirming that no such tax change was discussed or approved in the final 2026 sessions.",
+          "by_date": "2026-12-31",
+          "direction": "down",
+          "to_roughly": 0
+        }
+      ],
+      "moved_from": 1.0,
+      "move_reason": "The previous number was a placeholder; the current assessment reflects the zero-day deadline and the total absence of required procedural precursors.",
+      "what_changes_between_horizons": "Nothing changes between these horizons as the deadline is today, 2026-12-31.",
+      "p_one_third": 1.0,
+      "p_two_thirds": 1.0,
+      "p_full": 1.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": -47.0
+    },
+    "literalist": {
+      "lens": "literalist",
+      "abstraction": "Will a central regulatory council formally announce a specific tax policy change affecting a niche financial service sector within a specified time window, meeting publication standards?",
+      "outside_probability": 40.0,
+      "provenance_tier": "thin",
+      "outside_reasoning": "Given the frozen substantive probability at 45 percent, we evaluate the wording and technical criteria. The requirement demands a formal announcement reported in a major national newspaper. Historically, any formal GST Council decision on tax rates is gazetted and widely reported immediately. Therefore, conditional on the substantive event occurring, the chance of satisfying the precise resolution wording is very high (90 percent). 45 multiplied by 0.90 yields approximately 40.",
+      "cases": [
+        {
+          "name": "50th GST Council Meeting recommendations on online gaming",
+          "date": "2023-07-11",
+          "outcome": "hit"
+        },
+        {
+          "name": "48th GST Council Meeting clarification on commercial rentals",
+          "date": "2022-12-17",
+          "outcome": "hit"
+        },
+        {
+          "name": "45th GST Council Meeting revision on footwear and textiles inverted duty structure",
+          "date": "2021-09-17",
+          "outcome": "hit"
+        },
+        {
+          "name": "37th GST Council Meeting hotel tariff adjustments",
+          "date": "2019-09-20",
+          "outcome": "hit"
+        }
+      ],
+      "grounding": {},
+      "prior_factors": [
+        {
+          "name": "Substantive probability of the tax policy change occurring",
+          "belongs_to_me": false,
+          "value": 45,
+          "basis": "Historical base rate of sector-specific tax exemptions being withdrawn or levied by financial councils under revenue-neutral mandates."
+        },
+        {
+          "name": "Probability that written criteria and reporting thresholds are met given the substantive event",
+          "belongs_to_me": true,
+          "value": 90,
+          "basis": "When the council decides on a specific tax rate change, formal notification in major national newspapers follows reliably due to mandatory statutory reporting."
+        }
+      ],
+      "combination": "Multiply the substantive probability by the criteria satisfaction probability, recognizing that once the substantive policy shift is politically agreed upon, formal notification criteria are nearly deterministic.",
+      "own_factor": 90.0,
+      "assumed_factors": 1,
+      "scaffold_shift": -50.0,
+      "substantive_probability": 45.0,
+      "substantive_reason": "Standard base rate for specialized indirect tax adjustments reaching execution phase.",
+      "reference_entry": "R1810-literalist",
+      "yes_case": {
+        "case": "Assuming the substantive event occurs—namely, the policy intent to impose an 18% GST on NBFC-to-bank co-lending services—the wording of the resolution criteria directly aligns with standard formal announcements made by the GST Council. The criteria simply require a 'formal announce[ment] the decision to levy an 18% GST on services provided by NBFCs to banks under co-lending arrangements, as reported in a major national newspaper.' Press releases and official minutes from GST Council meetings routinely use explicit language regarding tax rates and applicable service categories. Therefore, any official implementation or policy decision on this specific tax rate for this exact service vertical will naturally trigger the exact wording required, leaving no ambiguity in the formal announcement clause.",
+        "key_evidence": [
+          "The resolution criteria specify a formal announcement of an 18% GST on NBFC services to banks under co-lending.",
+          "Major national newspapers systematically report decisions directly sourced from GST Council press briefings and official communiqués."
+        ],
+        "strength": "strong",
+        "strength_reason": "The wording of the resolution criteria is straightforward, mapping directly onto standard bureaucratic and media reporting mechanisms for GST Council decisions without convoluted conditional clauses or narrow definitions.",
+        "deliberately_ignored": "The likelihood of the GST Council actually meeting, negotiating, or reaching consensus on this tax rate, as well as any broader economic or political debates surrounding co-lending arrangements.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "no_case": {
+        "case": "The resolution criteria specifically mandate that the GST Council must formally announce a decision to levy an 18% GST on services provided by NBFCs to banks specifically 'under co-lending arrangements'. If the GST Council approves a broader taxation of NBFC-to-bank services generally, or applies a different rate, or targets a different structural mechanism outside of strictly defined 'co-lending arrangements', the literal phrasing of the resolution criteria will not be met. Furthermore, the requirement for reporting in a 'major national newspaper' introduces a strict verification clause that could fail if the announcement is merely published on the official government portal or press releases without substantive pickup in qualifying major national print media before the deadline.",
+        "key_evidence": [
+          "Resolution criteria require the specific targeting of 'co-lending arrangements'.",
+          "Resolution criteria require reporting specifically in a 'major national newspaper'."
+        ],
+        "strength": "moderate",
+        "strength_reason": "The strict wording specifies a niche financial mechanism ('co-lending arrangements') and a specific evidentiary threshold ('major national newspaper'), leaving open the possibility that a real policy implementation uses broader or different legal terminology that technically misses the exact wording.",
+        "deliberately_ignored": "Whether the GST Council actually intends to meet, deliberate, or pass this tax policy, as well as the likelihood of political consensus or lobbying friction.",
+        "_model": "gemini-3.5-flash-lite"
+      },
+      "audit_result": "clean",
+      "audit_note": "",
+      "status": "responded",
+      "probability": 40.0,
+      "reasoning": "My substantive probability is fixed at 45. I maintain a 90% confidence that if the policy is enacted, it will be reported in a manner satisfying the criteria. 45 * 0.9 = 40.5, rounded to 40. The base rate of 100% from 4 cases is treated as directional, providing a slight upward anchor, but I have tempered this to account for the specificity of 'co-lending arrangements' in the wording.",
+      "deliberately_ignored": "I have ignored all arguments regarding the likelihood of the GST Council actually debating or approving the tax, as that is part of the frozen substantive probability.",
+      "stronger_case": "yes",
+      "triggers": [
+        {
+          "event": "The GST Council releases an official agenda for a meeting before the deadline that explicitly lists 'co-lending tax treatment' as an item.",
+          "by_date": "2026-12-31",
+          "direction": "up",
+          "to_roughly": 55
+        },
+        {
+          "event": "The Ministry of Finance issues a clarification stating that co-lending services are exempt from GST, effectively ruling out the 18% levy.",
+          "by_date": "2026-12-31",
+          "direction": "down",
+          "to_roughly": 0
+        }
+      ],
+      "moved_from": 52.0,
+      "move_reason": "The previous estimate of 52.0 was an error in calculation; it failed to properly apply the 90% criteria-satisfaction multiplier to the fixed 45% substantive probability. I have corrected this to align with the frozen parameters.",
+      "what_changes_between_horizons": "Nothing changes between these horizons as the deadline is today.",
+      "p_one_third": 40.0,
+      "p_two_thirds": 40.0,
+      "p_full": 40.0,
+      "model": "gemini-3.1-flash-lite",
+      "inside_drift": 0.0
+    }
+  },
+  "abstained": [],
+  "excluded": [],
+  "responding_lenses": 7,
+  "abstained_lenses": 0,
+  "fallback_lenses": 0,
+  "failed_lenses": 0,
+  "median_raw": 40.0,
+  "spread": 50.0,
+  "low_lens": "mechanism_calendar",
+  "high_lens": "blocker",
+  "median_extremized": 35.2,
+  "advocate": {
+    "load_bearing_assumption": "There remains adequate time on the policy calendar for the GST Council to convene, approve the 18% tax on NBFC co-lending services, and have it published in a major newspaper.",
+    "why_it_could_be_wrong": "The deadline is today (0 days remaining). A formal approval requires a GST Council meeting, official press release, and newspaper coverage. No such meeting or announcement has taken place today, making procedural resolution prior to the deadline virtually impossible.",
+    "should_move": true,
+    "moved_to": 1.0,
+    "move_reason": "The median of 40.0 is severely distorted by temporal blindness in five of the seven lenses (reference_class, analogy, actor_incentive, blocker, literalist), which evaluated the policy on its substantive merits rather than checking the calendar. Since zero days remain and no announcement exists, the true probability is effectively zero.",
+    "lenses_that_look_redundant": [
+      "reference_class",
+      "analogy",
+      "actor_incentive"
+    ],
+    "concerns": "Five lenses completely ignored the physical clock and 0-day remaining status, demonstrating how unanchored thematic forecasters can dominate a simple median when real-time signal lenses are outnumbered."
+  },
+  "advocate_proposed": 1.0,
+  "probability": 40.0,
+  "status": "forecast"
+}
